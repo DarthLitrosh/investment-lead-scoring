@@ -1,0 +1,1501 @@
+lead_id,age,country,investor_type,annual_income,available_capital,investment_experience_years,previous_investments,risk_tolerance_score,expected_return,investment_horizon_months,sector_interest,meetings_attended,emails_opened,website_visits,pitch_deck_downloaded,days_since_first_contact,risk_level,investment_probability,invested
+LEAD_00001,47,France,VC Analyst,102242.64,55894.2,8,5,1,25.86,24,Energy,1,4,9,0,177,Low Risk,0.7618,1
+LEAD_00002,40,Spain,Family Office,55708.5,35688.72,7,3,72,21.64,24,Technology,2,10,5,0,58,Medium Risk,0.9872,1
+LEAD_00003,49,Italy,SME,46363.04,10571.35,5,2,33,8.55,18,Technology,2,3,5,1,124,Low Risk,0.8721,1
+LEAD_00004,58,United Kingdom,Individual,74881.89,47380.95,2,1,64,12.24,36,Energy,3,4,5,0,1,Low Risk,0.9711,1
+LEAD_00005,39,Italy,Business Angel,69043.54,22494.61,4,1,68,14.47,12,Healthcare,0,8,6,0,141,Low Risk,0.8572,1
+LEAD_00006,39,Italy,SME,59137.02,16445.16,6,1,14,18.18,12,Retail,2,5,6,0,21,Medium Risk,0.7313,1
+LEAD_00007,59,Germany,VC Analyst,99373.56,10801.83,3,4,93,13.17,6,Technology,1,7,5,0,1,Medium Risk,0.9725,1
+LEAD_00008,50,Italy,SME,108435.68,11936.19,2,2,14,6.85,18,Energy,2,4,2,1,159,Low Risk,0.7023,1
+LEAD_00009,36,Italy,SME,78094.24,37051.53,5,5,9,8.69,18,Energy,1,7,12,0,61,Low Risk,0.909,1
+LEAD_00010,47,United Kingdom,Individual,126713.55,43211.79,5,3,73,12.97,24,Retail,0,6,9,1,3,Low Risk,0.9923,1
+LEAD_00011,36,France,Business Angel,35040.88,7327.66,5,3,26,20.41,18,Real Estate,0,5,4,1,157,Medium Risk,0.7177,0
+LEAD_00012,36,France,Business Angel,68221.92,29332.91,5,5,49,15.57,60,Energy,2,3,3,0,176,Low Risk,0.9079,1
+LEAD_00013,44,France,VC Analyst,49911.22,11186.56,6,3,17,8.36,18,Technology,1,5,8,0,82,Low Risk,0.7916,0
+LEAD_00014,21,Germany,Business Angel,18000.0,7366.5,4,3,68,16.89,24,Real Estate,1,5,5,0,25,Low Risk,0.933,1
+LEAD_00015,23,Italy,Individual,72106.18,20532.16,0,5,60,10.68,12,Technology,0,4,6,0,162,Low Risk,0.7995,0
+LEAD_00016,35,Spain,VC Analyst,70738.84,38865.67,6,4,3,18.34,18,Healthcare,0,1,7,0,18,Medium Risk,0.6784,1
+LEAD_00017,30,Spain,Individual,127970.74,70101.96,5,1,93,28.16,6,Healthcare,2,6,6,1,28,High Risk,0.9949,1
+LEAD_00018,45,United Kingdom,Individual,97078.41,34180.31,6,4,25,10.85,24,Technology,0,6,9,1,4,Low Risk,0.9627,1
+LEAD_00019,32,Germany,SME,39153.46,10961.67,6,3,21,17.81,36,Finance,2,7,3,1,119,Low Risk,0.8838,1
+LEAD_00020,26,Netherlands,SME,139893.24,40101.67,2,1,12,8.53,12,Finance,0,8,6,0,116,Low Risk,0.5081,0
+LEAD_00021,58,Germany,SME,117736.18,63490.09,2,3,54,12.33,18,Finance,0,7,6,0,149,Low Risk,0.9143,1
+LEAD_00022,39,Italy,Family Office,95373.42,25470.65,3,2,1,13.18,6,Technology,2,1,5,0,70,Low Risk,0.6158,1
+LEAD_00023,42,Netherlands,Individual,67073.06,13358.53,6,3,1,11.84,48,Energy,0,5,5,1,21,Low Risk,0.8067,0
+LEAD_00024,26,Spain,Business Angel,41419.63,5312.99,4,1,45,27.78,36,Real Estate,2,4,3,1,94,Medium Risk,0.7573,1
+LEAD_00025,36,Germany,VC Analyst,61972.76,21443.51,3,1,46,11.16,6,Energy,2,8,3,0,148,Low Risk,0.8063,1
+LEAD_00026,43,United Kingdom,Family Office,113106.2,40131.81,3,2,48,16.52,18,Retail,2,3,7,0,126,Low Risk,0.8747,1
+LEAD_00027,29,Spain,SME,140960.52,78841.75,3,4,7,2.0,60,Technology,1,1,1,1,169,Low Risk,0.8934,1
+LEAD_00028,46,Germany,Family Office,129013.52,26590.47,4,2,10,15.59,18,Retail,3,2,9,0,121,Low Risk,0.6824,1
+LEAD_00029,35,Italy,Family Office,57890.27,17202.96,2,2,15,19.85,24,Retail,1,3,4,0,128,Medium Risk,0.3419,0
+LEAD_00030,38,Italy,Individual,35813.39,19367.57,4,4,40,9.83,18,Energy,0,7,5,1,31,Low Risk,0.9545,1
+LEAD_00031,35,Netherlands,Individual,79931.02,43919.33,4,2,11,2.0,24,Retail,0,4,5,1,100,Low Risk,0.7761,0
+LEAD_00032,62,Italy,Business Angel,18000.0,5386.11,6,3,56,12.77,60,Healthcare,0,7,9,0,153,Low Risk,0.8341,1
+LEAD_00033,41,Italy,VC Analyst,86310.87,29492.48,2,4,46,13.1,60,Real Estate,0,11,3,0,69,Low Risk,0.9159,1
+LEAD_00034,30,Spain,VC Analyst,69833.91,17659.11,1,5,45,17.34,36,Technology,2,3,7,0,17,Low Risk,0.915,1
+LEAD_00035,51,Spain,SME,58688.72,35891.46,5,3,87,25.07,18,Real Estate,2,7,5,1,148,Medium Risk,0.9851,1
+LEAD_00036,28,Germany,Business Angel,19185.39,2832.28,5,2,13,10.72,24,Finance,2,5,4,0,45,Low Risk,0.6976,0
+LEAD_00037,44,United Kingdom,VC Analyst,92976.0,56923.36,6,5,27,7.86,18,Finance,1,9,6,1,111,Low Risk,0.9761,1
+LEAD_00038,21,France,Family Office,56355.47,26476.02,6,4,81,6.0,60,Healthcare,0,5,5,1,50,Low Risk,0.9913,1
+LEAD_00039,27,France,Family Office,34052.91,13042.13,1,1,50,14.19,36,Technology,0,7,4,1,179,Low Risk,0.8155,1
+LEAD_00040,44,Italy,VC Analyst,18000.0,1775.08,3,5,61,15.88,24,Finance,3,4,7,0,120,Low Risk,0.9175,1
+LEAD_00041,50,Germany,Family Office,74036.98,25993.63,3,2,13,9.73,6,Real Estate,0,3,4,0,161,Low Risk,0.381,0
+LEAD_00042,43,France,Family Office,137028.81,42810.05,7,3,12,17.67,24,Real Estate,1,5,9,1,98,Low Risk,0.9184,1
+LEAD_00043,40,France,SME,133144.07,22886.76,6,2,29,15.79,60,Healthcare,0,4,5,0,116,Low Risk,0.6194,1
+LEAD_00044,38,France,Family Office,59001.63,26795.8,3,10,85,13.26,24,Retail,1,8,6,0,123,Low Risk,0.9872,1
+LEAD_00045,25,France,VC Analyst,53922.58,34162.98,4,4,84,7.59,12,Finance,0,4,9,1,29,Low Risk,0.9927,0
+LEAD_00046,34,Netherlands,Individual,91407.1,36603.76,1,3,20,10.11,6,Energy,3,3,6,0,150,Medium Risk,0.7037,0
+LEAD_00047,36,France,Family Office,40056.51,19523.92,4,4,31,2.0,18,Finance,1,5,7,0,3,Low Risk,0.8725,1
+LEAD_00048,53,Netherlands,VC Analyst,85562.72,10183.4,4,5,8,14.41,48,Healthcare,4,2,4,0,6,Low Risk,0.8487,1
+LEAD_00049,45,Netherlands,Family Office,101812.81,32383.62,1,3,24,13.16,60,Finance,2,6,3,0,168,Low Risk,0.7088,0
+LEAD_00050,22,Germany,Business Angel,117942.66,17257.88,2,1,75,14.13,60,Technology,0,6,6,0,76,Low Risk,0.9094,1
+LEAD_00051,45,France,SME,71494.61,30692.18,6,2,39,16.03,36,Healthcare,4,3,8,1,5,Low Risk,0.9879,1
+LEAD_00052,37,France,Individual,67871.42,41736.5,4,3,33,15.31,24,Energy,1,4,4,1,3,Low Risk,0.9623,1
+LEAD_00053,34,Netherlands,Family Office,44270.61,20241.11,2,2,42,12.34,24,Real Estate,1,5,4,1,4,Low Risk,0.9356,1
+LEAD_00054,48,Germany,VC Analyst,46059.19,5701.1,7,4,15,13.29,24,Finance,1,7,10,0,5,Low Risk,0.8439,1
+LEAD_00055,53,Spain,Individual,67073.24,18925.37,5,5,68,4.57,36,Retail,1,6,5,0,57,Low Risk,0.9702,1
+LEAD_00056,52,Spain,Family Office,87857.79,34605.26,4,0,65,9.5,18,Real Estate,0,3,1,1,99,Low Risk,0.9055,1
+LEAD_00057,32,Spain,Business Angel,106975.46,33144.04,6,2,32,13.3,36,Healthcare,1,6,6,0,170,Low Risk,0.8035,1
+LEAD_00058,38,France,VC Analyst,46888.74,26031.55,7,3,11,8.58,12,Real Estate,0,3,5,1,83,Low Risk,0.8865,1
+LEAD_00059,45,Germany,SME,127244.1,69266.91,3,4,94,18.16,18,Retail,3,6,13,0,156,Medium Risk,0.9949,1
+LEAD_00060,52,Spain,Family Office,65510.67,28087.29,5,2,37,9.05,48,Retail,0,2,4,1,55,Low Risk,0.9218,1
+LEAD_00061,36,Italy,VC Analyst,74252.14,21746.3,6,0,19,14.3,48,Retail,3,3,8,0,166,Low Risk,0.7045,0
+LEAD_00062,39,Italy,Family Office,48847.59,11017.17,2,2,51,13.7,24,Retail,0,4,9,1,23,Low Risk,0.9296,1
+LEAD_00063,29,Germany,SME,18000.0,2526.27,5,1,100,17.48,6,Technology,0,11,7,0,135,Medium Risk,0.9291,1
+LEAD_00064,28,France,Business Angel,105941.59,29906.43,2,4,34,18.4,60,Retail,1,5,5,1,38,Medium Risk,0.9425,0
+LEAD_00065,50,Netherlands,SME,100789.54,31799.94,3,1,71,17.16,36,Healthcare,1,4,5,1,109,Low Risk,0.9565,1
+LEAD_00066,56,Spain,SME,65153.54,30310.67,1,2,60,2.0,18,Healthcare,1,3,1,0,85,Low Risk,0.8837,1
+LEAD_00067,41,France,SME,77344.68,35203.52,2,1,84,20.16,24,Finance,1,2,2,0,37,Medium Risk,0.934,1
+LEAD_00068,53,Netherlands,Individual,93057.87,11163.37,3,4,53,22.16,24,Healthcare,2,7,8,0,134,Medium Risk,0.798,1
+LEAD_00069,45,Spain,VC Analyst,20310.9,6200.87,3,1,12,10.11,24,Technology,5,4,3,0,138,Low Risk,0.6422,1
+LEAD_00070,34,United Kingdom,Family Office,56483.16,10371.1,6,2,62,14.42,48,Finance,0,1,3,0,155,Low Risk,0.7289,0
+LEAD_00071,45,United Kingdom,Business Angel,102799.26,17412.47,1,4,96,7.66,12,Technology,2,0,5,0,116,Medium Risk,0.9299,1
+LEAD_00072,58,France,Family Office,31099.87,17153.51,5,3,66,2.0,12,Energy,1,6,3,0,106,Low Risk,0.8918,0
+LEAD_00073,41,Italy,Individual,85274.53,8859.31,6,9,86,8.57,6,Finance,3,5,7,0,57,Medium Risk,0.9944,1
+LEAD_00074,59,France,Business Angel,27519.64,8776.96,6,1,48,9.76,18,Healthcare,1,5,5,0,92,Low Risk,0.7407,1
+LEAD_00075,21,Spain,Individual,91325.05,16061.89,3,0,40,10.87,12,Healthcare,1,9,2,0,16,Low Risk,0.7992,1
+LEAD_00076,51,France,Family Office,73752.55,42866.33,4,1,24,7.25,12,Healthcare,1,1,5,0,114,Low Risk,0.6228,0
+LEAD_00077,42,France,Business Angel,18470.39,7342.22,5,2,50,8.6,6,Energy,2,2,6,0,59,Medium Risk,0.8645,1
+LEAD_00078,38,Spain,Family Office,115765.88,24529.28,4,1,95,12.93,12,Technology,0,5,6,1,156,Low Risk,0.9746,1
+LEAD_00079,43,Italy,VC Analyst,49289.29,18058.79,4,0,68,8.38,18,Healthcare,2,4,5,0,3,Low Risk,0.9329,1
+LEAD_00080,21,United Kingdom,Individual,46641.16,23178.2,4,5,88,16.26,6,Retail,1,5,6,1,117,Low Risk,0.9883,1
+LEAD_00081,39,Netherlands,VC Analyst,82019.92,51354.91,4,5,43,17.09,24,Real Estate,2,8,11,1,158,Low Risk,0.988,1
+LEAD_00082,45,Spain,VC Analyst,115202.31,23691.84,5,7,17,27.28,24,Retail,4,7,6,0,19,Low Risk,0.9457,1
+LEAD_00083,58,France,Family Office,39446.24,23080.93,2,2,83,19.75,12,Healthcare,1,5,9,0,97,Medium Risk,0.9074,1
+LEAD_00084,36,Germany,Family Office,77158.79,47263.87,3,4,55,14.46,24,Finance,0,6,8,0,136,Low Risk,0.9102,1
+LEAD_00085,33,France,SME,90008.58,54217.54,2,6,34,9.28,60,Finance,2,4,6,0,19,Low Risk,0.9621,1
+LEAD_00086,36,Netherlands,SME,99258.7,43890.83,1,3,97,14.76,60,Real Estate,1,4,3,1,36,Medium Risk,0.9924,1
+LEAD_00087,52,France,Business Angel,81175.45,35635.84,8,7,70,14.96,6,Energy,1,5,9,1,112,Low Risk,0.994,1
+LEAD_00088,45,Germany,Family Office,62154.03,19257.19,1,3,60,9.92,36,Finance,0,5,4,1,60,Low Risk,0.9522,1
+LEAD_00089,36,Netherlands,Individual,46034.34,23425.35,10,4,51,17.7,18,Energy,3,3,12,1,34,Low Risk,0.9952,1
+LEAD_00090,47,France,Family Office,78015.04,29867.09,5,2,100,4.61,6,Energy,1,6,7,0,155,Medium Risk,0.9673,1
+LEAD_00091,43,Germany,Family Office,37475.13,17468.65,6,3,77,11.53,18,Real Estate,0,8,6,0,167,Low Risk,0.9297,1
+LEAD_00092,52,France,VC Analyst,18000.0,5835.98,3,2,73,16.34,18,Finance,1,3,6,1,42,Low Risk,0.9696,1
+LEAD_00093,34,Italy,VC Analyst,90279.59,44864.71,6,2,35,11.27,24,Retail,6,6,1,1,42,Low Risk,0.9945,1
+LEAD_00094,38,Netherlands,SME,106637.72,58645.28,4,5,34,11.76,36,Healthcare,1,3,2,0,88,Low Risk,0.9414,0
+LEAD_00095,37,United Kingdom,Business Angel,18000.0,2942.44,3,2,16,12.17,36,Retail,1,8,5,0,176,Low Risk,0.461,1
+LEAD_00096,25,Italy,Business Angel,39659.43,22001.86,0,3,82,7.99,12,Retail,0,3,3,1,159,Medium Risk,0.9206,1
+LEAD_00097,45,Spain,Family Office,96670.4,37505.12,5,4,18,20.04,18,Retail,1,11,9,1,22,Medium Risk,0.9698,1
+LEAD_00098,44,Spain,Individual,147012.34,82541.48,8,1,38,6.89,18,Energy,2,8,6,0,87,Low Risk,0.9856,1
+LEAD_00099,42,France,VC Analyst,75727.78,24675.29,2,1,43,14.91,18,Energy,2,10,9,1,41,Low Risk,0.9745,1
+LEAD_00100,39,Spain,Individual,49519.9,14660.52,3,3,32,15.48,60,Finance,2,7,4,0,24,Low Risk,0.8695,1
+LEAD_00101,26,Spain,VC Analyst,68598.62,41267.87,6,3,7,7.31,36,Finance,0,9,8,0,168,Low Risk,0.7123,1
+LEAD_00102,37,France,Family Office,123120.67,27476.41,1,3,87,13.44,60,Retail,0,7,4,0,160,Medium Risk,0.8958,1
+LEAD_00103,38,France,Business Angel,52391.25,29402.02,5,3,87,7.54,36,Real Estate,0,8,7,0,51,Low Risk,0.9813,1
+LEAD_00104,33,United Kingdom,Family Office,47028.28,16736.98,5,1,46,21.35,18,Technology,0,8,7,1,33,Medium Risk,0.9369,1
+LEAD_00105,40,Germany,VC Analyst,58103.98,21674.78,7,3,61,6.17,18,Retail,1,4,7,1,28,Low Risk,0.9856,1
+LEAD_00106,46,France,Business Angel,41633.5,10650.97,5,3,18,9.08,24,Retail,1,5,7,0,90,Low Risk,0.7661,1
+LEAD_00107,62,United Kingdom,Individual,79293.46,32243.42,1,0,71,5.65,18,Technology,1,6,14,1,82,Low Risk,0.9836,1
+LEAD_00108,43,Italy,Individual,131863.75,34992.73,4,2,40,4.85,48,Technology,2,5,5,1,122,Low Risk,0.9435,1
+LEAD_00109,44,Spain,SME,86307.77,8836.5,6,1,88,22.55,24,Energy,1,2,5,1,79,High Risk,0.9508,1
+LEAD_00110,41,Germany,Individual,66167.63,15551.99,1,3,78,16.26,18,Real Estate,0,5,6,0,102,Medium Risk,0.8144,1
+LEAD_00111,21,Netherlands,SME,64786.61,5418.5,1,2,50,13.84,36,Technology,2,3,7,0,22,Medium Risk,0.8108,1
+LEAD_00112,41,Italy,Business Angel,20288.32,12937.1,2,1,5,9.06,48,Retail,3,7,6,1,18,Low Risk,0.8785,1
+LEAD_00113,42,France,Family Office,105908.84,66772.97,6,3,54,18.45,24,Finance,0,1,7,0,2,Medium Risk,0.9548,1
+LEAD_00114,69,Italy,Family Office,72275.7,22061.33,4,3,86,8.05,36,Retail,1,1,4,0,94,Low Risk,0.9214,1
+LEAD_00115,39,Netherlands,Business Angel,68683.2,34009.96,5,4,58,17.76,6,Energy,3,3,9,0,89,Low Risk,0.9818,1
+LEAD_00116,45,United Kingdom,Business Angel,186758.76,51752.62,8,1,22,7.76,24,Energy,3,2,12,0,154,Low Risk,0.9058,1
+LEAD_00117,41,France,VC Analyst,85456.35,39525.54,5,1,74,9.13,6,Retail,3,5,8,0,39,Low Risk,0.986,1
+LEAD_00118,29,France,Individual,48687.31,26247.09,6,7,90,17.55,6,Finance,4,0,7,0,17,Low Risk,0.9963,1
+LEAD_00119,54,Germany,Individual,60077.48,37227.07,3,1,79,18.18,24,Real Estate,0,4,4,0,16,Medium Risk,0.928,1
+LEAD_00120,50,United Kingdom,Individual,115195.6,35494.18,3,5,38,16.58,18,Real Estate,3,4,4,0,155,Low Risk,0.9087,1
+LEAD_00121,50,Spain,SME,78964.46,41573.2,4,0,49,6.7,36,Technology,0,3,5,1,177,Low Risk,0.8884,1
+LEAD_00122,31,Italy,Individual,24660.27,5710.81,4,7,1,10.32,48,Finance,1,2,6,0,131,Low Risk,0.4944,0
+LEAD_00123,57,Netherlands,VC Analyst,107173.01,69071.87,5,3,78,13.94,12,Healthcare,0,5,6,1,42,Low Risk,0.9957,1
+LEAD_00124,26,Germany,Family Office,51614.96,4887.35,4,1,36,7.9,36,Real Estate,0,5,6,0,63,Low Risk,0.6883,1
+LEAD_00125,48,Netherlands,Family Office,140565.42,59601.34,5,4,95,21.23,24,Technology,1,3,4,1,29,Medium Risk,0.9971,1
+LEAD_00126,66,Germany,SME,112801.68,51428.36,3,5,28,2.0,12,Energy,0,2,8,1,130,Low Risk,0.9195,1
+LEAD_00127,31,France,VC Analyst,59343.73,28021.28,1,2,98,8.33,36,Real Estate,2,6,6,1,107,Medium Risk,0.9851,1
+LEAD_00128,35,Italy,Business Angel,119835.57,17810.07,3,1,35,9.94,24,Healthcare,2,2,6,0,104,Low Risk,0.6503,0
+LEAD_00129,43,Germany,Family Office,77374.94,47582.65,3,2,60,2.0,24,Energy,0,7,5,1,14,Low Risk,0.9815,1
+LEAD_00130,36,France,VC Analyst,104847.08,19215.79,3,6,62,4.62,60,Energy,1,5,8,0,12,Low Risk,0.9641,1
+LEAD_00131,24,France,Business Angel,91965.65,40002.25,6,1,87,16.75,24,Finance,1,10,5,1,24,Low Risk,0.9959,1
+LEAD_00132,42,United Kingdom,SME,45377.52,9389.76,7,4,46,13.18,60,Finance,1,2,5,0,28,Low Risk,0.9016,1
+LEAD_00133,30,France,Individual,52475.76,13387.27,5,4,83,22.44,24,Retail,1,6,7,1,146,Medium Risk,0.9658,1
+LEAD_00134,47,Spain,VC Analyst,111048.63,43473.47,4,2,82,22.27,12,Real Estate,1,6,5,1,101,Medium Risk,0.97,1
+LEAD_00135,31,United Kingdom,Family Office,63282.86,20111.31,2,1,79,15.6,24,Healthcare,0,6,4,0,134,Low Risk,0.8345,1
+LEAD_00136,59,United Kingdom,SME,60872.3,10429.17,0,0,61,14.88,12,Finance,0,4,8,1,30,Low Risk,0.906,0
+LEAD_00137,33,Spain,VC Analyst,41570.71,7376.05,4,2,65,13.4,24,Technology,1,6,4,1,34,Low Risk,0.9701,1
+LEAD_00138,38,Spain,SME,89825.97,28595.43,3,4,89,2.0,36,Energy,3,6,5,0,156,Low Risk,0.9809,1
+LEAD_00139,50,Netherlands,Business Angel,147188.37,75309.12,5,4,26,4.63,24,Technology,3,2,6,0,75,Low Risk,0.9752,1
+LEAD_00140,28,Germany,VC Analyst,37636.35,22274.69,3,3,35,13.6,12,Energy,4,3,3,0,16,Low Risk,0.9257,0
+LEAD_00141,44,Netherlands,Individual,75847.68,9704.92,4,5,57,16.7,24,Technology,1,3,5,0,154,Low Risk,0.8465,0
+LEAD_00142,56,Germany,Business Angel,124427.72,37834.64,6,5,79,14.74,12,Energy,0,6,8,0,159,Low Risk,0.9696,1
+LEAD_00143,24,Netherlands,Individual,72212.55,9903.23,3,2,63,7.65,36,Finance,2,2,4,0,27,Low Risk,0.9074,0
+LEAD_00144,44,Spain,SME,90833.01,8125.71,3,2,4,18.62,36,Technology,1,5,1,0,112,Medium Risk,0.2429,0
+LEAD_00145,44,Germany,Individual,37816.23,17288.81,4,4,79,21.89,60,Real Estate,3,3,7,0,49,Medium Risk,0.9789,0
+LEAD_00146,50,Spain,Business Angel,89990.75,38101.74,5,1,42,18.63,12,Real Estate,1,8,7,1,137,Medium Risk,0.9335,1
+LEAD_00147,28,Spain,Business Angel,68449.95,11836.43,5,4,45,18.94,24,Healthcare,2,3,4,0,26,Medium Risk,0.8939,1
+LEAD_00148,27,Netherlands,Business Angel,109500.55,23353.55,4,5,39,9.64,24,Healthcare,0,7,3,1,6,Low Risk,0.9604,1
+LEAD_00149,47,France,SME,116558.51,10899.78,8,3,65,19.46,60,Retail,0,2,7,0,135,Medium Risk,0.826,1
+LEAD_00150,45,Germany,Family Office,165634.73,92079.64,6,3,22,13.87,24,Healthcare,2,4,10,1,13,Low Risk,0.9933,1
+LEAD_00151,44,United Kingdom,SME,95287.16,60562.01,4,4,11,16.07,12,Technology,2,3,7,1,177,Low Risk,0.9393,1
+LEAD_00152,45,United Kingdom,Business Angel,86402.87,13583.56,3,1,37,15.19,24,Energy,1,6,7,0,10,Low Risk,0.8029,1
+LEAD_00153,34,Germany,SME,81803.45,17337.49,3,3,90,12.27,36,Retail,1,5,3,1,43,Low Risk,0.9894,0
+LEAD_00154,44,Germany,VC Analyst,62639.18,36017.12,4,4,51,7.84,36,Healthcare,3,2,7,1,110,Low Risk,0.978,1
+LEAD_00155,45,Germany,VC Analyst,86846.93,52810.26,4,3,91,12.51,48,Finance,0,12,7,1,177,Low Risk,0.9944,1
+LEAD_00156,34,Germany,Family Office,64660.95,20638.97,3,1,58,18.92,12,Real Estate,3,1,5,1,112,Medium Risk,0.9286,0
+LEAD_00157,62,France,SME,80896.13,8805.93,4,4,77,10.35,60,Real Estate,2,4,4,1,101,Medium Risk,0.9688,1
+LEAD_00158,47,Spain,SME,121115.91,12408.73,3,2,7,18.36,6,Finance,0,6,6,0,18,Medium Risk,0.4639,1
+LEAD_00159,28,Germany,VC Analyst,39771.01,16192.82,5,4,8,17.42,60,Real Estate,2,4,4,0,11,Low Risk,0.7816,1
+LEAD_00160,49,Netherlands,Business Angel,114895.75,34922.59,2,1,51,11.21,48,Technology,0,7,8,0,10,Low Risk,0.8897,1
+LEAD_00161,31,Germany,Individual,121099.03,11665.7,6,4,23,21.33,36,Finance,0,5,6,0,156,Medium Risk,0.5589,1
+LEAD_00162,50,Spain,Business Angel,70867.6,29229.62,5,2,90,10.87,36,Technology,1,4,4,0,53,Low Risk,0.9773,1
+LEAD_00163,54,Spain,Family Office,18000.0,1555.96,1,4,91,22.06,6,Retail,0,7,5,1,54,High Risk,0.9465,0
+LEAD_00164,32,Spain,Individual,53726.23,28410.54,5,2,9,15.6,6,Real Estate,0,7,6,0,153,Low Risk,0.5238,1
+LEAD_00165,52,Netherlands,Business Angel,120394.81,30660.55,4,7,46,12.9,12,Finance,1,2,8,0,6,Low Risk,0.9559,1
+LEAD_00166,46,Italy,SME,74199.62,7638.63,0,3,38,7.67,12,Finance,2,5,6,1,106,Medium Risk,0.8265,1
+LEAD_00167,51,United Kingdom,SME,40024.42,16624.57,5,2,13,12.47,24,Retail,2,3,7,0,139,Low Risk,0.5916,1
+LEAD_00168,62,Netherlands,VC Analyst,57332.88,17582.85,4,2,7,11.78,12,Retail,2,4,7,1,33,Low Risk,0.8854,1
+LEAD_00169,39,Germany,SME,104421.7,66314.7,6,3,11,5.45,48,Retail,2,5,8,1,69,Low Risk,0.9812,1
+LEAD_00170,33,France,SME,94135.67,36731.1,1,2,74,11.69,24,Finance,1,7,6,1,96,Low Risk,0.972,1
+LEAD_00171,32,France,Family Office,66637.38,15785.48,2,0,97,8.18,36,Real Estate,3,6,7,0,174,Low Risk,0.9593,0
+LEAD_00172,33,Spain,Individual,62161.15,30109.63,2,0,50,16.52,36,Real Estate,0,3,8,0,88,Low Risk,0.8073,1
+LEAD_00173,41,France,Business Angel,61288.46,14387.49,3,4,67,20.84,18,Real Estate,1,6,2,0,55,Medium Risk,0.9252,1
+LEAD_00174,45,United Kingdom,Business Angel,42715.64,25433.69,3,3,41,5.64,12,Healthcare,3,3,2,0,51,Low Risk,0.9177,1
+LEAD_00175,45,Germany,Family Office,131538.15,38618.49,1,2,29,23.27,18,Healthcare,1,4,9,0,25,Medium Risk,0.7069,0
+LEAD_00176,51,France,Individual,63718.78,25068.57,3,0,37,12.23,36,Energy,1,5,6,1,105,Low Risk,0.8431,1
+LEAD_00177,42,United Kingdom,SME,117600.55,12798.08,3,3,56,7.15,24,Finance,3,4,5,0,23,Low Risk,0.9453,1
+LEAD_00178,57,United Kingdom,Family Office,128246.06,41409.26,3,9,80,17.55,12,Real Estate,0,5,3,0,178,Low Risk,0.9738,1
+LEAD_00179,39,Italy,SME,109940.88,60956.42,2,3,16,10.32,36,Finance,0,4,7,0,46,Low Risk,0.8298,1
+LEAD_00180,71,Italy,Business Angel,59893.29,32295.65,3,5,44,12.51,6,Retail,0,9,5,0,172,Low Risk,0.8615,1
+LEAD_00181,48,France,Family Office,89130.55,18526.82,6,7,50,10.57,36,Technology,1,6,5,0,141,Low Risk,0.9258,1
+LEAD_00182,32,United Kingdom,Family Office,74153.15,15488.0,2,4,71,8.1,24,Technology,2,1,3,0,176,Low Risk,0.8821,1
+LEAD_00183,30,Spain,Family Office,43370.43,23674.36,4,4,79,17.34,36,Real Estate,1,5,5,1,145,Low Risk,0.9803,1
+LEAD_00184,47,Italy,Business Angel,86352.57,52703.31,4,1,6,11.28,60,Healthcare,1,7,6,0,14,Low Risk,0.8096,1
+LEAD_00185,39,United Kingdom,Business Angel,33733.61,4532.3,3,2,18,4.38,36,Energy,1,2,9,1,158,Low Risk,0.6842,1
+LEAD_00186,49,Italy,VC Analyst,116568.78,39229.29,4,3,19,16.31,24,Healthcare,1,4,7,0,105,Low Risk,0.7182,0
+LEAD_00187,47,Germany,Business Angel,58738.39,15997.34,3,4,51,5.77,12,Finance,2,4,5,0,122,Low Risk,0.8563,1
+LEAD_00188,41,United Kingdom,Business Angel,82040.59,47279.37,3,2,66,6.08,36,Healthcare,1,2,6,1,158,Low Risk,0.9668,1
+LEAD_00189,32,United Kingdom,SME,84915.08,10835.95,6,2,3,20.16,24,Real Estate,1,4,6,0,33,Medium Risk,0.5562,1
+LEAD_00190,25,Netherlands,Business Angel,65938.33,13210.2,7,0,89,5.82,6,Retail,0,6,6,1,120,Medium Risk,0.9595,1
+LEAD_00191,37,Germany,Individual,95534.28,48618.06,6,2,100,2.0,36,Retail,4,3,3,0,31,Low Risk,0.9964,1
+LEAD_00192,51,Netherlands,SME,58378.37,6377.11,2,2,54,16.74,18,Healthcare,0,4,3,1,23,Low Risk,0.9063,1
+LEAD_00193,44,Italy,VC Analyst,105495.41,38056.96,1,2,49,11.18,6,Technology,0,2,6,1,180,Medium Risk,0.8464,1
+LEAD_00194,28,Germany,Individual,27890.71,9259.74,5,4,28,11.69,48,Real Estate,2,6,8,1,115,Low Risk,0.9214,1
+LEAD_00195,43,France,VC Analyst,79423.29,21492.63,2,2,38,11.11,24,Real Estate,3,3,2,1,54,Low Risk,0.9529,1
+LEAD_00196,46,Spain,Family Office,142862.51,43559.67,5,4,28,14.39,18,Real Estate,0,4,6,1,175,Low Risk,0.9136,1
+LEAD_00197,32,Italy,Family Office,39988.4,15278.21,3,3,32,8.48,36,Healthcare,2,4,5,0,177,Low Risk,0.7154,1
+LEAD_00198,43,United Kingdom,Family Office,51278.93,8818.92,5,1,41,21.86,48,Technology,3,4,2,1,84,Medium Risk,0.943,1
+LEAD_00199,42,France,Business Angel,92986.77,37756.13,5,3,36,4.14,6,Healthcare,0,4,5,1,56,Low Risk,0.9554,1
+LEAD_00200,29,Italy,Business Angel,81285.36,43820.65,5,6,36,15.67,36,Finance,0,6,7,0,92,Low Risk,0.8924,1
+LEAD_00201,45,Spain,SME,87272.05,44796.02,6,4,87,16.85,36,Retail,0,4,2,0,8,Low Risk,0.9833,1
+LEAD_00202,48,United Kingdom,Individual,92121.55,15450.9,6,2,66,8.44,12,Energy,1,7,5,0,150,Low Risk,0.899,1
+LEAD_00203,53,Germany,Individual,97215.25,16047.53,5,6,10,6.86,24,Energy,1,4,6,1,62,Low Risk,0.9277,1
+LEAD_00204,53,Spain,Family Office,113839.49,26508.59,5,3,70,19.1,12,Retail,0,3,11,0,54,Medium Risk,0.9449,1
+LEAD_00205,26,Netherlands,Family Office,89343.65,25535.54,2,2,72,7.05,36,Energy,3,2,3,1,163,Low Risk,0.9698,1
+LEAD_00206,31,Italy,Business Angel,66555.98,20820.02,4,5,79,9.36,48,Retail,3,4,9,0,119,Low Risk,0.9767,1
+LEAD_00207,47,United Kingdom,VC Analyst,98540.08,46060.33,4,4,93,18.32,12,Finance,1,3,3,0,108,Medium Risk,0.966,1
+LEAD_00208,47,Italy,Individual,141495.87,15891.1,2,2,63,13.21,36,Finance,1,1,3,0,88,Low Risk,0.862,1
+LEAD_00209,47,Spain,Individual,70357.82,7019.14,3,4,92,2.22,36,Finance,2,4,7,1,15,Medium Risk,0.9914,1
+LEAD_00210,75,United Kingdom,VC Analyst,40891.47,12406.02,3,2,22,23.48,18,Technology,1,5,2,1,114,Medium Risk,0.5622,1
+LEAD_00211,48,Spain,Individual,113747.82,54301.31,4,1,98,9.82,36,Real Estate,0,5,3,0,5,Low Risk,0.9828,1
+LEAD_00212,54,Italy,Individual,70786.66,13467.74,4,3,20,10.58,6,Retail,2,4,8,0,17,Low Risk,0.8215,0
+LEAD_00213,52,Netherlands,Business Angel,18000.0,8021.84,2,2,33,14.53,60,Finance,3,3,3,1,92,Low Risk,0.8514,1
+LEAD_00214,49,United Kingdom,Individual,104659.76,23873.1,6,3,15,16.75,24,Energy,0,3,8,1,117,Low Risk,0.7977,1
+LEAD_00215,38,United Kingdom,Family Office,56263.51,32918.04,4,5,7,24.77,24,Retail,1,6,10,0,131,Low Risk,0.629,1
+LEAD_00216,50,United Kingdom,Family Office,71831.34,42419.51,4,3,88,3.04,36,Energy,1,1,4,0,147,Low Risk,0.9544,1
+LEAD_00217,33,Italy,SME,86619.31,21607.51,4,2,90,17.96,24,Retail,0,5,10,0,102,Low Risk,0.9358,1
+LEAD_00218,39,France,Business Angel,81667.49,17239.72,6,0,50,17.46,48,Retail,1,4,9,1,165,Low Risk,0.9146,1
+LEAD_00219,36,Netherlands,Business Angel,99830.81,31391.13,5,2,10,12.18,24,Healthcare,1,6,4,0,149,Low Risk,0.5926,0
+LEAD_00220,42,Italy,Family Office,59757.98,12973.64,3,2,79,17.72,48,Real Estate,0,6,7,1,101,Low Risk,0.9521,1
+LEAD_00221,67,Germany,Business Angel,92958.7,43063.93,5,5,37,18.61,24,Finance,1,8,4,0,51,Low Risk,0.9574,1
+LEAD_00222,21,France,Business Angel,65915.87,36310.21,5,1,59,4.71,12,Real Estate,1,4,9,1,54,Low Risk,0.9824,1
+LEAD_00223,49,Italy,SME,100858.37,46764.25,5,1,88,23.5,48,Finance,1,1,9,0,139,Medium Risk,0.9175,1
+LEAD_00224,24,Germany,VC Analyst,96537.86,53084.21,4,2,75,3.65,36,Energy,4,7,7,1,158,Low Risk,0.9957,1
+LEAD_00225,36,Spain,Individual,42259.65,12943.52,6,2,63,6.19,36,Real Estate,2,9,7,1,90,Low Risk,0.9893,1
+LEAD_00226,53,Germany,SME,113009.37,19109.96,2,3,21,11.43,60,Real Estate,1,2,3,0,113,Low Risk,0.4757,0
+LEAD_00227,42,Netherlands,VC Analyst,56241.28,28156.19,9,1,79,24.55,6,Finance,0,5,6,0,171,High Risk,0.8218,1
+LEAD_00228,30,United Kingdom,Individual,103282.02,29483.97,2,2,79,11.15,24,Finance,0,6,3,1,36,Low Risk,0.9798,1
+LEAD_00229,34,Netherlands,Family Office,87855.06,40643.89,2,1,37,12.81,12,Real Estate,0,2,6,0,90,Low Risk,0.7758,1
+LEAD_00230,49,France,VC Analyst,139336.43,32641.93,2,0,45,21.59,24,Retail,4,10,10,0,120,Medium Risk,0.9114,1
+LEAD_00231,33,Italy,Individual,67178.69,8484.73,3,4,14,11.2,36,Finance,2,5,3,0,91,Low Risk,0.5701,0
+LEAD_00232,44,Netherlands,SME,62773.91,40537.61,6,2,43,5.93,60,Real Estate,0,2,7,0,154,Low Risk,0.7955,1
+LEAD_00233,42,Italy,Individual,74320.31,12562.72,2,3,85,10.5,24,Healthcare,1,5,8,1,98,Low Risk,0.9726,1
+LEAD_00234,34,United Kingdom,Business Angel,64388.71,41427.69,4,4,84,21.22,36,Real Estate,1,7,6,0,60,Medium Risk,0.985,1
+LEAD_00235,65,France,Individual,102997.97,65614.81,3,4,33,13.43,48,Technology,0,5,11,0,90,Low Risk,0.9466,1
+LEAD_00236,48,France,Family Office,18429.13,9813.08,9,6,3,24.58,36,Real Estate,0,5,2,0,22,Medium Risk,0.577,1
+LEAD_00237,21,Netherlands,SME,38121.12,17378.32,4,3,87,17.43,12,Retail,1,3,6,0,24,Low Risk,0.9689,1
+LEAD_00238,44,United Kingdom,VC Analyst,37626.9,15402.57,0,4,44,9.13,24,Healthcare,0,7,8,0,140,Low Risk,0.7016,1
+LEAD_00239,34,France,Individual,108260.77,62106.81,4,1,87,13.31,60,Healthcare,2,2,2,1,75,Low Risk,0.9954,1
+LEAD_00240,51,United Kingdom,SME,134871.47,33040.88,4,4,91,7.88,60,Retail,1,11,4,0,60,Low Risk,0.9909,1
+LEAD_00241,33,Germany,Family Office,71344.28,24726.38,3,5,35,8.99,36,Energy,0,6,7,0,149,Low Risk,0.7655,0
+LEAD_00242,40,Netherlands,VC Analyst,69091.24,29920.12,3,0,25,35.0,48,Retail,1,5,3,1,80,Medium Risk,0.783,0
+LEAD_00243,47,United Kingdom,Individual,77451.83,24349.2,1,1,96,19.11,12,Energy,1,6,6,0,164,High Risk,0.8807,1
+LEAD_00244,51,Italy,Family Office,115665.74,37437.22,6,5,86,18.17,12,Technology,0,4,5,1,7,Medium Risk,0.9935,1
+LEAD_00245,28,Spain,Business Angel,42542.64,11412.58,8,5,8,9.26,60,Finance,1,4,11,1,53,Low Risk,0.9424,1
+LEAD_00246,38,Germany,SME,83342.91,33471.52,3,5,62,22.42,12,Finance,1,5,5,1,156,Low Risk,0.9576,1
+LEAD_00247,36,Netherlands,SME,109131.92,61640.71,2,3,18,19.6,12,Healthcare,1,5,9,1,24,Medium Risk,0.9548,1
+LEAD_00248,34,Netherlands,Individual,92538.3,18033.05,6,3,92,24.29,24,Healthcare,2,1,10,0,53,Medium Risk,0.971,1
+LEAD_00249,61,Netherlands,Family Office,81635.36,50012.01,2,5,28,24.0,24,Energy,2,7,2,0,13,Low Risk,0.9072,1
+LEAD_00250,46,Italy,VC Analyst,110036.61,52023.1,6,4,75,4.13,24,Healthcare,0,9,3,1,78,Low Risk,0.9954,1
+LEAD_00251,28,Germany,VC Analyst,18000.0,9886.78,3,2,12,6.34,18,Real Estate,1,6,6,0,95,Low Risk,0.4421,1
+LEAD_00252,52,Italy,VC Analyst,98725.64,39196.91,3,1,64,6.98,60,Real Estate,1,6,8,1,72,Low Risk,0.9843,1
+LEAD_00253,65,France,VC Analyst,52107.35,27321.16,1,3,2,7.34,48,Technology,1,3,3,0,1,Low Risk,0.5506,1
+LEAD_00254,53,United Kingdom,Individual,18000.0,1606.22,3,3,59,14.94,18,Real Estate,1,6,5,1,104,Low Risk,0.9195,1
+LEAD_00255,25,Italy,Individual,92892.09,50763.38,4,5,37,9.6,24,Technology,2,8,4,0,115,Low Risk,0.939,1
+LEAD_00256,36,Italy,SME,123078.05,12662.17,4,5,4,25.44,36,Energy,1,8,5,0,81,Low Risk,0.6517,0
+LEAD_00257,55,France,Family Office,70189.3,41218.71,3,4,41,24.43,36,Real Estate,1,8,10,0,41,Medium Risk,0.9118,1
+LEAD_00258,34,Spain,Business Angel,108350.61,69931.52,2,2,45,12.96,18,Technology,1,6,6,0,13,Low Risk,0.957,1
+LEAD_00259,46,Spain,Individual,131429.74,32544.43,8,1,34,24.73,18,Finance,1,4,8,0,175,Medium Risk,0.6712,1
+LEAD_00260,50,United Kingdom,VC Analyst,121022.01,24190.07,3,4,87,21.93,18,Technology,1,3,10,1,27,Medium Risk,0.9912,1
+LEAD_00261,31,France,Business Angel,132398.76,68351.8,4,2,13,10.3,12,Retail,1,5,9,0,123,Low Risk,0.8106,0
+LEAD_00262,41,Germany,SME,100974.46,22641.0,4,2,7,2.0,24,Real Estate,2,5,9,0,40,Low Risk,0.7775,1
+LEAD_00263,21,Italy,VC Analyst,77640.18,44516.59,7,3,32,11.69,36,Technology,2,3,6,0,160,Low Risk,0.8912,1
+LEAD_00264,30,United Kingdom,Family Office,18931.2,2624.25,4,1,23,9.13,36,Retail,2,4,3,0,76,Low Risk,0.6793,0
+LEAD_00265,39,Spain,Business Angel,66387.81,10077.3,2,3,49,14.24,36,Energy,3,6,6,0,171,Low Risk,0.8614,1
+LEAD_00266,28,Germany,SME,45486.37,29025.6,2,3,72,13.54,18,Healthcare,5,4,11,0,52,Low Risk,0.9909,1
+LEAD_00267,59,Netherlands,Individual,150983.0,70069.42,3,10,47,13.38,36,Finance,0,6,2,1,80,Low Risk,0.995,1
+LEAD_00268,26,France,Family Office,68844.0,38740.29,4,2,37,16.14,6,Energy,1,3,8,0,34,Low Risk,0.8951,1
+LEAD_00269,37,Netherlands,VC Analyst,79312.17,21007.24,5,2,98,5.72,24,Finance,0,3,6,0,134,Low Risk,0.9373,1
+LEAD_00270,43,Italy,Business Angel,94301.99,43906.6,6,3,48,15.47,36,Finance,1,4,8,0,48,Low Risk,0.9592,1
+LEAD_00271,57,Netherlands,SME,76526.09,32042.84,6,9,29,10.36,24,Retail,2,5,10,0,146,Low Risk,0.9528,1
+LEAD_00272,26,Netherlands,Business Angel,134326.79,56927.1,6,3,37,14.2,24,Technology,1,3,7,0,81,Low Risk,0.9511,1
+LEAD_00273,54,Italy,Family Office,53207.27,24956.52,2,2,23,18.74,36,Healthcare,2,9,3,0,167,Medium Risk,0.6454,1
+LEAD_00274,42,Spain,Individual,81811.26,33375.29,2,2,38,5.65,48,Technology,0,3,14,0,7,Low Risk,0.8525,1
+LEAD_00275,31,Netherlands,Individual,49013.53,15908.1,5,2,93,11.31,24,Technology,1,4,2,1,6,Low Risk,0.9894,1
+LEAD_00276,47,Spain,Family Office,28799.21,6833.36,4,2,44,12.29,36,Real Estate,1,5,6,0,53,Low Risk,0.839,1
+LEAD_00277,44,United Kingdom,VC Analyst,53588.08,27763.52,3,2,5,9.91,60,Technology,1,1,8,1,1,Low Risk,0.8277,0
+LEAD_00278,35,Netherlands,Business Angel,73703.71,15402.25,3,4,52,18.4,36,Healthcare,2,2,5,1,29,Medium Risk,0.9643,1
+LEAD_00279,42,Netherlands,VC Analyst,59974.42,28466.38,5,1,40,8.68,24,Energy,3,5,8,0,92,Low Risk,0.8799,1
+LEAD_00280,37,Italy,SME,50765.27,10812.99,1,0,11,9.67,6,Retail,0,6,3,0,103,Medium Risk,0.1687,1
+LEAD_00281,43,Italy,VC Analyst,25778.89,11250.89,3,2,78,8.74,18,Technology,0,3,7,0,123,Low Risk,0.828,1
+LEAD_00282,49,Netherlands,Family Office,72091.3,36466.27,7,7,2,19.55,24,Healthcare,2,5,3,0,102,Low Risk,0.8294,1
+LEAD_00283,59,Netherlands,Individual,22334.79,4571.19,5,2,35,10.05,36,Technology,1,5,9,0,98,Low Risk,0.679,1
+LEAD_00284,28,Italy,Family Office,101601.96,11599.66,6,2,45,15.76,24,Retail,0,6,8,1,177,Low Risk,0.898,1
+LEAD_00285,65,Italy,Family Office,77885.39,12045.37,5,3,49,24.85,60,Finance,1,1,3,1,59,Medium Risk,0.8944,1
+LEAD_00286,21,Germany,Business Angel,23985.7,10203.96,4,3,35,12.55,18,Retail,0,6,4,0,141,Low Risk,0.6059,1
+LEAD_00287,40,France,Family Office,64177.68,36208.05,4,2,92,19.67,36,Technology,2,5,6,0,45,Medium Risk,0.9847,1
+LEAD_00288,48,Germany,SME,48674.53,5142.38,4,4,72,23.03,18,Real Estate,2,7,6,0,174,Medium Risk,0.8709,1
+LEAD_00289,45,Netherlands,Business Angel,86171.11,42953.39,5,5,32,19.16,24,Finance,1,2,9,1,122,Low Risk,0.9527,1
+LEAD_00290,35,France,Business Angel,121915.77,33472.17,3,4,68,12.9,36,Healthcare,2,2,8,0,23,Low Risk,0.9736,1
+LEAD_00291,39,Germany,VC Analyst,18000.0,6349.7,5,2,71,16.85,18,Retail,1,3,12,0,32,Low Risk,0.945,1
+LEAD_00292,36,United Kingdom,Family Office,79025.91,48162.34,5,5,39,5.28,12,Technology,1,2,8,1,72,Low Risk,0.9842,1
+LEAD_00293,35,France,VC Analyst,69395.35,18682.88,0,2,48,8.32,24,Finance,2,4,8,1,111,Low Risk,0.907,1
+LEAD_00294,51,Italy,VC Analyst,98496.9,34005.27,5,2,91,9.37,24,Finance,1,3,7,0,75,Low Risk,0.9817,1
+LEAD_00295,45,France,Business Angel,82461.88,7240.07,2,4,37,26.44,36,Energy,2,5,5,1,141,Medium Risk,0.8,1
+LEAD_00296,34,Italy,VC Analyst,48681.07,6158.7,6,4,60,8.12,60,Finance,1,5,8,1,53,Low Risk,0.9819,1
+LEAD_00297,51,United Kingdom,VC Analyst,63833.11,14515.47,4,2,81,8.04,6,Retail,1,5,5,0,20,Medium Risk,0.9447,1
+LEAD_00298,45,Netherlands,Business Angel,47139.1,4519.5,3,6,74,6.74,24,Healthcare,3,7,3,1,129,Low Risk,0.986,1
+LEAD_00299,50,France,Business Angel,112660.25,49557.43,5,3,4,16.36,36,Technology,1,4,4,1,57,Low Risk,0.9268,1
+LEAD_00300,48,Spain,Individual,75745.91,24469.49,7,7,23,13.86,60,Retail,0,4,7,1,66,Low Risk,0.9657,1
+LEAD_00301,32,Italy,Family Office,141541.67,55547.0,4,1,14,19.52,60,Finance,1,3,3,1,139,Medium Risk,0.7988,1
+LEAD_00302,35,France,Individual,72876.87,13084.96,2,1,5,17.03,36,Healthcare,1,6,8,0,46,Low Risk,0.5504,0
+LEAD_00303,50,Germany,Business Angel,50205.76,12485.23,5,2,66,4.72,24,Energy,4,4,4,0,30,Low Risk,0.9721,1
+LEAD_00304,48,France,SME,22020.0,10093.53,3,0,24,8.16,12,Technology,1,5,15,1,7,Low Risk,0.8911,1
+LEAD_00305,41,Italy,VC Analyst,18000.0,11344.01,0,4,18,21.19,18,Real Estate,0,5,6,1,152,Medium Risk,0.6067,1
+LEAD_00306,43,Spain,VC Analyst,19555.24,2126.39,3,5,27,11.78,24,Finance,2,7,10,1,95,Low Risk,0.9144,1
+LEAD_00307,56,Spain,Business Angel,84349.43,49556.9,9,2,24,20.13,36,Finance,2,3,6,1,176,Medium Risk,0.9458,1
+LEAD_00308,35,Germany,VC Analyst,92805.38,37940.91,4,1,29,12.1,24,Energy,2,7,4,0,43,Low Risk,0.8941,1
+LEAD_00309,48,United Kingdom,Individual,19658.33,7891.53,5,2,11,7.19,36,Healthcare,1,3,6,1,79,Low Risk,0.8295,1
+LEAD_00310,39,Spain,VC Analyst,106326.34,38826.0,4,9,18,11.18,24,Energy,0,6,9,0,36,Low Risk,0.9359,1
+LEAD_00311,39,Netherlands,SME,58092.86,6945.27,2,3,4,7.19,36,Healthcare,0,6,3,0,129,Low Risk,0.2638,0
+LEAD_00312,54,United Kingdom,Family Office,80137.76,10516.46,3,2,33,9.61,12,Technology,1,3,7,1,7,Low Risk,0.9027,1
+LEAD_00313,51,Italy,Individual,131427.72,55530.82,4,6,78,14.21,12,Finance,0,5,6,1,44,Low Risk,0.996,1
+LEAD_00314,50,France,Family Office,106389.38,29187.54,5,5,42,16.07,12,Real Estate,0,4,6,0,61,Low Risk,0.9145,1
+LEAD_00315,56,United Kingdom,Family Office,65601.43,39547.35,4,1,32,3.46,48,Energy,1,7,1,0,26,Low Risk,0.8555,0
+LEAD_00316,42,Netherlands,SME,43808.27,13657.52,5,1,51,12.9,6,Retail,1,6,6,0,107,Low Risk,0.7835,1
+LEAD_00317,49,Italy,SME,18000.0,2910.07,4,4,4,9.48,36,Real Estate,1,4,7,0,107,Low Risk,0.4213,1
+LEAD_00318,38,Italy,SME,49829.63,24286.45,4,0,20,9.11,12,Real Estate,0,3,7,0,121,Low Risk,0.4079,0
+LEAD_00319,45,Italy,SME,67610.44,16714.07,5,1,85,13.8,24,Finance,2,4,8,0,158,Low Risk,0.9449,1
+LEAD_00320,40,Netherlands,Individual,40448.72,15351.02,5,1,67,9.7,48,Finance,0,3,10,0,1,Low Risk,0.9088,1
+LEAD_00321,43,Germany,SME,70406.01,33637.51,3,2,89,21.29,24,Retail,0,10,5,0,63,Medium Risk,0.9714,1
+LEAD_00322,48,Netherlands,Individual,77689.82,46081.76,3,6,68,20.13,12,Real Estate,3,4,11,1,15,Low Risk,0.9976,1
+LEAD_00323,32,Germany,VC Analyst,67130.04,35682.9,2,2,62,20.09,18,Technology,3,1,4,0,55,Medium Risk,0.9422,1
+LEAD_00324,65,United Kingdom,Family Office,52249.91,24323.68,1,8,58,10.03,60,Retail,1,3,5,1,57,Low Risk,0.9851,1
+LEAD_00325,30,Italy,VC Analyst,80902.91,37813.29,6,2,47,7.23,24,Real Estate,2,4,7,1,117,Low Risk,0.9674,1
+LEAD_00326,28,United Kingdom,VC Analyst,90467.92,56015.66,3,1,75,13.49,24,Healthcare,1,4,7,1,20,Low Risk,0.9913,1
+LEAD_00327,54,Spain,Business Angel,36836.03,9158.16,3,3,80,12.1,24,Retail,1,4,9,1,150,Medium Risk,0.9589,0
+LEAD_00328,50,United Kingdom,VC Analyst,124382.63,10029.46,3,2,59,9.35,18,Healthcare,1,5,3,0,89,Low Risk,0.8793,1
+LEAD_00329,48,France,VC Analyst,71549.42,16815.12,5,2,100,5.95,12,Healthcare,2,5,5,0,178,Low Risk,0.9701,1
+LEAD_00330,48,Italy,Business Angel,75659.74,15449.57,4,1,6,12.75,36,Healthcare,0,7,6,1,117,Low Risk,0.6145,1
+LEAD_00331,41,United Kingdom,VC Analyst,99787.5,45627.41,6,4,95,10.58,36,Energy,1,5,2,0,164,Low Risk,0.9821,1
+LEAD_00332,32,Germany,Business Angel,83162.56,36692.62,3,3,40,17.13,18,Technology,2,11,6,0,165,Low Risk,0.9127,1
+LEAD_00333,42,France,Individual,108359.78,45323.97,1,1,77,16.99,36,Energy,1,4,5,0,174,Medium Risk,0.8858,1
+LEAD_00334,34,United Kingdom,Family Office,85049.35,7591.4,3,2,23,19.6,48,Energy,1,3,3,1,119,Medium Risk,0.6352,1
+LEAD_00335,52,United Kingdom,SME,53564.69,26536.13,7,2,52,5.44,60,Healthcare,3,4,9,0,155,Low Risk,0.9401,1
+LEAD_00336,40,United Kingdom,VC Analyst,87652.62,23176.43,5,2,4,15.41,12,Technology,1,0,5,0,147,Low Risk,0.3845,0
+LEAD_00337,32,Netherlands,Individual,34969.58,16053.9,4,4,37,8.64,18,Technology,1,6,2,0,83,Low Risk,0.8672,1
+LEAD_00338,38,Netherlands,Family Office,78799.59,31303.11,6,8,42,5.68,48,Real Estate,1,7,8,1,16,Low Risk,0.9924,1
+LEAD_00339,46,Netherlands,Individual,73836.95,20331.49,6,5,44,10.43,12,Retail,1,1,2,0,54,Low Risk,0.9045,1
+LEAD_00340,35,Germany,Business Angel,67715.91,10611.66,2,2,97,19.41,6,Energy,1,5,2,1,95,High Risk,0.9432,0
+LEAD_00341,32,United Kingdom,Individual,70501.19,9434.38,3,4,42,10.77,48,Retail,1,6,5,1,162,Low Risk,0.9017,1
+LEAD_00342,44,Netherlands,VC Analyst,18000.0,9971.38,6,2,29,22.39,18,Retail,1,4,3,0,79,Medium Risk,0.614,1
+LEAD_00343,44,Spain,VC Analyst,55794.63,33671.31,4,3,19,16.29,18,Technology,2,3,6,0,179,Low Risk,0.7343,1
+LEAD_00344,36,Spain,SME,78249.57,35241.98,1,3,84,10.64,24,Finance,0,3,5,0,36,Medium Risk,0.9411,1
+LEAD_00345,36,Spain,SME,80594.97,11199.27,2,6,32,19.96,48,Retail,2,3,6,1,127,Low Risk,0.9097,1
+LEAD_00346,44,United Kingdom,VC Analyst,39031.37,12066.76,5,7,44,15.67,18,Energy,0,4,8,0,90,Low Risk,0.9221,1
+LEAD_00347,26,France,Individual,119299.77,59112.48,3,3,55,7.4,48,Retail,3,6,3,1,94,Low Risk,0.987,1
+LEAD_00348,26,Germany,VC Analyst,44683.88,23436.6,5,3,80,24.15,24,Technology,1,3,10,1,159,Medium Risk,0.9614,1
+LEAD_00349,34,Spain,Individual,108931.0,16054.75,4,2,5,14.56,24,Finance,0,4,4,0,89,Low Risk,0.4966,0
+LEAD_00350,39,Spain,VC Analyst,89951.8,7197.72,5,2,46,13.11,18,Retail,2,6,4,0,132,Low Risk,0.799,0
+LEAD_00351,45,Netherlands,Family Office,52382.04,25453.38,5,1,76,7.87,12,Finance,2,5,2,0,12,Low Risk,0.9653,1
+LEAD_00352,58,France,Individual,137135.88,38845.08,3,4,45,20.08,24,Finance,0,7,5,1,61,Medium Risk,0.9656,1
+LEAD_00353,51,Spain,Business Angel,33222.71,7476.92,6,3,21,16.1,24,Healthcare,1,5,3,1,147,Low Risk,0.8072,1
+LEAD_00354,40,Germany,Business Angel,107170.4,9361.5,6,1,78,16.78,48,Real Estate,0,1,5,0,119,Medium Risk,0.7675,0
+LEAD_00355,41,France,SME,110020.38,42684.68,4,4,22,9.95,24,Retail,1,8,5,0,9,Low Risk,0.9111,1
+LEAD_00356,30,Italy,Family Office,51528.29,29121.52,2,1,30,18.0,24,Retail,2,6,5,1,25,Low Risk,0.9415,1
+LEAD_00357,41,Germany,Business Angel,123736.29,77440.36,3,5,23,18.47,18,Real Estate,2,4,3,0,54,Low Risk,0.9616,1
+LEAD_00358,38,Germany,VC Analyst,66248.37,26663.29,5,4,5,8.99,36,Technology,0,10,6,1,112,Low Risk,0.8336,1
+LEAD_00359,45,United Kingdom,Business Angel,85104.28,31764.57,5,3,63,4.5,24,Technology,2,3,10,1,175,Low Risk,0.9807,1
+LEAD_00360,32,Italy,VC Analyst,84111.26,10806.79,3,5,93,16.49,18,Retail,0,5,1,0,41,Low Risk,0.9639,1
+LEAD_00361,47,Italy,Family Office,70299.19,27617.56,3,0,59,3.56,48,Retail,1,6,7,0,179,Low Risk,0.8243,1
+LEAD_00362,58,France,SME,103378.29,30660.77,3,1,94,13.91,24,Real Estate,1,5,3,0,50,Low Risk,0.972,1
+LEAD_00363,40,Spain,Business Angel,102772.11,43787.82,2,1,82,10.32,24,Finance,0,7,3,0,117,Low Risk,0.9125,1
+LEAD_00364,46,Italy,SME,18000.0,5428.33,4,4,52,20.31,24,Technology,2,6,4,0,135,Medium Risk,0.8228,1
+LEAD_00365,49,France,Family Office,120651.91,26177.91,1,2,65,10.64,36,Retail,2,3,10,1,27,Low Risk,0.982,1
+LEAD_00366,37,Italy,Individual,18000.0,2414.34,6,6,39,19.64,18,Healthcare,1,8,10,0,176,Medium Risk,0.8475,1
+LEAD_00367,44,Netherlands,Family Office,111139.12,28840.99,5,1,81,9.91,6,Healthcare,0,6,2,0,111,Medium Risk,0.8717,0
+LEAD_00368,42,Germany,Family Office,114434.68,15458.7,4,4,3,19.0,36,Real Estate,1,7,4,0,55,Medium Risk,0.646,1
+LEAD_00369,43,Netherlands,Family Office,36816.17,6657.51,2,4,42,25.36,12,Technology,0,6,6,1,107,Medium Risk,0.7264,1
+LEAD_00370,33,Italy,Individual,60621.5,38966.39,4,1,71,6.59,36,Technology,0,4,6,0,134,Low Risk,0.8797,1
+LEAD_00371,42,Spain,Individual,36300.34,12093.06,5,2,27,14.75,12,Retail,1,6,7,1,163,Low Risk,0.8503,1
+LEAD_00372,47,France,Family Office,67477.76,25855.24,5,3,28,29.49,18,Retail,0,6,4,0,160,Medium Risk,0.4866,1
+LEAD_00373,57,Spain,Individual,64218.8,37116.06,5,8,54,13.4,6,Finance,0,4,6,1,6,Low Risk,0.9903,1
+LEAD_00374,52,United Kingdom,VC Analyst,102288.12,66228.93,6,0,95,13.37,24,Technology,2,3,6,1,18,Low Risk,0.9977,1
+LEAD_00375,65,Spain,Family Office,120860.81,49812.45,6,1,15,17.73,36,Real Estate,1,6,8,1,159,Low Risk,0.9047,1
+LEAD_00376,33,Spain,Business Angel,123848.93,67263.6,4,3,53,13.25,12,Technology,3,2,10,0,52,Low Risk,0.9868,1
+LEAD_00377,51,France,VC Analyst,55324.12,14735.93,4,1,72,2.76,18,Retail,0,7,3,0,144,Low Risk,0.8188,1
+LEAD_00378,44,Netherlands,Family Office,67677.23,17208.56,5,4,70,19.79,60,Technology,1,6,3,0,81,Medium Risk,0.9517,1
+LEAD_00379,66,Germany,Business Angel,18000.0,5571.74,6,4,92,2.0,24,Healthcare,2,2,4,0,180,Medium Risk,0.9458,1
+LEAD_00380,33,Netherlands,Business Angel,46794.55,21681.28,4,0,4,10.5,36,Real Estate,1,6,5,0,133,Low Risk,0.3757,1
+LEAD_00381,32,Italy,SME,108769.81,50996.65,6,1,94,20.24,60,Energy,1,3,4,0,145,Medium Risk,0.9628,1
+LEAD_00382,35,Italy,SME,131545.4,34160.56,2,6,17,10.86,60,Real Estate,1,5,8,0,159,Low Risk,0.763,1
+LEAD_00383,21,France,Business Angel,31797.79,4958.22,3,5,34,8.84,48,Real Estate,0,6,10,1,16,Low Risk,0.9373,1
+LEAD_00384,36,France,Family Office,54263.75,23901.33,4,2,6,18.28,18,Retail,0,3,7,1,21,Medium Risk,0.7572,0
+LEAD_00385,33,Netherlands,Family Office,74075.8,11344.39,5,3,36,7.89,60,Energy,1,6,5,0,169,Low Risk,0.7337,1
+LEAD_00386,43,Germany,Family Office,84805.64,34748.32,4,7,99,5.67,36,Retail,1,7,7,1,39,Low Risk,0.9985,1
+LEAD_00387,45,Germany,Family Office,46663.88,22177.04,6,1,39,14.65,48,Energy,0,4,3,0,37,Low Risk,0.7924,1
+LEAD_00388,62,United Kingdom,Business Angel,89842.14,43065.7,2,4,80,11.9,6,Healthcare,2,3,6,1,169,Medium Risk,0.9849,1
+LEAD_00389,52,Italy,Individual,58415.62,29761.54,7,3,66,5.54,60,Finance,0,9,5,0,53,Low Risk,0.9694,0
+LEAD_00390,35,Italy,Individual,74494.17,43022.61,2,2,8,16.82,36,Real Estate,1,7,7,1,74,Low Risk,0.9142,1
+LEAD_00391,32,United Kingdom,Family Office,94119.95,34351.58,3,2,15,15.79,36,Real Estate,1,6,7,0,32,Low Risk,0.7915,1
+LEAD_00392,47,France,SME,75224.78,37329.7,7,3,63,10.84,12,Real Estate,1,11,2,1,25,Low Risk,0.9933,1
+LEAD_00393,27,Italy,Business Angel,59726.49,25857.3,2,6,91,11.25,12,Real Estate,2,1,8,0,64,Low Risk,0.9876,1
+LEAD_00394,62,Spain,Individual,71163.66,13263.82,3,4,80,15.82,60,Healthcare,2,7,5,0,161,Low Risk,0.9513,1
+LEAD_00395,54,France,Business Angel,71907.3,6805.53,2,1,65,20.14,24,Real Estate,0,7,3,1,103,Medium Risk,0.8423,1
+LEAD_00396,36,France,SME,62049.61,15027.71,5,3,59,11.3,18,Energy,2,4,7,1,102,Low Risk,0.9645,1
+LEAD_00397,23,Germany,Business Angel,65942.14,21927.69,1,3,10,16.93,48,Energy,1,4,7,0,38,Low Risk,0.6521,1
+LEAD_00398,56,Netherlands,SME,130952.65,56538.86,4,1,7,16.39,12,Technology,3,2,6,0,92,Low Risk,0.7462,1
+LEAD_00399,40,United Kingdom,SME,94632.18,53417.67,2,2,74,18.28,18,Healthcare,2,6,8,1,79,Medium Risk,0.9933,1
+LEAD_00400,55,Netherlands,VC Analyst,64658.19,12405.32,4,1,76,13.24,18,Technology,2,5,9,0,136,Low Risk,0.9191,1
+LEAD_00401,24,Netherlands,SME,99393.4,15064.4,4,2,81,7.53,18,Real Estate,0,6,9,1,1,Low Risk,0.9842,1
+LEAD_00402,35,France,VC Analyst,63316.32,39837.59,3,4,12,10.23,18,Healthcare,0,9,4,1,59,Low Risk,0.9286,1
+LEAD_00403,42,Germany,SME,116059.36,16432.31,3,0,79,15.06,12,Healthcare,3,6,4,0,35,Low Risk,0.965,1
+LEAD_00404,42,Spain,SME,87937.48,31019.06,3,2,46,23.91,12,Finance,2,6,4,1,16,Medium Risk,0.9471,1
+LEAD_00405,37,Spain,Business Angel,71244.42,29478.9,4,0,32,10.1,36,Finance,0,7,4,0,142,Low Risk,0.5859,1
+LEAD_00406,48,Italy,VC Analyst,90670.09,35232.89,4,5,32,17.83,48,Technology,1,6,14,1,5,Low Risk,0.9831,1
+LEAD_00407,30,United Kingdom,Individual,20019.33,2583.26,3,1,90,11.03,24,Technology,0,8,7,0,80,Medium Risk,0.9272,1
+LEAD_00408,40,United Kingdom,Individual,35563.14,4001.04,5,1,78,13.66,18,Energy,2,2,5,0,21,Medium Risk,0.9255,1
+LEAD_00409,43,Germany,Business Angel,33212.62,4653.94,3,1,90,22.09,12,Energy,1,5,5,0,58,High Risk,0.8464,0
+LEAD_00410,47,Italy,Individual,80003.01,33104.04,5,5,61,17.59,48,Retail,1,10,5,1,57,Low Risk,0.9934,1
+LEAD_00411,49,Netherlands,Individual,135638.02,52936.34,1,2,69,5.55,60,Retail,0,3,5,1,139,Low Risk,0.9551,1
+LEAD_00412,29,United Kingdom,SME,153095.51,32644.9,6,2,61,9.57,18,Retail,2,6,9,0,71,Low Risk,0.9761,1
+LEAD_00413,25,Italy,Family Office,97331.79,43169.69,6,2,46,20.54,18,Energy,3,6,8,1,121,Medium Risk,0.9781,1
+LEAD_00414,56,Germany,Family Office,92529.56,50654.24,2,1,68,13.85,24,Healthcare,0,7,3,0,136,Low Risk,0.8835,0
+LEAD_00415,45,Italy,Individual,18000.0,1866.6,6,2,92,6.11,36,Real Estate,0,3,3,0,142,Medium Risk,0.8503,1
+LEAD_00416,33,France,Business Angel,56006.42,20382.64,6,1,55,8.09,24,Technology,1,10,8,1,177,Low Risk,0.9621,1
+LEAD_00417,59,France,Business Angel,47427.57,22428.83,4,8,1,17.22,24,Energy,0,4,11,0,108,Low Risk,0.6538,1
+LEAD_00418,43,France,VC Analyst,53270.33,11922.85,2,10,77,18.97,36,Healthcare,0,5,8,0,161,Medium Risk,0.9444,1
+LEAD_00419,54,France,Business Angel,69114.97,17654.0,3,3,67,13.11,60,Finance,0,1,5,0,152,Low Risk,0.7801,1
+LEAD_00420,42,Spain,Business Angel,58476.83,25131.8,5,3,49,27.85,12,Real Estate,1,4,4,0,38,Medium Risk,0.8393,1
+LEAD_00421,64,Netherlands,SME,18000.0,10652.82,3,5,25,17.94,60,Finance,0,4,6,0,79,Low Risk,0.7448,1
+LEAD_00422,61,Spain,SME,101176.86,54803.15,1,0,16,11.54,18,Retail,2,6,4,1,50,Low Risk,0.9296,0
+LEAD_00423,39,United Kingdom,Individual,37453.99,15445.43,3,2,85,8.11,36,Finance,1,2,4,1,89,Low Risk,0.9809,1
+LEAD_00424,52,Spain,Business Angel,83373.64,41372.2,4,3,13,7.15,24,Real Estate,4,5,7,0,64,Low Risk,0.9376,1
+LEAD_00425,49,Netherlands,Family Office,147592.89,42499.2,4,1,52,15.01,24,Healthcare,0,5,0,0,125,Low Risk,0.7672,0
+LEAD_00426,57,Italy,Business Angel,42821.54,19070.59,5,0,36,10.07,36,Finance,1,5,3,1,130,Low Risk,0.8302,0
+LEAD_00427,31,Italy,Business Angel,18000.0,6223.02,4,1,72,23.04,18,Healthcare,4,7,2,1,167,Medium Risk,0.9524,1
+LEAD_00428,49,Spain,Individual,64989.85,12235.22,1,2,44,21.8,12,Finance,1,7,1,0,142,Medium Risk,0.571,1
+LEAD_00429,53,Italy,Family Office,113533.59,54495.08,4,0,83,16.8,24,Energy,1,6,6,0,140,Low Risk,0.958,1
+LEAD_00430,22,Netherlands,Individual,143542.16,57012.77,2,6,47,5.93,24,Retail,4,4,8,1,81,Low Risk,0.9965,1
+LEAD_00431,28,United Kingdom,Business Angel,31965.76,9091.52,4,5,80,8.97,12,Real Estate,1,5,4,0,78,Low Risk,0.9679,1
+LEAD_00432,21,Germany,Family Office,92384.47,55381.1,2,3,76,20.53,60,Technology,1,2,6,0,179,Medium Risk,0.9331,1
+LEAD_00433,39,Spain,Business Angel,58714.13,5397.73,3,3,20,9.62,12,Real Estate,2,4,6,0,10,Low Risk,0.7512,0
+LEAD_00434,49,France,Individual,71291.81,18535.21,2,1,18,19.73,18,Finance,3,9,8,1,44,Medium Risk,0.9298,1
+LEAD_00435,58,Italy,Individual,167552.02,18836.6,4,2,54,15.85,12,Finance,2,6,4,1,40,Low Risk,0.9766,1
+LEAD_00436,42,Italy,SME,22396.04,11576.97,3,6,12,13.31,24,Retail,2,4,6,0,109,Low Risk,0.6725,1
+LEAD_00437,59,Germany,Family Office,83880.89,40279.71,6,2,25,8.78,18,Energy,1,8,9,0,70,Low Risk,0.9207,0
+LEAD_00438,26,United Kingdom,SME,91369.26,24566.52,3,5,60,12.43,24,Energy,2,5,10,0,31,Low Risk,0.974,1
+LEAD_00439,23,Italy,Family Office,113002.52,52560.62,6,5,75,14.14,12,Real Estate,3,8,7,0,37,Low Risk,0.9965,1
+LEAD_00440,41,France,VC Analyst,78429.41,23974.63,2,2,86,19.2,6,Technology,0,3,10,1,171,High Risk,0.934,1
+LEAD_00441,46,Germany,Family Office,85781.77,43840.03,5,5,34,7.69,36,Retail,1,3,9,0,109,Low Risk,0.8885,1
+LEAD_00442,41,Italy,Business Angel,61292.3,20771.02,4,5,13,11.42,36,Real Estate,1,3,8,0,97,Low Risk,0.6443,1
+LEAD_00443,21,Netherlands,Family Office,84419.44,26592.08,7,4,38,13.27,18,Technology,2,5,5,0,71,Low Risk,0.9505,1
+LEAD_00444,41,Netherlands,SME,62988.27,38598.96,4,4,12,16.98,6,Healthcare,3,8,5,0,38,Low Risk,0.9292,1
+LEAD_00445,27,France,Individual,96755.02,21576.47,2,1,36,7.55,48,Finance,4,9,8,0,8,Low Risk,0.9421,1
+LEAD_00446,49,Netherlands,Individual,62063.64,9226.07,4,0,28,5.1,12,Healthcare,2,7,5,0,34,Low Risk,0.7774,1
+LEAD_00447,46,Italy,Family Office,88198.51,36442.7,8,1,91,17.04,60,Real Estate,2,4,3,0,145,Low Risk,0.9748,1
+LEAD_00448,31,France,VC Analyst,73975.8,46790.69,3,1,39,3.89,24,Technology,0,6,8,0,17,Low Risk,0.8813,1
+LEAD_00449,36,Netherlands,Individual,114411.76,33793.61,2,4,77,20.71,18,Technology,0,7,2,1,94,Medium Risk,0.963,1
+LEAD_00450,30,Germany,Individual,73201.22,8444.56,5,1,43,12.06,36,Healthcare,1,2,3,0,82,Low Risk,0.7696,1
+LEAD_00451,41,United Kingdom,Individual,18000.0,4921.27,4,4,91,3.71,48,Energy,0,3,9,0,53,Medium Risk,0.9525,1
+LEAD_00452,52,Spain,VC Analyst,119167.25,43898.96,2,3,31,10.12,18,Energy,2,2,3,0,143,Low Risk,0.7725,0
+LEAD_00453,31,Netherlands,SME,43299.37,7460.31,6,1,2,15.27,18,Retail,2,4,4,0,64,Low Risk,0.605,1
+LEAD_00454,47,Spain,Family Office,52118.18,23719.94,3,7,82,9.8,24,Healthcare,1,5,9,0,109,Low Risk,0.9716,1
+LEAD_00455,36,United Kingdom,VC Analyst,54151.85,35129.23,2,2,90,13.12,60,Energy,1,6,2,0,57,Low Risk,0.9736,1
+LEAD_00456,33,Italy,Family Office,123105.33,41547.0,8,7,42,17.44,36,Technology,1,4,2,1,148,Low Risk,0.9791,1
+LEAD_00457,40,Germany,Business Angel,18000.0,5079.51,5,3,31,11.79,12,Real Estate,2,0,4,0,61,Low Risk,0.7862,0
+LEAD_00458,30,France,Family Office,184821.2,56999.11,4,4,61,7.38,12,Energy,3,6,10,0,25,Low Risk,0.9922,1
+LEAD_00459,35,Germany,Individual,111961.99,16305.4,2,3,56,11.21,12,Retail,4,4,2,0,78,Low Risk,0.9534,0
+LEAD_00460,28,United Kingdom,VC Analyst,82813.36,48318.78,3,3,86,21.49,18,Technology,1,3,6,0,27,Medium Risk,0.9783,1
+LEAD_00461,63,Italy,VC Analyst,73078.71,23125.8,6,2,100,23.11,12,Retail,1,5,4,0,175,Medium Risk,0.9314,0
+LEAD_00462,42,Italy,SME,84994.39,25561.76,0,3,83,2.0,36,Real Estate,1,6,5,0,99,Medium Risk,0.897,0
+LEAD_00463,34,United Kingdom,Business Angel,93239.28,42519.3,3,3,14,19.55,12,Technology,3,4,2,1,28,Medium Risk,0.9439,1
+LEAD_00464,44,Germany,SME,97582.55,32393.41,3,4,14,14.5,18,Finance,0,5,4,0,134,Low Risk,0.5572,0
+LEAD_00465,40,Spain,SME,94446.16,42452.9,5,2,29,18.54,24,Real Estate,0,4,5,1,41,Medium Risk,0.9246,1
+LEAD_00466,39,Germany,Business Angel,78135.32,8987.47,0,1,81,9.7,18,Finance,1,4,12,1,59,High Risk,0.953,1
+LEAD_00467,48,Netherlands,Individual,68093.16,37030.58,5,3,50,2.39,6,Energy,1,4,7,0,78,Low Risk,0.9471,1
+LEAD_00468,50,Italy,VC Analyst,69705.44,42944.63,4,5,50,16.51,12,Retail,2,1,9,0,49,Low Risk,0.9702,1
+LEAD_00469,36,Italy,Family Office,68178.21,30666.3,2,5,63,7.35,12,Energy,0,6,4,0,108,Low Risk,0.8851,1
+LEAD_00470,35,Netherlands,Business Angel,114681.95,71573.3,4,1,73,4.67,48,Technology,0,5,6,1,100,Low Risk,0.9829,1
+LEAD_00471,38,Netherlands,SME,95774.49,15928.87,6,1,65,5.09,36,Healthcare,1,4,7,0,5,Low Risk,0.9336,1
+LEAD_00472,21,United Kingdom,Family Office,18000.0,6338.29,8,5,68,16.61,6,Technology,2,6,6,0,11,Low Risk,0.9807,1
+LEAD_00473,25,Germany,Business Angel,97956.53,41438.54,3,2,71,13.84,18,Retail,1,5,7,1,86,Low Risk,0.9889,1
+LEAD_00474,57,Spain,Business Angel,81815.77,33674.54,2,9,11,17.69,18,Retail,1,1,7,1,40,Low Risk,0.9533,1
+LEAD_00475,60,Germany,Individual,74345.19,22960.26,3,1,14,17.01,24,Retail,1,3,8,0,114,Low Risk,0.4611,0
+LEAD_00476,39,Netherlands,Individual,61401.85,16744.78,3,5,83,10.47,24,Finance,1,6,3,0,70,Low Risk,0.9738,1
+LEAD_00477,48,Italy,VC Analyst,114343.95,17413.41,2,7,3,12.58,24,Retail,2,5,10,1,167,Low Risk,0.8798,1
+LEAD_00478,45,Germany,VC Analyst,108163.43,32805.23,1,4,8,9.93,18,Real Estate,2,2,4,0,70,Low Risk,0.7408,1
+LEAD_00479,75,Italy,Family Office,47949.28,8281.64,7,4,93,11.74,12,Healthcare,4,6,11,0,110,Medium Risk,0.9885,1
+LEAD_00480,54,Italy,VC Analyst,89246.83,44497.44,5,2,43,7.2,36,Technology,0,6,5,1,20,Low Risk,0.9695,1
+LEAD_00481,40,France,Business Angel,40992.01,8158.79,8,5,9,15.34,48,Finance,1,4,8,0,132,Low Risk,0.668,1
+LEAD_00482,31,Spain,Business Angel,26713.36,3028.82,3,4,19,19.45,60,Finance,0,5,7,0,13,Medium Risk,0.5916,0
+LEAD_00483,24,United Kingdom,Business Angel,53064.9,20952.61,4,7,12,8.1,6,Energy,2,2,7,1,49,Low Risk,0.9545,1
+LEAD_00484,44,Netherlands,Business Angel,105183.77,44101.55,5,3,27,20.69,36,Technology,2,9,9,0,76,Medium Risk,0.9457,1
+LEAD_00485,33,Spain,Individual,108359.38,62522.33,7,5,58,13.68,36,Technology,0,4,9,0,9,Low Risk,0.9845,1
+LEAD_00486,26,Germany,Business Angel,92957.99,38008.62,5,5,25,14.45,60,Retail,1,2,9,1,59,Low Risk,0.9688,1
+LEAD_00487,34,Netherlands,Business Angel,100378.35,27797.18,1,2,45,2.8,12,Retail,1,1,3,0,116,Low Risk,0.6411,1
+LEAD_00488,30,Netherlands,Business Angel,93066.24,50043.28,3,4,48,2.16,36,Finance,0,5,7,1,3,Low Risk,0.9804,1
+LEAD_00489,60,France,SME,52548.14,20386.52,3,2,50,13.86,6,Technology,2,2,8,1,11,Low Risk,0.9674,1
+LEAD_00490,51,Italy,Family Office,90117.29,11281.76,7,4,81,17.74,24,Retail,0,8,4,1,5,Low Risk,0.9907,1
+LEAD_00491,41,Spain,Family Office,103014.33,41466.85,3,0,44,8.97,18,Energy,2,6,3,0,163,Low Risk,0.82,1
+LEAD_00492,58,Italy,Business Angel,101400.2,60593.78,4,3,59,23.02,36,Healthcare,1,4,7,1,113,Medium Risk,0.9616,1
+LEAD_00493,42,Italy,Business Angel,116611.97,35671.39,0,5,33,17.41,48,Finance,1,3,2,0,152,Low Risk,0.7082,1
+LEAD_00494,32,France,Family Office,99790.63,24838.46,4,3,78,7.55,18,Energy,1,8,6,1,82,Low Risk,0.9919,1
+LEAD_00495,58,Netherlands,VC Analyst,87300.69,14123.3,3,2,28,13.19,24,Energy,3,0,6,0,125,Low Risk,0.6577,1
+LEAD_00496,47,Netherlands,SME,112455.26,18704.0,4,2,18,27.86,12,Real Estate,0,4,3,0,134,Medium Risk,0.2512,0
+LEAD_00497,30,Spain,SME,74071.76,24197.74,4,5,55,5.54,18,Healthcare,1,2,5,1,86,Low Risk,0.9785,1
+LEAD_00498,39,France,VC Analyst,44134.39,18516.03,2,1,33,16.17,18,Energy,2,7,8,0,42,Low Risk,0.8517,1
+LEAD_00499,32,Italy,Business Angel,69292.66,8727.46,6,1,15,11.06,12,Real Estate,2,2,7,0,43,Low Risk,0.7116,1
+LEAD_00500,26,Spain,Family Office,48928.41,30118.08,5,3,61,17.24,48,Real Estate,2,4,9,0,142,Low Risk,0.9398,1
+LEAD_00501,52,Netherlands,SME,51368.76,26219.96,4,4,11,20.6,12,Technology,2,5,2,0,25,Medium Risk,0.7757,1
+LEAD_00502,63,Italy,VC Analyst,69941.85,28982.2,2,1,36,10.68,24,Retail,0,7,5,1,18,Low Risk,0.9141,1
+LEAD_00503,26,Italy,VC Analyst,47265.3,26100.37,5,7,15,19.71,48,Energy,1,1,7,0,152,Low Risk,0.7441,1
+LEAD_00504,48,Spain,Individual,64221.35,8073.04,1,1,53,26.33,48,Finance,0,5,6,1,106,High Risk,0.5639,0
+LEAD_00505,34,United Kingdom,VC Analyst,18000.0,6332.37,4,2,62,13.4,36,Technology,2,6,6,0,1,Low Risk,0.9369,1
+LEAD_00506,36,France,Individual,82465.28,36214.88,5,2,48,17.71,12,Healthcare,2,2,5,0,15,Low Risk,0.9373,1
+LEAD_00507,35,Germany,Individual,75042.19,41448.21,0,5,94,9.46,36,Retail,2,3,4,0,34,Medium Risk,0.9847,1
+LEAD_00508,32,Netherlands,SME,46401.9,24434.2,3,3,15,13.12,18,Finance,1,1,9,0,180,Low Risk,0.5414,0
+LEAD_00509,42,Italy,Business Angel,98073.6,23334.6,1,2,63,11.94,60,Finance,0,7,4,0,2,Low Risk,0.8888,1
+LEAD_00510,32,Netherlands,Business Angel,107814.95,66446.54,3,4,87,17.78,36,Real Estate,1,3,11,0,164,Low Risk,0.9849,1
+LEAD_00511,44,France,VC Analyst,18735.4,2826.74,3,2,43,20.23,36,Energy,2,6,5,1,151,Medium Risk,0.8612,1
+LEAD_00512,41,France,Family Office,48304.63,27959.98,1,2,50,12.34,12,Real Estate,0,4,8,1,152,Low Risk,0.8807,1
+LEAD_00513,39,Spain,Family Office,48080.02,30455.61,2,5,60,22.2,24,Real Estate,3,4,7,1,110,Low Risk,0.9727,1
+LEAD_00514,32,Spain,Individual,42103.39,7619.77,6,2,59,22.18,48,Energy,0,9,1,1,160,Medium Risk,0.8463,1
+LEAD_00515,35,Spain,VC Analyst,104031.62,51139.62,7,4,15,18.08,48,Energy,0,11,6,1,51,Medium Risk,0.969,1
+LEAD_00516,50,France,VC Analyst,68216.09,7023.72,2,0,29,9.9,6,Energy,1,8,7,0,46,Medium Risk,0.6389,0
+LEAD_00517,47,Spain,Business Angel,65741.98,20451.74,5,8,75,9.33,60,Real Estate,2,7,8,0,141,Low Risk,0.9835,1
+LEAD_00518,31,Germany,Family Office,18000.0,6737.07,3,1,82,8.13,6,Retail,6,5,7,0,97,Medium Risk,0.9686,1
+LEAD_00519,43,France,SME,97239.63,39962.35,5,5,40,18.69,24,Energy,2,5,9,0,106,Low Risk,0.937,1
+LEAD_00520,50,Spain,VC Analyst,31625.96,19402.03,0,2,31,5.73,36,Energy,0,8,6,1,14,Low Risk,0.8829,1
+LEAD_00521,23,Italy,VC Analyst,77097.64,35710.31,5,5,73,17.06,12,Finance,0,6,6,0,17,Low Risk,0.9776,1
+LEAD_00522,47,France,Business Angel,84708.19,30014.52,2,1,86,6.51,6,Real Estate,0,5,7,0,122,Medium Risk,0.8733,1
+LEAD_00523,34,United Kingdom,SME,122623.05,66402.19,1,4,11,17.94,36,Energy,1,6,4,0,144,Low Risk,0.7622,1
+LEAD_00524,48,United Kingdom,SME,29191.29,18151.25,1,3,81,13.1,18,Real Estate,2,4,4,1,160,Medium Risk,0.9633,1
+LEAD_00525,33,France,SME,18000.0,1666.4,4,3,97,21.0,12,Healthcare,0,5,3,0,107,High Risk,0.8329,0
+LEAD_00526,22,France,SME,81434.73,52121.25,1,2,62,19.85,36,Technology,5,4,8,1,12,Medium Risk,0.9951,1
+LEAD_00527,24,United Kingdom,Family Office,138017.89,17817.46,4,2,75,21.61,48,Finance,0,3,6,1,131,Medium Risk,0.9276,0
+LEAD_00528,42,Italy,Individual,118363.12,64413.26,4,2,8,21.76,24,Finance,1,5,7,0,75,Medium Risk,0.8362,1
+LEAD_00529,44,Italy,SME,82338.08,19743.91,2,5,51,13.86,12,Real Estate,3,7,8,0,43,Low Risk,0.9701,1
+LEAD_00530,32,Italy,Individual,57792.73,8977.66,3,4,57,6.05,6,Energy,1,6,4,1,133,Medium Risk,0.919,1
+LEAD_00531,49,Germany,Individual,103249.29,34146.37,3,2,4,6.68,36,Real Estate,1,8,3,0,175,Low Risk,0.5259,1
+LEAD_00532,23,Netherlands,Business Angel,40925.88,18296.13,7,4,36,2.0,24,Retail,4,6,7,0,27,Low Risk,0.9723,1
+LEAD_00533,41,Netherlands,SME,91672.52,27239.81,5,6,19,6.5,36,Technology,0,6,4,0,127,Low Risk,0.7223,1
+LEAD_00534,28,Germany,Family Office,92691.46,10298.23,5,6,24,13.41,36,Finance,0,4,9,1,180,Low Risk,0.8696,1
+LEAD_00535,34,Italy,Business Angel,112107.35,47274.87,2,2,41,9.64,24,Finance,2,3,5,1,56,Low Risk,0.9723,1
+LEAD_00536,42,United Kingdom,Business Angel,171588.1,101986.8,0,1,49,11.92,12,Technology,1,5,4,0,104,Low Risk,0.9337,1
+LEAD_00537,32,Germany,Individual,88734.56,26481.3,3,2,82,15.96,60,Real Estate,0,8,3,0,80,Low Risk,0.9566,1
+LEAD_00538,37,Spain,VC Analyst,57186.27,11626.52,4,2,97,11.18,24,Finance,1,6,5,1,68,Low Risk,0.9915,1
+LEAD_00539,53,Netherlands,Family Office,74104.9,24622.77,7,4,46,6.27,24,Energy,0,5,10,0,91,Low Risk,0.8739,1
+LEAD_00540,35,Germany,SME,18000.0,1936.2,3,2,36,12.68,60,Real Estate,1,6,0,1,15,Low Risk,0.8817,1
+LEAD_00541,51,United Kingdom,SME,50685.04,27759.08,5,3,10,7.61,60,Energy,0,9,4,1,147,Low Risk,0.8106,1
+LEAD_00542,29,United Kingdom,Family Office,60675.11,33432.85,3,3,78,11.38,24,Retail,1,9,9,0,26,Low Risk,0.9826,1
+LEAD_00543,47,France,SME,56656.91,23521.7,5,4,7,21.06,18,Retail,0,6,7,1,173,Medium Risk,0.7471,0
+LEAD_00544,57,United Kingdom,VC Analyst,80332.42,22594.99,3,2,12,11.38,60,Retail,0,4,3,0,10,Low Risk,0.556,1
+LEAD_00545,21,Italy,VC Analyst,46215.3,24765.69,3,2,86,23.63,36,Healthcare,0,5,6,1,98,Medium Risk,0.934,1
+LEAD_00546,33,United Kingdom,SME,114236.07,45257.09,3,2,91,21.59,18,Technology,0,4,5,1,102,Medium Risk,0.976,1
+LEAD_00547,48,Germany,Business Angel,75007.25,41312.6,2,1,48,9.52,24,Retail,2,3,4,0,154,Low Risk,0.821,1
+LEAD_00548,39,Germany,SME,74674.49,32851.66,1,4,37,6.33,18,Finance,0,10,6,0,136,Low Risk,0.7869,1
+LEAD_00549,46,Germany,SME,63523.68,33484.04,6,1,75,12.68,48,Technology,0,3,6,0,80,Low Risk,0.9504,1
+LEAD_00550,35,United Kingdom,Family Office,80431.67,33876.28,5,4,36,19.92,24,Technology,1,7,7,0,32,Medium Risk,0.9232,1
+LEAD_00551,42,Italy,VC Analyst,103878.44,32831.86,6,7,60,10.06,48,Energy,0,9,6,1,21,Low Risk,0.9938,1
+LEAD_00552,40,Netherlands,Business Angel,44650.44,27952.48,4,4,77,18.45,48,Finance,1,2,3,0,96,Medium Risk,0.905,1
+LEAD_00553,54,Italy,Family Office,51965.92,20185.38,2,2,96,20.25,48,Healthcare,0,7,9,1,45,Medium Risk,0.9876,1
+LEAD_00554,44,France,Family Office,64369.59,27350.7,5,2,8,8.36,36,Technology,1,3,6,0,12,Low Risk,0.7034,1
+LEAD_00555,45,Spain,Business Angel,27894.52,5737.29,6,6,7,8.94,48,Energy,0,8,4,0,176,Low Risk,0.5692,0
+LEAD_00556,37,Italy,Business Angel,46325.97,20226.89,6,1,43,17.28,18,Retail,3,8,8,1,103,Low Risk,0.9661,1
+LEAD_00557,36,Netherlands,Family Office,58332.27,23672.19,7,2,58,13.91,12,Energy,1,4,3,0,74,Low Risk,0.9365,1
+LEAD_00558,37,Netherlands,SME,105603.62,19574.46,5,3,81,8.88,48,Retail,2,6,9,0,70,Low Risk,0.9844,1
+LEAD_00559,46,Germany,Business Angel,84189.65,9594.64,2,2,86,10.89,24,Finance,2,4,6,0,37,Medium Risk,0.9512,1
+LEAD_00560,37,France,Individual,81775.65,34712.52,3,6,46,12.58,12,Real Estate,2,4,4,1,112,Low Risk,0.9703,1
+LEAD_00561,45,Netherlands,Business Angel,104781.43,53994.35,4,3,34,3.61,12,Real Estate,2,5,10,0,159,Low Risk,0.9176,1
+LEAD_00562,64,Italy,Family Office,70191.99,26556.35,4,3,84,17.59,12,Healthcare,2,5,10,0,131,Low Risk,0.9699,1
+LEAD_00563,51,Italy,Individual,88666.27,18554.34,2,4,72,10.13,36,Retail,1,7,4,0,69,Low Risk,0.9571,1
+LEAD_00564,38,Spain,Family Office,71387.24,32832.24,5,0,22,2.0,36,Energy,0,3,4,0,98,Low Risk,0.4702,0
+LEAD_00565,55,Spain,VC Analyst,84287.68,10591.61,4,3,91,12.86,12,Real Estate,2,3,10,1,33,Low Risk,0.9937,1
+LEAD_00566,37,Spain,VC Analyst,54603.45,18119.89,3,4,98,8.55,48,Technology,0,2,11,1,36,Low Risk,0.992,1
+LEAD_00567,21,Italy,SME,18000.0,3116.14,4,8,21,23.13,18,Healthcare,1,3,7,0,3,Medium Risk,0.7257,1
+LEAD_00568,30,Netherlands,Business Angel,70300.23,13015.5,6,3,15,9.49,36,Retail,2,3,10,1,131,Low Risk,0.8699,1
+LEAD_00569,21,Italy,Family Office,124796.18,24373.64,3,1,5,6.41,24,Technology,0,4,8,0,106,Low Risk,0.3306,0
+LEAD_00570,38,Germany,Individual,107417.54,32270.7,2,4,17,16.05,36,Real Estate,0,3,5,1,28,Low Risk,0.881,0
+LEAD_00571,42,United Kingdom,Business Angel,108788.91,11874.92,5,1,72,9.04,18,Energy,0,6,4,0,137,Low Risk,0.8215,0
+LEAD_00572,60,Spain,SME,118264.58,36276.74,5,3,19,8.32,18,Real Estate,1,6,6,1,26,Low Risk,0.9522,1
+LEAD_00573,45,Germany,Family Office,78103.02,29028.8,5,1,5,16.06,48,Healthcare,3,7,2,1,157,Low Risk,0.8508,0
+LEAD_00574,39,Germany,Family Office,81906.05,29115.78,3,6,23,6.76,6,Retail,4,8,4,0,10,Low Risk,0.9631,1
+LEAD_00575,51,Netherlands,VC Analyst,53382.18,15917.87,7,3,83,4.26,60,Healthcare,0,4,3,0,155,Low Risk,0.9171,1
+LEAD_00576,21,France,SME,63937.45,35697.15,3,3,14,23.36,36,Technology,3,4,3,0,109,Medium Risk,0.575,1
+LEAD_00577,44,Germany,Family Office,96551.99,15722.16,3,5,10,16.48,24,Technology,1,5,1,1,62,Low Risk,0.8758,1
+LEAD_00578,50,Spain,VC Analyst,117135.96,43134.98,2,6,31,11.41,24,Healthcare,0,6,11,1,96,Low Risk,0.946,1
+LEAD_00579,25,United Kingdom,VC Analyst,70119.38,8089.22,5,1,13,12.98,12,Technology,1,7,6,0,146,Low Risk,0.4743,0
+LEAD_00580,54,Germany,Individual,59243.38,7142.31,3,3,22,16.04,24,Finance,4,10,5,0,86,Low Risk,0.9128,1
+LEAD_00581,45,Italy,SME,75018.48,30540.29,4,2,37,18.84,60,Retail,1,3,5,0,145,Medium Risk,0.6767,1
+LEAD_00582,37,Italy,SME,96042.24,38669.54,4,3,39,8.46,12,Healthcare,3,3,3,1,49,Low Risk,0.981,1
+LEAD_00583,48,Germany,Family Office,24465.08,14201.47,4,3,10,15.2,36,Retail,0,4,5,0,154,Low Risk,0.3882,1
+LEAD_00584,66,Spain,Individual,18000.0,7163.78,4,3,31,9.96,24,Technology,0,2,5,1,5,Low Risk,0.8634,1
+LEAD_00585,44,Netherlands,Business Angel,55731.21,34947.98,5,1,43,11.87,36,Retail,3,1,4,0,73,Low Risk,0.9268,1
+LEAD_00586,44,Netherlands,Family Office,32275.07,3477.83,4,1,99,13.96,12,Real Estate,1,4,8,1,44,Medium Risk,0.985,1
+LEAD_00587,36,United Kingdom,VC Analyst,57215.09,7773.49,6,1,77,12.96,24,Energy,0,6,3,1,152,Medium Risk,0.9255,0
+LEAD_00588,32,United Kingdom,Business Angel,69827.69,7340.12,4,4,94,17.41,60,Finance,1,4,8,0,121,Medium Risk,0.9395,1
+LEAD_00589,51,Spain,Business Angel,59136.31,10976.16,1,1,98,15.92,12,Finance,0,6,3,1,7,Medium Risk,0.9717,1
+LEAD_00590,32,Italy,Family Office,125836.36,48890.44,1,2,36,3.95,24,Energy,1,5,11,0,20,Low Risk,0.9099,1
+LEAD_00591,42,Italy,Individual,86436.07,38721.3,3,1,35,4.85,24,Energy,1,3,7,0,108,Low Risk,0.7157,1
+LEAD_00592,36,Netherlands,SME,85516.6,9063.35,6,3,68,10.78,24,Retail,1,5,5,0,147,Low Risk,0.8925,1
+LEAD_00593,47,Netherlands,Individual,96777.25,59924.8,4,1,55,23.97,24,Retail,2,10,3,1,64,Medium Risk,0.9842,1
+LEAD_00594,45,France,Family Office,35140.84,19680.07,1,2,68,7.89,24,Real Estate,1,2,3,1,43,Low Risk,0.9594,1
+LEAD_00595,53,Germany,SME,111368.91,27738.56,5,2,47,11.75,6,Retail,0,8,8,0,44,Low Risk,0.9159,1
+LEAD_00596,36,Netherlands,Business Angel,72348.25,8970.96,1,4,6,9.78,48,Energy,2,4,7,1,153,Medium Risk,0.6779,0
+LEAD_00597,39,Germany,VC Analyst,98466.82,17412.44,3,3,28,9.68,48,Finance,1,6,10,1,17,Low Risk,0.9424,1
+LEAD_00598,31,Netherlands,Individual,37485.0,5711.15,5,1,30,14.07,12,Real Estate,0,2,4,0,39,Low Risk,0.5945,1
+LEAD_00599,37,Italy,SME,20618.44,3098.37,3,4,27,21.4,18,Energy,2,4,4,0,153,Medium Risk,0.5799,1
+LEAD_00600,46,Germany,Individual,103626.14,38919.92,4,2,69,15.74,36,Real Estate,2,7,14,0,99,Low Risk,0.9689,1
+LEAD_00601,50,Spain,SME,88174.33,19410.08,5,3,39,8.18,60,Real Estate,2,6,8,0,39,Low Risk,0.9322,0
+LEAD_00602,31,United Kingdom,VC Analyst,43428.2,12339.67,5,4,35,29.52,60,Retail,3,3,8,0,39,Medium Risk,0.8634,1
+LEAD_00603,51,Netherlands,Family Office,44561.79,28698.6,2,2,44,13.47,48,Retail,0,4,6,1,16,Low Risk,0.9326,1
+LEAD_00604,56,France,Family Office,114390.22,53770.17,4,3,15,9.54,12,Technology,0,4,3,0,53,Low Risk,0.8036,0
+LEAD_00605,46,Spain,SME,33370.58,20720.43,4,4,83,21.47,48,Energy,1,7,6,0,106,Medium Risk,0.9444,1
+LEAD_00606,62,Spain,SME,132493.55,21365.54,7,2,94,10.19,48,Retail,2,5,4,0,157,Low Risk,0.9727,1
+LEAD_00607,33,Spain,Family Office,43478.27,12948.68,2,2,32,22.98,18,Technology,1,7,7,0,10,Medium Risk,0.6465,1
+LEAD_00608,28,Germany,Business Angel,97343.72,38567.3,1,3,29,7.78,18,Retail,0,4,6,0,2,Low Risk,0.7874,1
+LEAD_00609,22,United Kingdom,Business Angel,63498.35,7858.05,5,8,63,21.58,24,Finance,1,3,4,0,141,Medium Risk,0.903,1
+LEAD_00610,58,France,Business Angel,96111.56,7918.33,3,5,6,14.21,36,Real Estate,2,3,9,1,2,Low Risk,0.901,1
+LEAD_00611,49,Italy,VC Analyst,55956.01,25859.93,3,2,90,20.75,18,Finance,1,3,3,0,170,Medium Risk,0.9052,1
+LEAD_00612,41,Spain,SME,69302.25,30897.52,7,3,27,24.41,6,Real Estate,0,3,5,0,14,Medium Risk,0.7084,1
+LEAD_00613,45,Spain,Individual,76432.17,24011.14,4,2,99,6.2,12,Energy,2,4,5,1,51,Low Risk,0.9952,1
+LEAD_00614,29,Spain,Individual,39923.44,14336.39,5,0,28,20.65,24,Healthcare,3,6,8,1,108,Medium Risk,0.8774,1
+LEAD_00615,68,Italy,SME,100928.85,31974.51,5,3,5,4.55,18,Energy,2,4,6,1,49,Low Risk,0.9298,1
+LEAD_00616,43,Netherlands,Family Office,57037.53,5343.44,2,2,41,6.72,36,Real Estate,1,11,4,1,166,Low Risk,0.8753,0
+LEAD_00617,43,Germany,SME,66999.0,18167.57,4,4,56,8.18,12,Healthcare,1,3,9,0,162,Low Risk,0.8704,1
+LEAD_00618,49,Germany,Business Angel,40197.77,7273.26,7,1,54,16.02,48,Healthcare,3,6,1,1,29,Low Risk,0.9786,1
+LEAD_00619,47,United Kingdom,Business Angel,18000.0,2449.83,3,3,80,13.2,48,Energy,1,1,6,0,111,Medium Risk,0.8163,1
+LEAD_00620,44,Germany,Individual,68314.03,42718.86,6,3,18,12.0,48,Finance,3,10,7,0,124,Low Risk,0.9174,1
+LEAD_00621,33,Germany,SME,159441.54,67226.14,8,2,77,13.88,36,Energy,2,4,5,1,64,Low Risk,0.9978,1
+LEAD_00622,47,France,Individual,102461.15,50752.5,6,2,43,16.55,12,Real Estate,1,5,6,0,23,Low Risk,0.9504,0
+LEAD_00623,62,France,Family Office,74325.89,19306.7,3,4,89,17.01,24,Finance,0,3,6,1,23,Low Risk,0.9875,1
+LEAD_00624,56,Germany,VC Analyst,65798.82,20009.02,4,3,74,19.57,12,Real Estate,1,6,4,1,16,Medium Risk,0.9827,1
+LEAD_00625,59,France,VC Analyst,75786.31,16297.59,2,4,29,23.92,60,Retail,0,11,4,1,44,Medium Risk,0.8656,1
+LEAD_00626,36,Netherlands,Family Office,94149.17,12735.6,3,2,10,12.87,18,Retail,1,6,6,0,60,Low Risk,0.6384,0
+LEAD_00627,31,United Kingdom,Business Angel,33671.55,6129.84,5,2,6,9.87,24,Finance,1,3,3,0,109,Low Risk,0.3348,0
+LEAD_00628,40,Germany,Business Angel,114001.26,60943.14,4,2,80,16.68,36,Technology,0,2,6,0,65,Low Risk,0.9752,1
+LEAD_00629,42,France,Business Angel,100038.35,46637.99,2,6,89,6.13,60,Finance,1,5,6,0,147,Low Risk,0.9802,1
+LEAD_00630,54,Italy,Individual,100136.5,39228.42,4,0,4,8.93,36,Technology,1,7,2,0,173,Low Risk,0.4652,0
+LEAD_00631,23,France,Individual,90346.65,31693.72,6,2,34,19.0,36,Real Estate,2,3,9,0,97,Medium Risk,0.8104,1
+LEAD_00632,58,France,VC Analyst,75686.58,45849.99,6,4,83,12.26,24,Energy,0,1,3,0,98,Low Risk,0.9513,1
+LEAD_00633,40,Italy,Business Angel,98550.14,11969.79,8,1,33,5.75,24,Real Estate,1,9,11,1,129,Low Risk,0.9285,1
+LEAD_00634,37,United Kingdom,Business Angel,95713.49,22965.73,0,3,4,4.06,12,Energy,0,6,4,0,12,Low Risk,0.496,1
+LEAD_00635,30,Italy,Family Office,62608.58,17496.88,5,4,44,13.29,48,Retail,3,6,4,0,153,Low Risk,0.907,1
+LEAD_00636,23,United Kingdom,VC Analyst,54923.94,28889.04,2,2,98,19.85,24,Technology,0,3,7,1,87,Medium Risk,0.9858,1
+LEAD_00637,51,Netherlands,Individual,78564.97,50732.02,5,2,76,19.77,6,Energy,0,4,6,1,89,High Risk,0.9822,1
+LEAD_00638,42,Italy,VC Analyst,129215.71,28063.35,1,3,31,13.67,48,Real Estate,1,6,8,1,88,Low Risk,0.9441,1
+LEAD_00639,27,United Kingdom,Business Angel,31631.25,18294.1,2,5,80,25.05,24,Real Estate,2,2,7,1,138,Medium Risk,0.9611,1
+LEAD_00640,27,United Kingdom,Business Angel,23636.62,13081.8,3,4,66,12.37,48,Real Estate,1,7,6,1,161,Low Risk,0.9636,1
+LEAD_00641,38,Spain,Individual,80766.63,16803.88,4,2,58,12.17,48,Finance,0,8,5,0,130,Low Risk,0.8069,1
+LEAD_00642,60,Spain,Individual,76781.07,23619.36,1,1,60,2.0,36,Real Estate,0,5,5,0,132,Low Risk,0.709,1
+LEAD_00643,39,France,VC Analyst,81066.96,25415.59,3,4,2,10.32,6,Finance,0,6,5,0,151,Low Risk,0.4416,0
+LEAD_00644,25,Italy,SME,83538.36,53262.87,5,7,36,18.11,12,Healthcare,2,3,2,0,110,Low Risk,0.9394,1
+LEAD_00645,39,United Kingdom,Business Angel,67187.92,12302.67,3,8,70,22.38,48,Technology,2,6,5,1,41,Low Risk,0.9904,1
+LEAD_00646,39,Spain,Business Angel,127145.22,68088.81,5,4,60,8.02,48,Healthcare,0,6,9,1,38,Low Risk,0.9945,1
+LEAD_00647,21,France,SME,18968.36,5130.75,7,4,23,15.77,24,Healthcare,4,5,5,1,56,Low Risk,0.9757,1
+LEAD_00648,41,France,VC Analyst,46002.6,22844.71,3,2,47,19.28,24,Finance,1,8,3,0,172,Medium Risk,0.7458,1
+LEAD_00649,39,France,Family Office,71386.08,22801.16,3,3,46,13.07,12,Finance,1,7,7,1,24,Low Risk,0.9704,1
+LEAD_00650,49,Spain,Family Office,18000.0,7373.97,6,3,80,2.0,60,Technology,1,5,4,0,93,Medium Risk,0.8997,1
+LEAD_00651,62,Netherlands,Business Angel,68845.1,38180.72,5,2,44,14.48,12,Technology,1,2,6,1,169,Low Risk,0.9318,1
+LEAD_00652,54,Germany,Family Office,133151.46,71685.33,3,5,19,17.57,12,Retail,1,2,8,1,28,Low Risk,0.9776,1
+LEAD_00653,39,Netherlands,VC Analyst,75731.03,43459.1,3,4,49,7.32,36,Technology,1,9,7,1,62,Low Risk,0.9885,1
+LEAD_00654,29,Netherlands,Family Office,83074.53,9468.99,5,2,88,11.48,12,Real Estate,3,4,7,0,143,Medium Risk,0.9524,1
+LEAD_00655,70,France,Individual,30894.23,14658.35,3,5,58,6.07,60,Real Estate,2,5,6,1,10,Low Risk,0.9853,1
+LEAD_00656,42,Germany,VC Analyst,53427.35,8537.31,1,2,91,2.0,6,Technology,0,11,4,1,128,High Risk,0.9345,1
+LEAD_00657,42,Germany,SME,61868.13,19613.22,5,3,7,19.16,6,Finance,1,3,6,1,29,Medium Risk,0.841,1
+LEAD_00658,41,Germany,Business Angel,63879.97,25085.37,7,4,94,12.98,24,Healthcare,3,3,3,0,159,Low Risk,0.9847,1
+LEAD_00659,44,France,VC Analyst,119857.53,37103.28,3,1,41,22.59,24,Technology,1,4,2,0,63,Medium Risk,0.7256,0
+LEAD_00660,40,United Kingdom,Family Office,94519.19,35556.1,1,6,78,18.14,12,Retail,0,3,10,0,87,High Risk,0.9507,1
+LEAD_00661,35,Germany,VC Analyst,36098.97,23392.85,4,3,15,10.87,24,Technology,1,6,4,0,146,Low Risk,0.601,1
+LEAD_00662,35,Spain,SME,83627.67,13135.72,4,1,76,12.5,18,Healthcare,3,7,3,1,7,Low Risk,0.9896,1
+LEAD_00663,41,Spain,VC Analyst,92437.76,42984.48,8,1,53,16.4,48,Energy,5,2,8,0,155,Low Risk,0.9742,1
+LEAD_00664,36,Germany,SME,114905.22,35128.89,3,2,93,18.8,6,Technology,3,4,2,0,137,High Risk,0.949,1
+LEAD_00665,34,Germany,SME,130318.92,20305.72,4,2,23,14.94,60,Technology,1,3,7,0,20,Low Risk,0.7582,0
+LEAD_00666,43,Germany,VC Analyst,39471.7,6729.13,4,2,77,19.63,24,Real Estate,1,5,6,0,117,High Risk,0.7947,0
+LEAD_00667,39,Spain,Business Angel,46619.99,28955.01,8,6,73,11.22,12,Healthcare,1,7,9,0,92,Low Risk,0.9807,1
+LEAD_00668,58,Italy,Business Angel,30984.77,18013.7,3,0,88,7.02,6,Retail,2,5,6,0,50,Medium Risk,0.9565,1
+LEAD_00669,21,United Kingdom,Family Office,66809.3,39886.08,2,4,94,12.61,24,Technology,0,4,4,1,67,Low Risk,0.9927,1
+LEAD_00670,54,Italy,VC Analyst,91322.54,58918.9,3,4,65,14.23,12,Retail,1,5,6,0,109,Low Risk,0.958,1
+LEAD_00671,55,Spain,VC Analyst,109556.71,21773.28,5,5,60,5.79,18,Technology,1,7,15,0,145,Low Risk,0.955,1
+LEAD_00672,21,Spain,Individual,72341.71,20443.8,5,4,10,4.98,12,Energy,1,6,8,0,99,Low Risk,0.6595,1
+LEAD_00673,38,France,Business Angel,63805.34,29443.28,6,3,58,15.68,36,Healthcare,3,3,6,0,149,Low Risk,0.9461,1
+LEAD_00674,37,Italy,SME,80311.53,28572.23,5,3,47,10.56,24,Technology,1,6,6,0,160,Low Risk,0.8675,1
+LEAD_00675,26,Germany,Individual,45770.0,14576.92,5,4,15,12.0,6,Energy,1,5,9,0,48,Low Risk,0.8114,1
+LEAD_00676,33,Netherlands,VC Analyst,148133.86,42062.97,6,3,9,10.84,24,Technology,1,4,6,0,166,Low Risk,0.6998,1
+LEAD_00677,29,Germany,Individual,18731.86,7838.44,0,5,13,22.12,36,Finance,1,2,7,1,28,High Risk,0.6013,1
+LEAD_00678,61,Spain,Business Angel,81465.92,33245.29,3,2,23,20.57,12,Energy,2,5,11,0,70,Medium Risk,0.8589,1
+LEAD_00679,52,France,VC Analyst,145826.22,25086.63,1,5,33,5.58,48,Retail,0,5,6,1,58,Low Risk,0.9341,1
+LEAD_00680,55,Italy,Business Angel,75237.99,26249.91,6,1,9,9.8,24,Finance,0,5,6,1,10,Low Risk,0.8483,1
+LEAD_00681,49,France,Individual,68348.63,27030.44,1,1,3,18.1,60,Technology,3,3,9,0,2,Medium Risk,0.6504,1
+LEAD_00682,29,United Kingdom,Family Office,62489.41,25312.18,7,3,94,16.61,12,Energy,3,6,6,0,153,Low Risk,0.9877,1
+LEAD_00683,36,France,SME,68686.29,13720.85,3,3,73,12.75,60,Healthcare,1,5,4,0,166,Low Risk,0.8806,1
+LEAD_00684,47,United Kingdom,SME,123049.7,61905.65,3,3,25,6.17,36,Retail,0,5,5,0,1,Low Risk,0.8832,1
+LEAD_00685,28,Italy,Family Office,18000.0,1698.54,3,3,88,8.9,24,Real Estate,2,6,3,1,80,Medium Risk,0.986,1
+LEAD_00686,49,Germany,Family Office,128670.18,36317.69,3,1,96,9.9,24,Technology,0,5,11,0,90,Low Risk,0.9783,1
+LEAD_00687,39,United Kingdom,Family Office,25161.5,13202.77,4,4,71,14.66,6,Energy,0,6,7,1,73,Low Risk,0.9819,1
+LEAD_00688,37,Germany,Business Angel,65667.17,26360.05,5,7,36,23.22,60,Finance,1,2,6,0,13,Low Risk,0.8946,0
+LEAD_00689,49,France,VC Analyst,59976.45,13726.37,4,2,89,8.88,36,Energy,1,12,7,0,71,Low Risk,0.9822,1
+LEAD_00690,46,France,Family Office,95599.36,45517.08,2,1,20,6.84,12,Healthcare,1,7,5,1,1,Low Risk,0.9288,1
+LEAD_00691,38,Italy,Business Angel,19065.65,7691.33,3,4,81,12.35,6,Energy,1,4,3,0,159,Medium Risk,0.8729,0
+LEAD_00692,54,Germany,Individual,91176.04,48675.14,4,5,54,19.19,6,Finance,1,5,2,0,56,Medium Risk,0.9584,1
+LEAD_00693,30,Italy,Individual,145850.84,72774.37,2,1,100,4.32,24,Technology,1,7,9,0,147,Low Risk,0.9872,1
+LEAD_00694,48,United Kingdom,Family Office,27288.91,11673.15,3,3,90,21.72,24,Retail,0,1,9,0,4,Medium Risk,0.9353,1
+LEAD_00695,48,France,Individual,81639.72,29248.35,0,4,19,11.97,24,Finance,1,5,6,0,28,Low Risk,0.7714,0
+LEAD_00696,38,France,Family Office,51830.62,8081.11,8,1,60,8.59,18,Retail,0,6,8,1,44,Low Risk,0.9699,1
+LEAD_00697,45,France,Individual,89906.05,20584.87,4,7,37,3.4,24,Retail,2,5,3,0,30,Low Risk,0.9453,1
+LEAD_00698,28,Netherlands,Individual,75670.17,24130.21,3,2,3,17.24,24,Finance,2,2,7,0,36,Low Risk,0.6656,1
+LEAD_00699,52,France,VC Analyst,52547.96,22154.25,8,4,92,11.97,6,Finance,2,5,4,0,106,Medium Risk,0.9771,1
+LEAD_00700,39,France,VC Analyst,92075.53,34327.0,5,1,86,14.02,18,Real Estate,0,2,9,1,122,Low Risk,0.9736,1
+LEAD_00701,36,United Kingdom,Individual,138152.18,33745.77,3,2,19,7.6,6,Retail,1,4,4,1,4,Low Risk,0.9045,1
+LEAD_00702,53,United Kingdom,VC Analyst,68318.37,5717.2,5,4,53,11.09,48,Technology,1,5,12,1,11,Low Risk,0.9785,1
+LEAD_00703,34,Italy,Family Office,100191.53,36355.13,1,4,46,10.08,36,Real Estate,0,6,7,1,53,Low Risk,0.9657,1
+LEAD_00704,26,Spain,SME,29735.45,7219.97,4,3,80,12.4,60,Retail,0,3,12,1,124,Medium Risk,0.9498,1
+LEAD_00705,24,France,Family Office,41524.73,20709.49,3,5,56,8.98,18,Energy,0,6,4,0,88,Low Risk,0.9218,0
+LEAD_00706,48,France,VC Analyst,91534.22,8572.12,1,1,70,3.79,48,Technology,2,6,9,0,54,Medium Risk,0.9164,1
+LEAD_00707,27,Spain,Business Angel,126944.06,52472.56,3,5,31,29.37,24,Technology,3,3,9,0,84,Low Risk,0.9501,1
+LEAD_00708,61,Italy,Individual,87446.47,53923.02,4,3,53,4.82,24,Retail,5,4,8,0,45,Low Risk,0.9914,1
+LEAD_00709,21,United Kingdom,VC Analyst,64042.97,11490.16,1,1,34,14.09,12,Energy,2,4,1,1,145,Low Risk,0.768,1
+LEAD_00710,60,France,VC Analyst,74975.2,26154.36,6,8,31,2.37,36,Energy,2,7,5,0,64,Low Risk,0.9695,1
+LEAD_00711,44,Italy,VC Analyst,31235.73,4126.57,2,2,60,2.0,48,Finance,1,4,9,0,13,Low Risk,0.878,1
+LEAD_00712,40,Spain,Family Office,96158.04,41986.32,4,1,11,13.59,12,Retail,2,7,4,0,179,Low Risk,0.691,1
+LEAD_00713,36,United Kingdom,Individual,105881.66,41696.52,4,4,100,14.05,12,Retail,1,5,9,1,52,Low Risk,0.9977,1
+LEAD_00714,46,United Kingdom,SME,59176.84,18474.91,6,2,6,20.57,36,Technology,1,2,15,0,143,Medium Risk,0.503,1
+LEAD_00715,41,Italy,VC Analyst,58548.52,22083.62,3,5,27,15.4,60,Healthcare,1,6,7,1,132,Low Risk,0.9078,1
+LEAD_00716,54,Germany,Business Angel,84305.74,49828.7,3,2,7,12.1,36,Retail,1,5,2,1,82,Low Risk,0.9012,0
+LEAD_00717,43,Germany,Individual,59714.81,11458.54,2,2,49,7.3,18,Finance,1,3,5,0,107,Low Risk,0.6663,1
+LEAD_00718,43,Netherlands,SME,72685.36,6749.69,7,0,96,21.99,18,Technology,1,2,2,0,9,High Risk,0.9152,1
+LEAD_00719,38,Netherlands,Business Angel,148490.26,84810.06,2,4,72,18.57,18,Energy,2,8,9,0,112,Medium Risk,0.9878,1
+LEAD_00720,41,Germany,SME,66354.1,27135.96,4,1,60,5.52,48,Energy,3,1,5,1,120,Low Risk,0.9596,1
+LEAD_00721,45,Spain,SME,62458.09,36705.08,5,3,33,13.23,36,Healthcare,0,5,5,0,67,Low Risk,0.8713,1
+LEAD_00722,23,Germany,Individual,52336.04,21994.68,2,4,47,13.86,24,Technology,2,4,13,0,82,Low Risk,0.9466,1
+LEAD_00723,27,Italy,Family Office,101046.72,54746.29,5,6,44,10.93,18,Real Estate,1,6,6,1,101,Low Risk,0.9832,1
+LEAD_00724,50,United Kingdom,Business Angel,68657.15,22307.66,5,4,79,17.63,60,Finance,0,3,8,0,120,Low Risk,0.9264,0
+LEAD_00725,43,Italy,VC Analyst,52271.94,26523.84,3,6,27,17.99,36,Technology,2,5,3,1,157,Low Risk,0.9339,1
+LEAD_00726,39,Italy,SME,121245.64,72799.96,4,4,94,11.86,60,Real Estate,2,3,13,0,175,Low Risk,0.9942,1
+LEAD_00727,42,France,Business Angel,124686.11,50636.29,4,5,22,11.31,24,Energy,0,7,6,1,116,Low Risk,0.9325,1
+LEAD_00728,45,Spain,Individual,53985.18,9881.85,2,2,47,21.99,48,Energy,0,5,8,0,114,Medium Risk,0.5725,0
+LEAD_00729,36,United Kingdom,Business Angel,18000.0,4197.86,3,4,93,18.6,36,Real Estate,3,7,6,1,133,High Risk,0.9829,1
+LEAD_00730,33,France,VC Analyst,110262.98,21305.83,3,4,48,13.43,18,Real Estate,1,6,4,1,111,Low Risk,0.9354,1
+LEAD_00731,44,Spain,VC Analyst,51037.96,11264.51,3,1,30,3.22,60,Healthcare,1,8,1,1,59,Low Risk,0.8871,1
+LEAD_00732,31,United Kingdom,Individual,102671.9,26146.1,6,2,2,15.06,6,Technology,2,6,6,0,35,Low Risk,0.7914,1
+LEAD_00733,46,France,Business Angel,18000.0,7135.67,1,4,15,17.19,36,Energy,1,4,5,0,5,Medium Risk,0.5655,0
+LEAD_00734,23,Netherlands,Family Office,106240.91,44106.47,2,2,47,2.0,60,Finance,1,4,5,1,50,Low Risk,0.9683,1
+LEAD_00735,53,Germany,Family Office,32608.98,10536.12,3,5,27,14.51,18,Energy,0,2,8,1,60,Low Risk,0.8983,1
+LEAD_00736,47,Italy,SME,100576.74,43327.44,1,1,71,10.5,36,Technology,2,2,4,0,15,Low Risk,0.9516,1
+LEAD_00737,44,Netherlands,SME,75499.56,9550.52,6,6,27,11.67,24,Real Estate,3,5,2,0,108,Low Risk,0.8562,1
+LEAD_00738,52,Germany,Business Angel,41612.12,5411.21,4,4,85,7.56,36,Healthcare,0,2,5,0,115,Medium Risk,0.8482,1
+LEAD_00739,60,United Kingdom,SME,60753.73,10810.69,3,0,13,12.11,48,Energy,0,1,5,0,103,Low Risk,0.2084,0
+LEAD_00740,53,Netherlands,VC Analyst,99021.15,37163.05,9,5,55,21.35,24,Healthcare,2,4,5,0,152,Low Risk,0.9662,1
+LEAD_00741,21,Netherlands,Individual,78706.31,15896.86,5,4,17,10.32,36,Real Estate,1,6,4,1,21,Low Risk,0.9236,1
+LEAD_00742,27,France,SME,95454.45,23049.59,6,5,75,18.79,18,Retail,1,6,6,0,2,Low Risk,0.982,1
+LEAD_00743,35,France,Family Office,144175.42,44431.74,5,1,59,8.16,12,Technology,0,9,5,0,173,Low Risk,0.8981,1
+LEAD_00744,42,France,VC Analyst,20251.54,10991.8,3,1,10,17.55,24,Energy,1,3,3,1,82,Low Risk,0.7417,1
+LEAD_00745,47,Italy,Family Office,131602.44,11568.04,4,2,33,13.01,36,Technology,0,9,5,0,10,Low Risk,0.7865,1
+LEAD_00746,34,France,SME,78652.46,35405.08,5,0,78,15.11,12,Finance,0,6,2,0,173,Low Risk,0.8855,1
+LEAD_00747,44,Spain,SME,43542.56,20084.42,7,2,37,13.04,36,Technology,0,11,3,0,165,Low Risk,0.782,0
+LEAD_00748,33,Spain,VC Analyst,28439.02,15221.52,1,3,8,16.85,18,Retail,3,5,6,0,151,Low Risk,0.5795,1
+LEAD_00749,35,Spain,Family Office,68380.79,41826.42,6,1,33,2.0,36,Real Estate,0,2,4,1,173,Low Risk,0.8594,1
+LEAD_00750,26,Netherlands,Individual,107257.75,9811.79,3,4,7,4.48,6,Real Estate,1,7,6,1,169,Medium Risk,0.7069,0
+LEAD_00751,31,Germany,Individual,70535.78,11825.8,5,3,34,15.5,36,Finance,1,2,7,1,65,Low Risk,0.9331,1
+LEAD_00752,27,United Kingdom,VC Analyst,127890.42,74830.94,3,3,71,2.0,36,Technology,1,2,7,0,61,Low Risk,0.9847,1
+LEAD_00753,31,Germany,SME,24208.85,8263.83,5,5,7,9.82,60,Retail,0,5,6,0,118,Low Risk,0.4754,0
+LEAD_00754,53,Netherlands,VC Analyst,74576.89,29966.24,4,3,41,12.67,36,Real Estate,2,7,10,1,134,Low Risk,0.9649,1
+LEAD_00755,31,Germany,Family Office,31166.23,14271.81,6,6,100,8.03,36,Real Estate,0,4,4,1,18,Low Risk,0.9952,1
+LEAD_00756,70,Italy,Individual,87727.12,40974.53,4,1,55,8.85,48,Real Estate,3,6,5,1,91,Low Risk,0.9768,1
+LEAD_00757,47,Netherlands,SME,106041.06,64800.85,6,0,7,14.63,36,Real Estate,1,6,3,1,112,Low Risk,0.8716,1
+LEAD_00758,44,Germany,Family Office,60273.34,39072.87,5,3,84,19.06,18,Healthcare,1,2,9,1,168,Medium Risk,0.984,1
+LEAD_00759,32,Italy,Individual,18000.0,8828.82,2,4,18,7.25,48,Energy,0,10,7,1,166,Low Risk,0.7876,0
+LEAD_00760,49,Spain,Individual,81963.19,19975.75,1,0,43,9.55,36,Healthcare,0,4,4,0,173,Low Risk,0.4736,0
+LEAD_00761,35,Spain,Business Angel,90285.85,52497.51,1,1,78,8.61,24,Real Estate,2,4,7,0,17,Medium Risk,0.971,1
+LEAD_00762,43,Germany,SME,89150.32,9633.22,3,1,40,2.0,36,Retail,2,4,7,1,141,Low Risk,0.87,0
+LEAD_00763,70,Germany,VC Analyst,118252.38,25035.93,5,1,53,13.85,48,Technology,2,3,5,0,10,Low Risk,0.9242,1
+LEAD_00764,40,Spain,Business Angel,37513.12,22189.38,3,4,14,18.61,60,Healthcare,1,3,2,0,31,Medium Risk,0.649,0
+LEAD_00765,54,France,Individual,98807.56,22333.39,5,1,21,19.1,60,Finance,1,7,6,1,50,Medium Risk,0.8987,1
+LEAD_00766,34,Spain,SME,116737.76,24021.26,4,5,57,7.78,18,Energy,1,7,7,0,123,Low Risk,0.9231,1
+LEAD_00767,41,France,SME,18000.0,2857.17,3,3,91,5.49,24,Technology,0,7,12,1,84,Medium Risk,0.9855,1
+LEAD_00768,61,Spain,Business Angel,86187.81,49100.65,6,3,46,13.13,12,Healthcare,2,3,3,1,151,Low Risk,0.9717,1
+LEAD_00769,35,United Kingdom,Family Office,57353.71,20936.01,5,4,26,17.98,12,Energy,1,5,7,1,45,Low Risk,0.9527,1
+LEAD_00770,61,Italy,Family Office,72146.71,33525.79,6,2,91,13.93,48,Retail,3,7,4,0,166,Low Risk,0.9847,1
+LEAD_00771,49,Italy,VC Analyst,87168.68,18851.78,2,3,24,14.74,18,Healthcare,0,7,5,0,139,Low Risk,0.5378,1
+LEAD_00772,35,United Kingdom,SME,57947.0,29673.68,5,2,5,19.85,24,Finance,0,4,7,0,136,Medium Risk,0.3886,1
+LEAD_00773,48,France,Business Angel,51350.22,26353.1,6,3,42,8.57,36,Real Estate,0,8,5,0,78,Low Risk,0.9112,1
+LEAD_00774,52,Germany,Individual,76195.33,19672.18,3,3,92,11.68,36,Finance,2,8,6,1,128,Low Risk,0.9901,1
+LEAD_00775,48,Germany,Family Office,36946.39,11604.46,5,1,43,22.81,12,Real Estate,1,5,5,0,13,Medium Risk,0.7058,0
+LEAD_00776,24,Italy,Business Angel,36996.12,7381.59,5,6,32,11.82,18,Energy,1,10,6,0,162,Low Risk,0.8435,1
+LEAD_00777,34,Germany,VC Analyst,98778.06,62886.04,6,1,88,5.4,24,Healthcare,1,6,5,0,101,Low Risk,0.9798,1
+LEAD_00778,39,France,VC Analyst,34792.21,15586.68,3,3,6,8.98,18,Healthcare,1,9,7,0,10,Low Risk,0.7251,0
+LEAD_00779,41,Germany,SME,98320.94,60240.26,6,2,74,7.37,60,Finance,1,8,7,0,94,Low Risk,0.9774,1
+LEAD_00780,48,Spain,VC Analyst,91190.7,23064.84,11,1,67,15.14,48,Technology,1,6,4,0,76,Low Risk,0.9707,1
+LEAD_00781,43,United Kingdom,VC Analyst,18000.0,9462.2,5,3,7,7.62,24,Energy,3,4,5,0,119,Low Risk,0.6205,1
+LEAD_00782,27,Italy,Family Office,51285.24,26490.85,6,8,29,14.63,48,Retail,1,2,6,1,36,Low Risk,0.9781,1
+LEAD_00783,46,Germany,Family Office,116793.83,55388.74,5,1,34,8.58,18,Real Estate,2,3,5,1,4,Low Risk,0.9757,1
+LEAD_00784,48,France,VC Analyst,40659.21,25632.14,5,3,7,2.0,36,Energy,0,1,5,1,122,Low Risk,0.6695,1
+LEAD_00785,48,Germany,SME,58745.85,17877.92,2,3,81,14.84,12,Retail,0,8,6,1,149,Low Risk,0.9662,1
+LEAD_00786,53,United Kingdom,Family Office,91172.13,14086.9,10,4,77,13.89,36,Finance,1,7,6,1,125,Low Risk,0.9893,1
+LEAD_00787,51,Spain,Family Office,102418.67,47406.94,2,0,58,16.11,24,Retail,0,5,8,1,94,Low Risk,0.9312,1
+LEAD_00788,47,Netherlands,VC Analyst,66196.14,32813.86,2,1,85,8.96,12,Healthcare,0,2,1,1,38,Low Risk,0.9728,1
+LEAD_00789,41,Italy,SME,54087.14,22055.9,2,4,31,8.32,18,Real Estate,1,7,8,0,76,Low Risk,0.8761,1
+LEAD_00790,23,Italy,VC Analyst,124782.95,24692.82,3,5,73,15.41,18,Real Estate,1,12,6,0,39,Low Risk,0.9836,1
+LEAD_00791,46,France,Individual,135861.49,49934.52,3,4,45,22.11,36,Retail,0,5,5,1,89,Medium Risk,0.9504,1
+LEAD_00792,44,Spain,Individual,109260.03,28183.42,3,0,47,13.07,6,Real Estate,1,3,7,1,54,Low Risk,0.9427,1
+LEAD_00793,44,Germany,SME,77986.13,25240.67,3,1,77,15.55,36,Real Estate,1,4,8,1,62,Low Risk,0.9835,1
+LEAD_00794,27,Germany,Individual,46710.7,20915.86,7,0,81,11.07,36,Energy,0,5,6,0,19,Low Risk,0.9502,1
+LEAD_00795,30,Netherlands,SME,45934.45,23186.44,5,2,72,3.74,36,Energy,2,6,5,0,2,Low Risk,0.9718,1
+LEAD_00796,53,Netherlands,Individual,93287.99,19811.39,6,3,73,18.8,36,Retail,2,3,6,0,150,Medium Risk,0.9276,1
+LEAD_00797,41,Netherlands,Business Angel,89643.94,27882.44,1,2,73,18.45,12,Finance,3,3,5,0,94,Medium Risk,0.9065,1
+LEAD_00798,49,France,Family Office,124055.95,28957.4,4,4,40,17.26,24,Retail,1,1,8,0,57,Low Risk,0.9006,1
+LEAD_00799,42,Spain,VC Analyst,97765.75,18890.3,3,2,30,11.91,60,Retail,0,5,2,1,100,Low Risk,0.7488,1
+LEAD_00800,42,France,SME,22392.19,11790.18,7,1,62,16.58,24,Healthcare,1,2,5,0,3,Low Risk,0.9084,1
+LEAD_00801,52,United Kingdom,Individual,111818.17,66897.91,4,2,71,18.36,24,Retail,3,4,8,0,23,Medium Risk,0.9897,1
+LEAD_00802,36,United Kingdom,Business Angel,40067.88,11661.05,3,1,17,22.72,36,Retail,0,2,5,1,4,Medium Risk,0.5589,1
+LEAD_00803,43,Germany,Individual,61561.01,31287.09,7,2,5,18.93,18,Healthcare,2,7,12,0,156,Medium Risk,0.7344,1
+LEAD_00804,36,United Kingdom,Business Angel,83757.01,49524.46,1,4,81,13.38,36,Energy,0,3,7,1,78,Medium Risk,0.9879,1
+LEAD_00805,37,France,VC Analyst,144848.36,81446.9,4,4,1,5.15,48,Finance,0,9,7,0,70,Low Risk,0.9162,1
+LEAD_00806,38,Italy,Family Office,183847.15,33865.31,3,5,80,13.93,6,Technology,0,6,7,0,169,Low Risk,0.952,1
+LEAD_00807,44,United Kingdom,Family Office,96235.31,60155.38,5,3,81,14.54,48,Retail,1,5,7,0,165,Low Risk,0.9787,1
+LEAD_00808,36,France,Business Angel,68588.12,20213.3,2,1,94,17.25,12,Retail,3,2,9,0,7,Low Risk,0.9806,1
+LEAD_00809,55,Italy,Individual,93707.7,25616.61,4,2,31,21.12,24,Retail,0,5,5,0,1,Medium Risk,0.7341,0
+LEAD_00810,32,Italy,Family Office,106067.94,12259.95,4,1,35,12.43,48,Real Estate,2,5,8,0,88,Low Risk,0.8509,1
+LEAD_00811,39,Netherlands,Individual,63776.63,22775.85,4,2,72,25.61,48,Retail,2,8,4,0,162,Medium Risk,0.8775,1
+LEAD_00812,37,Netherlands,SME,137832.4,19591.19,6,4,30,2.44,48,Healthcare,0,2,3,0,180,Low Risk,0.6318,1
+LEAD_00813,57,United Kingdom,Individual,83052.48,18410.05,8,2,85,15.52,60,Real Estate,1,5,3,0,10,Low Risk,0.976,1
+LEAD_00814,44,Spain,SME,92421.01,24090.21,5,4,15,8.21,24,Healthcare,0,5,5,0,119,Low Risk,0.586,0
+LEAD_00815,53,Netherlands,SME,98307.35,53187.32,3,2,98,2.0,36,Retail,1,6,10,0,134,Low Risk,0.983,1
+LEAD_00816,25,United Kingdom,Family Office,89755.53,51971.01,4,4,56,11.79,18,Technology,1,1,5,1,110,Low Risk,0.9704,1
+LEAD_00817,44,United Kingdom,SME,104362.92,26341.81,4,4,60,4.26,18,Retail,0,3,5,1,125,Low Risk,0.9426,1
+LEAD_00818,51,Spain,Individual,53396.14,30406.86,4,3,27,12.03,24,Healthcare,2,9,7,1,176,Low Risk,0.9451,1
+LEAD_00819,42,United Kingdom,VC Analyst,55459.44,31535.44,7,2,2,13.21,36,Retail,3,6,5,1,45,Low Risk,0.952,1
+LEAD_00820,53,France,Individual,36494.6,18825.78,5,6,74,19.71,24,Technology,2,5,6,1,140,Low Risk,0.9889,1
+LEAD_00821,36,Spain,Business Angel,90382.54,14788.05,5,5,64,3.95,36,Healthcare,3,4,6,1,103,Low Risk,0.9842,1
+LEAD_00822,57,France,Business Angel,102262.78,48419.79,6,4,5,18.45,36,Energy,0,3,9,1,111,Medium Risk,0.8342,1
+LEAD_00823,67,Italy,Individual,91022.05,56312.04,2,5,91,13.59,6,Real Estate,0,11,6,0,70,Low Risk,0.9931,1
+LEAD_00824,38,Spain,Business Angel,133607.24,62668.22,7,4,68,19.17,24,Finance,0,6,7,1,117,Medium Risk,0.9883,1
+LEAD_00825,37,Italy,VC Analyst,74804.14,20123.93,3,0,13,10.41,24,Finance,1,3,4,0,149,Low Risk,0.3448,0
+LEAD_00826,57,Netherlands,Business Angel,98405.96,35950.67,5,1,81,5.01,24,Healthcare,2,7,7,1,110,Low Risk,0.9887,1
+LEAD_00827,59,Germany,Family Office,36790.47,16484.46,2,3,85,5.7,36,Finance,1,6,5,0,119,Low Risk,0.9239,1
+LEAD_00828,36,Germany,VC Analyst,61451.51,22800.05,4,2,23,5.25,24,Retail,1,2,5,0,75,Low Risk,0.7359,0
+LEAD_00829,37,France,Family Office,99343.82,14739.96,6,3,97,15.87,48,Real Estate,1,4,6,1,36,Low Risk,0.9942,1
+LEAD_00830,38,Italy,Family Office,104718.57,27004.46,6,7,50,21.86,36,Energy,1,5,5,0,87,Low Risk,0.9694,1
+LEAD_00831,27,Italy,VC Analyst,64711.16,34773.56,0,5,79,9.61,24,Energy,0,2,8,0,101,Medium Risk,0.8904,1
+LEAD_00832,31,Spain,Family Office,72494.03,41394.69,0,4,78,16.77,36,Technology,2,2,1,1,23,Medium Risk,0.9865,1
+LEAD_00833,30,Germany,Business Angel,21874.42,3461.87,2,5,73,3.86,6,Finance,1,4,4,1,155,Low Risk,0.9526,1
+LEAD_00834,33,France,Individual,62503.98,38931.26,4,2,37,14.08,6,Retail,3,6,8,0,148,Low Risk,0.9079,1
+LEAD_00835,41,France,VC Analyst,106163.41,28391.16,3,4,30,17.01,12,Real Estate,0,4,5,0,15,Low Risk,0.8115,1
+LEAD_00836,44,Spain,Individual,95132.18,43524.76,4,8,93,4.31,24,Finance,0,6,9,1,42,Low Risk,0.9982,1
+LEAD_00837,59,Spain,VC Analyst,92523.3,47051.83,3,2,23,11.78,12,Real Estate,1,8,12,0,132,Low Risk,0.8237,1
+LEAD_00838,31,Netherlands,VC Analyst,76742.08,41656.32,8,1,34,17.3,60,Technology,1,7,6,0,29,Low Risk,0.9329,1
+LEAD_00839,52,France,Family Office,75247.21,46583.84,6,1,64,2.0,24,Retail,2,8,4,0,49,Low Risk,0.9801,1
+LEAD_00840,39,Spain,Individual,51888.76,13406.19,3,1,55,21.01,36,Finance,5,5,9,0,71,Medium Risk,0.9608,1
+LEAD_00841,41,Netherlands,Business Angel,99458.99,56626.84,0,1,71,15.12,18,Energy,3,1,4,0,75,Low Risk,0.9695,1
+LEAD_00842,49,Italy,Individual,89734.05,13914.3,2,1,9,17.3,18,Technology,2,5,10,1,54,Low Risk,0.8621,1
+LEAD_00843,29,France,VC Analyst,92220.66,44438.68,3,5,4,10.52,18,Retail,1,5,3,0,161,Low Risk,0.6595,0
+LEAD_00844,46,United Kingdom,Business Angel,56588.78,28460.04,6,1,66,2.66,36,Finance,1,7,8,0,96,Low Risk,0.9228,1
+LEAD_00845,43,Germany,Family Office,18000.0,8393.44,3,2,91,16.2,24,Energy,2,2,7,1,104,Medium Risk,0.9685,1
+LEAD_00846,47,Germany,Business Angel,113400.34,25381.2,4,3,33,12.5,24,Energy,1,6,8,1,37,Low Risk,0.9604,1
+LEAD_00847,45,United Kingdom,Business Angel,58240.69,33641.84,9,6,32,13.19,24,Real Estate,2,6,7,1,135,Low Risk,0.982,1
+LEAD_00848,69,United Kingdom,Individual,44802.85,7896.47,7,5,44,19.53,36,Energy,2,3,7,1,24,Medium Risk,0.9751,1
+LEAD_00849,34,Italy,VC Analyst,99271.76,10976.66,3,3,37,17.57,12,Healthcare,2,5,12,1,55,Low Risk,0.9651,1
+LEAD_00850,36,France,VC Analyst,61279.56,29962.95,2,1,91,24.53,36,Finance,1,7,5,0,139,Medium Risk,0.8823,1
+LEAD_00851,35,Spain,VC Analyst,112097.77,39348.69,2,4,92,13.92,24,Finance,1,4,3,0,108,Low Risk,0.9621,1
+LEAD_00852,35,Germany,SME,96595.21,54478.33,2,2,67,8.85,36,Real Estate,0,3,3,1,172,Low Risk,0.9547,1
+LEAD_00853,34,United Kingdom,Family Office,98924.93,29532.69,4,6,60,11.87,18,Energy,1,2,8,0,90,Low Risk,0.9664,1
+LEAD_00854,55,France,Individual,27191.55,4783.5,6,3,59,15.49,18,Real Estate,1,4,3,0,6,Low Risk,0.9101,1
+LEAD_00855,57,Spain,VC Analyst,117418.04,65375.08,3,4,36,19.1,12,Healthcare,1,8,3,1,31,Medium Risk,0.9823,1
+LEAD_00856,35,Germany,Business Angel,84143.77,33058.28,3,5,49,4.2,60,Real Estate,5,9,4,1,171,Low Risk,0.992,1
+LEAD_00857,32,France,SME,62075.3,11660.32,5,2,51,13.05,24,Finance,1,11,5,1,107,Low Risk,0.9462,1
+LEAD_00858,47,Germany,Family Office,80018.6,39258.64,5,3,8,22.66,60,Retail,0,4,9,0,12,Medium Risk,0.6157,1
+LEAD_00859,35,Italy,VC Analyst,18000.0,6684.03,5,4,50,11.56,24,Retail,2,8,6,1,180,Low Risk,0.9618,0
+LEAD_00860,48,Germany,SME,89302.85,37905.34,7,7,41,18.59,12,Real Estate,1,2,2,1,70,Low Risk,0.9858,1
+LEAD_00861,44,Italy,Family Office,38972.0,13356.17,3,3,38,15.96,24,Finance,0,2,3,1,30,Low Risk,0.8833,1
+LEAD_00862,25,Italy,Business Angel,27656.54,15276.48,2,2,86,18.74,6,Technology,2,8,5,0,119,High Risk,0.8986,1
+LEAD_00863,59,Italy,SME,21717.43,12006.5,1,5,78,8.14,48,Healthcare,1,3,7,0,126,Medium Risk,0.8798,0
+LEAD_00864,61,Spain,Individual,113944.09,55189.01,6,3,79,8.17,36,Healthcare,3,6,4,0,55,Low Risk,0.9944,1
+LEAD_00865,35,Netherlands,Family Office,52975.78,7420.78,4,6,55,13.12,36,Finance,0,6,7,0,39,Low Risk,0.9276,1
+LEAD_00866,37,Spain,SME,128680.47,71822.58,4,4,68,3.81,24,Retail,0,6,11,1,82,Low Risk,0.9961,1
+LEAD_00867,45,Italy,SME,56246.95,26012.94,6,1,18,11.38,24,Technology,1,4,8,0,6,Low Risk,0.7859,0
+LEAD_00868,45,France,Family Office,18000.0,8591.47,1,5,65,14.52,60,Energy,0,2,8,1,8,Medium Risk,0.9512,0
+LEAD_00869,49,Netherlands,SME,35921.64,10305.93,4,0,64,23.71,18,Real Estate,1,4,2,1,55,Medium Risk,0.8954,1
+LEAD_00870,64,Netherlands,SME,118253.41,68727.62,3,5,12,15.42,36,Energy,4,7,6,0,105,Low Risk,0.9482,1
+LEAD_00871,40,Italy,Family Office,69543.56,34317.09,4,7,41,16.75,24,Technology,0,5,7,0,16,Low Risk,0.9444,1
+LEAD_00872,33,France,Business Angel,55809.94,8046.49,4,5,42,19.99,60,Healthcare,2,5,3,1,120,Medium Risk,0.9169,0
+LEAD_00873,26,Germany,Individual,80600.64,25182.34,4,3,60,7.21,48,Energy,1,5,6,1,130,Low Risk,0.9589,1
+LEAD_00874,33,Spain,Family Office,92562.4,54170.92,2,5,50,12.01,60,Technology,0,4,4,1,64,Low Risk,0.9804,1
+LEAD_00875,41,France,VC Analyst,114108.96,12198.49,2,2,81,27.55,24,Healthcare,3,4,5,0,11,Medium Risk,0.9346,1
+LEAD_00876,61,Netherlands,SME,125697.47,78938.95,7,3,83,12.53,12,Retail,1,2,7,1,88,Low Risk,0.9981,1
+LEAD_00877,36,France,Individual,62408.1,29152.24,7,2,36,19.7,24,Energy,1,4,6,0,4,Medium Risk,0.8764,1
+LEAD_00878,44,France,Individual,28588.33,12575.56,2,4,48,18.78,36,Retail,0,3,6,0,131,Medium Risk,0.6211,1
+LEAD_00879,41,United Kingdom,Family Office,60528.72,14176.96,5,5,71,4.13,36,Healthcare,1,5,5,1,15,Low Risk,0.9889,1
+LEAD_00880,55,Spain,VC Analyst,84109.82,18656.51,3,2,73,14.86,6,Finance,4,3,6,0,104,Low Risk,0.9494,1
+LEAD_00881,69,United Kingdom,VC Analyst,41268.44,25461.52,4,3,8,13.88,24,Healthcare,3,6,7,1,68,Low Risk,0.951,1
+LEAD_00882,36,Germany,Business Angel,41499.72,10375.56,1,2,25,14.98,12,Healthcare,1,8,11,0,171,Low Risk,0.5997,0
+LEAD_00883,36,France,VC Analyst,87032.58,45434.32,3,1,7,8.48,48,Technology,2,5,3,0,81,Low Risk,0.7722,1
+LEAD_00884,53,Spain,Family Office,73297.17,22288.16,5,3,8,6.3,12,Technology,3,6,6,0,9,Low Risk,0.865,1
+LEAD_00885,49,Netherlands,Individual,76147.89,12136.06,2,5,88,10.14,36,Real Estate,0,2,4,1,25,Low Risk,0.9826,1
+LEAD_00886,62,Spain,Individual,48452.66,4172.15,4,5,81,12.41,18,Technology,1,7,11,0,65,Low Risk,0.9787,1
+LEAD_00887,48,Spain,VC Analyst,66935.98,26120.21,5,5,76,20.11,18,Finance,0,4,8,1,104,Medium Risk,0.9742,1
+LEAD_00888,38,France,SME,42651.84,27134.84,2,3,31,23.9,60,Finance,1,7,6,0,66,Medium Risk,0.7414,1
+LEAD_00889,48,Netherlands,Business Angel,106156.94,30828.79,5,4,12,21.38,12,Retail,2,3,4,1,173,Medium Risk,0.852,1
+LEAD_00890,54,Italy,VC Analyst,111233.73,31545.84,4,2,57,18.16,12,Healthcare,1,7,5,0,33,Medium Risk,0.9298,1
+LEAD_00891,51,Italy,Family Office,18000.0,4970.38,3,0,66,6.97,6,Technology,1,5,6,0,22,Medium Risk,0.8381,1
+LEAD_00892,47,Italy,Business Angel,42467.12,15997.79,4,3,12,10.55,24,Real Estate,1,4,9,0,42,Low Risk,0.733,1
+LEAD_00893,53,United Kingdom,VC Analyst,22621.48,7491.76,5,2,27,14.26,36,Technology,2,7,5,1,155,Low Risk,0.8757,1
+LEAD_00894,54,France,Business Angel,52249.16,30385.57,5,5,46,9.21,18,Real Estate,0,5,11,0,11,Low Risk,0.9463,1
+LEAD_00895,57,Germany,SME,72079.67,26535.9,6,3,7,16.46,36,Healthcare,0,6,8,1,42,Low Risk,0.9001,1
+LEAD_00896,49,United Kingdom,Family Office,24262.42,8963.07,0,2,61,17.32,6,Retail,1,7,4,1,78,High Risk,0.9113,1
+LEAD_00897,40,Spain,VC Analyst,42734.91,6789.37,3,2,58,16.22,48,Retail,0,6,5,0,104,Low Risk,0.7109,0
+LEAD_00898,43,Italy,Individual,39861.49,25517.79,4,1,58,19.15,36,Finance,2,8,6,0,22,Medium Risk,0.9409,1
+LEAD_00899,55,Spain,Family Office,82254.36,18300.32,2,3,13,7.57,60,Technology,3,4,8,1,137,Low Risk,0.8597,1
+LEAD_00900,33,United Kingdom,SME,77427.05,9431.97,6,7,53,18.6,60,Technology,3,7,7,0,57,Medium Risk,0.9788,1
+LEAD_00901,46,Netherlands,SME,49739.19,22780.22,3,0,100,8.83,18,Finance,2,5,6,0,83,Low Risk,0.9798,1
+LEAD_00902,37,Italy,Individual,81188.73,34047.21,5,6,65,7.35,18,Finance,1,5,7,1,31,Low Risk,0.9937,1
+LEAD_00903,42,France,Family Office,55866.2,17689.08,1,4,49,16.19,36,Retail,0,5,5,0,18,Low Risk,0.8452,1
+LEAD_00904,56,Italy,VC Analyst,65492.07,21000.0,2,0,35,20.3,12,Retail,2,4,3,0,140,Medium Risk,0.5399,1
+LEAD_00905,44,Italy,Individual,133570.82,70456.8,3,5,94,15.93,18,Retail,2,2,4,0,168,Low Risk,0.9903,1
+LEAD_00906,42,Netherlands,VC Analyst,121916.14,23353.79,3,0,95,13.12,12,Energy,1,5,8,0,122,Low Risk,0.9352,0
+LEAD_00907,27,Italy,Business Angel,29514.66,16160.59,3,2,17,14.86,24,Energy,1,7,2,1,101,Low Risk,0.7463,0
+LEAD_00908,50,United Kingdom,VC Analyst,104040.63,46796.0,3,1,72,13.82,24,Energy,1,4,3,0,173,Low Risk,0.9089,1
+LEAD_00909,49,Italy,Business Angel,103398.88,32964.88,4,3,67,6.24,12,Finance,0,6,5,0,177,Low Risk,0.8974,1
+LEAD_00910,65,Netherlands,VC Analyst,34810.78,11873.13,7,4,10,5.54,6,Energy,1,4,6,0,129,Low Risk,0.6051,1
+LEAD_00911,38,United Kingdom,Business Angel,103657.22,23456.48,4,2,34,12.53,36,Technology,0,3,4,0,98,Low Risk,0.576,0
+LEAD_00912,44,Spain,Family Office,128827.62,65535.28,6,3,86,13.48,6,Finance,0,2,6,1,135,Medium Risk,0.9887,1
+LEAD_00913,44,France,SME,35710.93,13296.56,5,1,4,13.07,60,Technology,2,3,5,1,130,Low Risk,0.6883,1
+LEAD_00914,59,Italy,Family Office,42887.4,11274.54,1,3,96,17.06,12,Finance,1,5,3,1,121,Medium Risk,0.9645,1
+LEAD_00915,40,United Kingdom,Individual,110618.15,46431.81,2,1,29,11.71,36,Healthcare,3,11,2,0,86,Low Risk,0.9356,1
+LEAD_00916,45,Italy,Family Office,84502.34,54721.07,6,3,46,16.38,24,Technology,2,4,7,0,4,Low Risk,0.9749,1
+LEAD_00917,48,Italy,Family Office,94301.67,30940.33,3,4,75,12.13,6,Finance,0,6,8,0,173,Low Risk,0.9314,1
+LEAD_00918,44,Netherlands,SME,86920.62,52569.08,6,0,46,23.94,24,Real Estate,2,8,7,1,174,Medium Risk,0.9495,1
+LEAD_00919,37,Italy,Family Office,88674.36,24532.61,7,2,77,13.48,24,Finance,1,8,4,0,9,Low Risk,0.977,1
+LEAD_00920,44,Germany,Individual,28573.48,3177.3,5,2,59,27.04,48,Healthcare,0,4,15,1,16,Medium Risk,0.9292,1
+LEAD_00921,53,France,Family Office,111656.12,21931.27,7,2,61,15.11,36,Finance,1,12,12,1,51,Low Risk,0.9929,1
+LEAD_00922,30,France,Family Office,115935.65,36943.62,2,2,68,11.72,6,Healthcare,1,7,4,1,52,Low Risk,0.9847,1
+LEAD_00923,43,United Kingdom,Family Office,66971.32,13741.97,8,7,66,7.6,12,Energy,2,1,4,0,137,Low Risk,0.957,1
+LEAD_00924,34,Spain,Family Office,73478.31,5887.77,7,3,34,4.34,18,Technology,1,1,5,0,83,Low Risk,0.8096,1
+LEAD_00925,55,Spain,SME,21411.24,12879.95,4,6,86,7.05,12,Healthcare,0,7,5,1,134,Low Risk,0.9829,1
+LEAD_00926,25,Spain,SME,92998.92,52173.44,5,3,5,7.72,24,Real Estate,1,3,4,0,44,Low Risk,0.8114,1
+LEAD_00927,35,Italy,Individual,95022.01,47806.2,1,4,9,15.37,60,Technology,1,4,6,0,117,Low Risk,0.6388,0
+LEAD_00928,46,Netherlands,Individual,72823.31,12791.73,3,3,20,9.84,24,Finance,0,2,9,1,134,Low Risk,0.7068,1
+LEAD_00929,59,United Kingdom,Individual,114352.37,16993.59,3,3,21,14.12,36,Finance,0,3,6,0,5,Low Risk,0.657,0
+LEAD_00930,41,Italy,Family Office,63307.3,7504.11,2,5,17,20.69,36,Healthcare,0,8,8,0,174,Medium Risk,0.4907,1
+LEAD_00931,35,Netherlands,VC Analyst,94761.21,46688.53,5,1,12,12.47,48,Real Estate,2,4,6,0,27,Low Risk,0.8503,1
+LEAD_00932,62,Germany,Family Office,39311.75,23957.39,5,4,92,25.47,12,Healthcare,1,10,5,0,114,Medium Risk,0.9543,1
+LEAD_00933,26,United Kingdom,VC Analyst,74175.67,24137.16,2,3,82,5.95,36,Real Estate,0,4,4,0,45,Low Risk,0.9439,1
+LEAD_00934,21,United Kingdom,Individual,68897.6,10190.66,6,0,67,12.1,48,Retail,2,3,7,0,169,Low Risk,0.8653,1
+LEAD_00935,46,Netherlands,Family Office,82885.78,30838.81,1,3,5,9.76,12,Healthcare,0,3,10,1,90,Low Risk,0.817,1
+LEAD_00936,36,United Kingdom,Individual,62066.56,17306.28,4,3,60,18.62,18,Energy,1,3,9,0,28,Medium Risk,0.9163,0
+LEAD_00937,30,Netherlands,SME,70398.46,20672.52,1,3,53,2.0,60,Energy,1,5,9,0,32,Low Risk,0.9074,1
+LEAD_00938,49,Germany,Individual,103911.65,45114.12,1,1,52,4.34,36,Energy,1,5,3,0,53,Low Risk,0.9001,1
+LEAD_00939,44,United Kingdom,Family Office,59713.25,29239.75,3,2,78,12.36,18,Healthcare,1,8,7,1,71,Low Risk,0.9907,1
+LEAD_00940,35,Netherlands,SME,18769.8,2684.91,3,3,48,22.31,24,Technology,1,7,5,1,30,Medium Risk,0.9009,1
+LEAD_00941,27,Netherlands,SME,136235.44,13662.57,1,2,90,14.36,18,Finance,2,5,7,1,53,Medium Risk,0.9869,1
+LEAD_00942,51,Germany,VC Analyst,123350.89,79779.44,5,3,19,4.89,24,Technology,2,1,10,0,159,Low Risk,0.9113,1
+LEAD_00943,49,Spain,Business Angel,29770.81,6330.92,6,1,17,5.82,18,Finance,3,4,6,0,140,Low Risk,0.6395,1
+LEAD_00944,40,Netherlands,SME,99139.77,10973.13,0,6,54,23.04,18,Real Estate,0,6,5,1,9,Medium Risk,0.9148,1
+LEAD_00945,62,Netherlands,Business Angel,57395.88,10803.57,2,0,68,9.27,36,Energy,0,4,3,1,67,Low Risk,0.9248,1
+LEAD_00946,30,United Kingdom,Individual,84222.05,8608.0,5,2,35,7.34,36,Energy,0,4,6,0,165,Low Risk,0.5671,1
+LEAD_00947,25,Italy,Individual,85297.84,25873.58,3,1,88,21.86,48,Finance,1,3,7,0,114,Medium Risk,0.9009,1
+LEAD_00948,34,France,SME,66795.73,35893.96,5,1,41,19.07,12,Energy,0,3,5,0,156,Medium Risk,0.6462,1
+LEAD_00949,41,Germany,VC Analyst,47568.2,13057.92,2,4,13,20.64,48,Technology,1,3,10,1,154,Medium Risk,0.7174,0
+LEAD_00950,44,Spain,Individual,50831.06,16936.12,6,2,33,7.3,12,Healthcare,2,7,3,0,83,Low Risk,0.8927,1
+LEAD_00951,39,Spain,Business Angel,42933.28,19967.6,4,2,15,3.85,24,Energy,0,8,8,0,149,Low Risk,0.5385,0
+LEAD_00952,45,France,SME,45886.22,16981.1,2,2,63,13.8,48,Retail,0,6,6,1,101,Low Risk,0.9137,1
+LEAD_00953,28,United Kingdom,SME,72648.76,41484.19,4,6,15,15.01,24,Energy,1,6,4,1,10,Low Risk,0.9645,1
+LEAD_00954,57,Italy,VC Analyst,49948.4,28652.42,6,1,31,15.19,12,Retail,1,2,13,1,80,Low Risk,0.9531,1
+LEAD_00955,41,France,SME,98871.82,8468.28,5,6,28,21.87,12,Real Estate,2,9,10,1,24,Medium Risk,0.9757,1
+LEAD_00956,54,United Kingdom,Family Office,127053.62,66510.84,5,3,10,2.6,24,Healthcare,4,7,5,0,25,Low Risk,0.9681,1
+LEAD_00957,45,Netherlands,Business Angel,54698.14,18740.58,6,2,57,18.16,36,Finance,2,5,6,1,180,Medium Risk,0.9545,1
+LEAD_00958,47,United Kingdom,Family Office,83379.16,53666.09,4,5,71,6.42,60,Healthcare,0,6,5,0,90,Low Risk,0.9818,1
+LEAD_00959,48,Germany,Family Office,92488.98,32874.49,8,6,33,18.13,36,Healthcare,0,4,5,0,129,Low Risk,0.8626,0
+LEAD_00960,46,Italy,Business Angel,91520.08,58804.46,0,1,7,10.15,48,Finance,1,6,3,0,53,Low Risk,0.7161,1
+LEAD_00961,49,Italy,SME,77658.43,39613.92,2,2,5,8.12,36,Healthcare,0,5,5,0,107,Low Risk,0.4171,0
+LEAD_00962,56,Germany,SME,100993.88,22390.83,1,7,90,9.34,48,Real Estate,1,5,6,1,24,Medium Risk,0.9936,1
+LEAD_00963,44,United Kingdom,Family Office,91878.71,35546.51,1,8,80,4.33,6,Retail,3,4,4,0,27,Medium Risk,0.9902,1
+LEAD_00964,49,United Kingdom,Business Angel,31681.82,20451.16,6,3,57,13.24,60,Technology,0,2,0,0,107,Low Risk,0.7643,1
+LEAD_00965,41,Italy,Individual,105420.46,59962.36,8,4,72,8.36,18,Healthcare,0,5,10,1,155,Low Risk,0.993,1
+LEAD_00966,57,Italy,Business Angel,106055.18,14370.38,3,5,86,17.72,60,Technology,1,6,6,0,88,Low Risk,0.9783,1
+LEAD_00967,34,Italy,Family Office,48284.99,23303.88,3,2,98,16.84,6,Real Estate,0,4,4,0,124,Medium Risk,0.9049,1
+LEAD_00968,61,Italy,Business Angel,76327.82,21141.31,8,0,40,23.13,36,Real Estate,2,6,6,0,39,Medium Risk,0.8414,1
+LEAD_00969,41,United Kingdom,Business Angel,98916.51,8307.0,4,4,28,15.2,36,Healthcare,4,3,4,0,77,Low Risk,0.907,1
+LEAD_00970,26,Italy,Individual,67674.02,20977.87,3,1,36,16.12,60,Energy,3,8,9,0,84,Low Risk,0.9251,1
+LEAD_00971,43,Netherlands,VC Analyst,112554.23,24065.22,9,4,56,21.4,36,Healthcare,1,3,7,1,102,Medium Risk,0.9678,1
+LEAD_00972,34,United Kingdom,VC Analyst,157735.54,86242.77,2,5,47,9.23,18,Technology,0,5,8,0,164,Low Risk,0.9522,1
+LEAD_00973,51,Germany,Individual,47490.49,12930.64,5,3,71,4.07,24,Real Estate,4,1,5,0,76,Low Risk,0.9765,1
+LEAD_00974,34,Netherlands,Business Angel,26663.44,14709.91,5,2,40,14.2,18,Technology,0,9,5,1,5,Low Risk,0.9452,1
+LEAD_00975,37,Spain,Family Office,85633.65,6879.88,4,2,59,4.46,12,Technology,2,3,7,0,81,Low Risk,0.9181,1
+LEAD_00976,21,Germany,Individual,100254.69,25610.75,3,1,43,27.72,12,Finance,1,2,8,1,138,Medium Risk,0.7677,0
+LEAD_00977,37,Germany,VC Analyst,66919.68,14552.63,6,6,92,21.73,12,Real Estate,2,10,7,1,16,Medium Risk,0.9978,1
+LEAD_00978,21,France,VC Analyst,125864.12,26825.85,3,4,66,25.98,24,Real Estate,1,4,10,0,142,Medium Risk,0.8495,0
+LEAD_00979,24,Germany,Individual,28148.8,3345.95,2,2,9,13.37,48,Technology,1,6,7,0,29,Low Risk,0.5569,1
+LEAD_00980,50,France,Business Angel,99252.15,18526.49,1,3,6,16.3,48,Retail,2,11,8,0,156,Low Risk,0.6372,1
+LEAD_00981,50,France,SME,53794.87,21338.45,2,4,65,10.24,6,Real Estate,1,6,3,0,118,Low Risk,0.8806,1
+LEAD_00982,46,France,Family Office,135178.23,33264.09,1,5,3,18.3,6,Retail,3,3,6,0,117,Medium Risk,0.6333,0
+LEAD_00983,31,Netherlands,SME,144738.04,46014.4,3,1,74,5.71,12,Retail,0,4,6,1,145,Low Risk,0.9627,1
+LEAD_00984,41,Germany,Family Office,48167.02,14200.32,8,0,37,2.0,12,Healthcare,2,7,9,1,36,Low Risk,0.9698,1
+LEAD_00985,41,Spain,SME,55765.5,32303.05,1,5,87,8.26,12,Finance,0,4,6,0,104,Medium Risk,0.9236,1
+LEAD_00986,29,Netherlands,SME,105085.58,62633.15,4,1,33,4.27,18,Healthcare,2,7,5,0,174,Low Risk,0.8948,1
+LEAD_00987,58,France,Family Office,61450.43,22182.71,8,4,9,21.87,24,Energy,0,5,5,1,45,Medium Risk,0.8909,1
+LEAD_00988,51,Italy,Family Office,73410.61,19687.91,3,4,53,23.89,24,Energy,2,7,8,0,103,Medium Risk,0.8302,0
+LEAD_00989,39,Italy,VC Analyst,75888.59,10690.91,3,5,77,4.58,24,Retail,1,7,9,1,9,Low Risk,0.9913,1
+LEAD_00990,42,United Kingdom,Business Angel,18000.0,11221.91,7,2,92,20.75,18,Technology,2,1,5,0,164,Medium Risk,0.9388,1
+LEAD_00991,44,Italy,Business Angel,74515.68,8519.33,4,3,51,18.71,36,Retail,4,4,4,0,5,Medium Risk,0.9392,1
+LEAD_00992,21,Italy,VC Analyst,50859.53,12697.62,2,3,71,3.58,48,Energy,1,10,7,0,79,Low Risk,0.9582,1
+LEAD_00993,39,France,SME,57740.7,14429.27,1,4,26,10.66,18,Healthcare,0,6,6,1,73,Low Risk,0.885,1
+LEAD_00994,34,Netherlands,Family Office,125527.12,32967.03,7,4,16,9.52,12,Energy,0,10,3,1,89,Low Risk,0.9545,1
+LEAD_00995,30,Germany,Individual,31022.26,5386.81,5,2,40,17.49,18,Technology,1,6,4,1,178,Low Risk,0.867,0
+LEAD_00996,38,Netherlands,SME,103462.18,54462.7,2,1,90,5.63,12,Real Estate,1,4,5,0,28,Low Risk,0.9802,1
+LEAD_00997,61,Netherlands,Business Angel,65236.3,9773.95,6,3,51,12.41,24,Finance,1,6,5,0,27,Low Risk,0.9183,1
+LEAD_00998,49,Italy,Family Office,65208.39,28815.38,3,6,39,8.88,12,Technology,1,2,6,0,110,Low Risk,0.83,1
+LEAD_00999,35,Germany,VC Analyst,102663.02,15460.25,3,4,55,15.84,24,Technology,0,5,8,0,175,Low Risk,0.8087,0
+LEAD_01000,48,Spain,SME,86901.8,10446.06,1,2,96,11.7,12,Technology,0,5,7,1,161,Medium Risk,0.9503,1
+LEAD_01001,57,Netherlands,Individual,94971.45,56828.52,5,5,36,9.79,36,Healthcare,1,3,6,0,115,Low Risk,0.9106,1
+LEAD_01002,52,Netherlands,SME,108886.46,20511.31,3,0,65,11.72,6,Real Estate,1,6,8,0,122,Low Risk,0.8359,1
+LEAD_01003,42,Italy,VC Analyst,63404.21,34752.65,4,3,85,25.22,24,Technology,1,1,4,1,97,Medium Risk,0.9566,1
+LEAD_01004,34,Spain,Individual,53571.71,20916.52,4,5,77,10.5,12,Real Estate,1,3,2,1,166,Low Risk,0.9744,1
+LEAD_01005,49,Spain,SME,37019.73,4604.45,7,6,90,6.75,6,Retail,2,4,5,0,136,Medium Risk,0.9694,1
+LEAD_01006,46,United Kingdom,VC Analyst,46110.63,28800.95,4,2,45,16.5,48,Technology,3,5,5,0,132,Low Risk,0.8894,1
+LEAD_01007,51,Germany,SME,178218.3,39344.87,3,4,9,12.14,36,Healthcare,1,3,9,0,112,Low Risk,0.6612,0
+LEAD_01008,48,Germany,Family Office,118563.79,67581.11,2,5,37,4.51,12,Technology,0,1,8,0,164,Low Risk,0.8647,1
+LEAD_01009,53,United Kingdom,SME,27712.4,4883.53,2,1,87,26.39,36,Retail,2,4,4,1,107,High Risk,0.8815,1
+LEAD_01010,36,France,VC Analyst,28713.97,16273.57,2,4,1,10.89,24,Energy,2,4,6,0,159,Low Risk,0.493,0
+LEAD_01011,56,United Kingdom,Business Angel,91865.31,8041.93,4,4,66,10.73,24,Healthcare,1,8,7,0,177,Low Risk,0.909,1
+LEAD_01012,44,Netherlands,VC Analyst,94154.27,34998.54,4,7,63,13.96,18,Technology,2,6,5,1,169,Low Risk,0.99,1
+LEAD_01013,64,United Kingdom,SME,94210.93,48856.12,4,3,43,23.38,48,Technology,3,1,3,1,136,Medium Risk,0.9325,1
+LEAD_01014,34,United Kingdom,Family Office,66076.55,40493.92,4,4,28,2.92,12,Technology,2,6,7,0,158,Low Risk,0.8779,1
+LEAD_01015,61,Spain,Business Angel,70609.1,42241.56,5,3,100,14.66,18,Energy,2,4,7,1,142,Low Risk,0.9956,1
+LEAD_01016,44,Germany,VC Analyst,86475.78,47318.35,3,3,31,25.52,18,Energy,1,3,7,0,45,Medium Risk,0.8034,1
+LEAD_01017,34,France,Business Angel,78006.26,45732.66,3,1,69,13.77,36,Technology,0,2,8,1,110,Low Risk,0.9529,1
+LEAD_01018,36,Italy,Family Office,18000.0,3483.99,1,0,89,5.59,48,Energy,0,5,6,0,46,High Risk,0.8057,1
+LEAD_01019,38,Italy,Individual,66957.01,16202.6,6,10,8,9.29,48,Technology,0,5,8,0,93,Low Risk,0.7782,0
+LEAD_01020,46,Italy,Business Angel,45200.77,11061.17,6,5,34,14.24,36,Energy,0,6,9,1,16,Low Risk,0.9596,1
+LEAD_01021,47,France,VC Analyst,81132.4,23927.63,5,1,49,20.98,60,Real Estate,1,2,2,1,138,Medium Risk,0.8585,1
+LEAD_01022,35,Italy,Family Office,179484.07,54597.76,4,3,96,10.96,36,Retail,2,3,10,1,68,Low Risk,0.9982,1
+LEAD_01023,41,France,VC Analyst,87861.86,34300.97,3,1,58,17.96,36,Technology,1,0,13,1,180,Low Risk,0.9414,1
+LEAD_01024,65,Italy,Family Office,64026.46,10956.94,2,1,75,4.39,60,Retail,1,6,9,0,50,Low Risk,0.9339,1
+LEAD_01025,61,Italy,VC Analyst,107263.05,50843.82,3,1,47,4.34,6,Technology,2,7,6,1,68,Low Risk,0.9847,1
+LEAD_01026,46,France,Family Office,91894.08,16128.6,4,2,25,10.1,24,Finance,2,3,10,0,2,Low Risk,0.8332,1
+LEAD_01027,42,Germany,SME,89703.31,23042.61,4,0,3,21.63,36,Finance,3,7,9,0,75,Medium Risk,0.7352,1
+LEAD_01028,43,Netherlands,VC Analyst,96239.77,35311.02,4,3,45,13.41,48,Healthcare,1,7,4,1,75,Low Risk,0.9767,1
+LEAD_01029,48,Netherlands,Family Office,146979.02,78482.55,8,2,52,14.74,48,Real Estate,1,5,9,0,178,Low Risk,0.9721,1
+LEAD_01030,30,France,Individual,35418.9,17762.49,3,9,96,14.67,48,Real Estate,1,5,10,0,129,Low Risk,0.9864,1
+LEAD_01031,39,France,Family Office,91577.12,41022.39,4,2,99,19.66,60,Healthcare,0,4,5,1,97,Medium Risk,0.982,1
+LEAD_01032,23,United Kingdom,Individual,42576.66,7186.55,3,5,96,9.34,24,Finance,2,5,4,0,109,Low Risk,0.9661,1
+LEAD_01033,46,Spain,Business Angel,94442.94,37004.24,5,3,34,17.13,6,Healthcare,2,2,7,1,165,Low Risk,0.9435,1
+LEAD_01034,49,Spain,Family Office,42845.97,5563.31,6,2,69,8.01,6,Finance,0,4,6,1,151,Medium Risk,0.9133,1
+LEAD_01035,36,Germany,Business Angel,60392.16,17821.55,7,3,92,24.9,24,Technology,2,6,7,1,177,Medium Risk,0.9849,1
+LEAD_01036,59,Germany,Business Angel,64671.85,20417.19,7,3,92,8.2,24,Retail,2,5,3,0,117,Low Risk,0.9737,1
+LEAD_01037,28,Germany,SME,109153.59,11209.26,3,3,8,7.71,24,Healthcare,0,4,3,0,17,Low Risk,0.4951,0
+LEAD_01038,25,Spain,Family Office,107145.91,25304.99,3,2,27,16.3,18,Energy,2,6,4,0,71,Low Risk,0.8491,1
+LEAD_01039,44,Germany,SME,31399.89,19616.15,3,5,80,13.48,48,Retail,0,4,8,1,143,Low Risk,0.9739,1
+LEAD_01040,53,Netherlands,SME,76922.69,47966.73,3,3,63,14.96,18,Finance,1,4,8,0,51,Low Risk,0.9685,1
+LEAD_01041,60,Germany,Business Angel,50164.71,14087.58,7,2,82,14.36,48,Technology,1,6,7,0,155,Low Risk,0.9454,1
+LEAD_01042,36,France,VC Analyst,30952.33,3236.59,4,3,25,6.46,48,Energy,1,4,1,1,9,Low Risk,0.8636,1
+LEAD_01043,53,Netherlands,Business Angel,67404.4,12273.27,5,4,58,22.68,24,Energy,0,7,4,0,64,Medium Risk,0.8477,1
+LEAD_01044,41,Netherlands,Business Angel,64203.1,19489.76,2,4,48,18.36,24,Real Estate,2,7,6,1,85,Medium Risk,0.9731,1
+LEAD_01045,40,France,Individual,159935.08,99197.24,5,2,1,21.15,36,Finance,2,6,6,0,93,Medium Risk,0.876,0
+LEAD_01046,51,Spain,VC Analyst,90153.59,14468.16,6,4,8,9.83,36,Technology,2,4,10,1,42,Low Risk,0.94,1
+LEAD_01047,49,France,Business Angel,26783.39,13798.91,10,5,21,15.5,18,Finance,1,5,4,0,117,Low Risk,0.799,1
+LEAD_01048,24,Germany,VC Analyst,55232.91,7840.26,2,3,98,14.18,12,Technology,0,5,9,0,70,Medium Risk,0.955,1
+LEAD_01049,58,France,Individual,110748.42,70803.33,6,2,88,19.77,18,Retail,0,5,7,0,89,Medium Risk,0.9888,1
+LEAD_01050,57,Netherlands,VC Analyst,148095.5,44061.58,7,2,90,19.96,12,Finance,3,6,7,1,35,Medium Risk,0.998,1
+LEAD_01051,35,United Kingdom,Family Office,19490.58,10171.82,3,2,78,14.16,18,Retail,0,6,5,0,17,Low Risk,0.923,1
+LEAD_01052,46,France,Individual,18000.0,4954.98,5,2,29,3.89,18,Energy,2,8,8,1,44,Low Risk,0.9521,1
+LEAD_01053,47,Spain,VC Analyst,140483.78,61499.76,2,4,30,23.68,24,Real Estate,2,4,8,0,171,Medium Risk,0.8127,1
+LEAD_01054,44,Germany,SME,88636.5,16792.11,4,2,3,16.34,60,Retail,3,9,8,0,104,Low Risk,0.6867,1
+LEAD_01055,35,Netherlands,VC Analyst,44609.75,7281.74,3,3,7,9.35,36,Healthcare,1,11,5,0,89,Low Risk,0.702,0
+LEAD_01056,34,Netherlands,Individual,93712.02,57604.46,3,2,100,15.44,60,Finance,1,5,9,1,107,Low Risk,0.9946,1
+LEAD_01057,41,Germany,SME,18000.0,10855.06,1,4,11,3.93,36,Energy,0,5,9,0,118,Low Risk,0.4004,0
+LEAD_01058,54,Spain,VC Analyst,75118.14,44008.51,6,6,32,19.33,36,Healthcare,1,5,5,1,44,Low Risk,0.9848,1
+LEAD_01059,47,France,VC Analyst,86473.74,37745.53,3,5,59,4.17,18,Retail,2,2,6,1,166,Low Risk,0.9777,1
+LEAD_01060,37,Germany,Individual,107349.45,58045.23,7,4,12,11.67,18,Healthcare,0,4,11,0,169,Low Risk,0.8251,1
+LEAD_01061,50,Germany,SME,39513.64,4715.99,6,3,79,14.47,48,Healthcare,1,6,4,0,153,Medium Risk,0.8978,1
+LEAD_01062,21,United Kingdom,SME,77999.05,21124.46,3,5,38,19.23,48,Retail,0,3,3,0,49,Low Risk,0.8261,1
+LEAD_01063,54,Spain,VC Analyst,42610.14,11027.96,3,0,24,13.64,24,Energy,0,6,6,1,60,Low Risk,0.8031,1
+LEAD_01064,22,Netherlands,Family Office,83938.43,37127.46,2,4,65,16.81,6,Retail,0,6,7,0,2,Low Risk,0.9545,1
+LEAD_01065,38,Netherlands,Individual,43662.88,12352.05,4,2,18,12.83,36,Technology,2,2,5,0,65,Low Risk,0.7189,1
+LEAD_01066,29,France,Individual,60716.47,9996.9,5,3,46,12.81,18,Healthcare,1,2,4,1,114,Low Risk,0.8869,1
+LEAD_01067,27,France,Business Angel,40146.46,16860.96,6,4,56,13.51,6,Real Estate,3,7,7,0,3,Low Risk,0.9788,1
+LEAD_01068,54,Germany,SME,97789.77,53217.08,5,6,63,11.87,36,Technology,1,7,3,0,93,Low Risk,0.9714,1
+LEAD_01069,36,Italy,SME,105045.79,31283.73,1,4,7,2.88,24,Energy,2,5,4,1,142,Low Risk,0.8201,1
+LEAD_01070,45,United Kingdom,Business Angel,66788.28,10378.44,8,2,66,8.39,36,Healthcare,3,4,7,0,173,Low Risk,0.9458,1
+LEAD_01071,41,United Kingdom,VC Analyst,76338.33,14665.53,8,3,40,14.47,48,Energy,0,3,3,0,162,Low Risk,0.7123,1
+LEAD_01072,47,United Kingdom,VC Analyst,24299.3,5233.23,3,1,54,11.51,24,Energy,1,5,10,1,164,Low Risk,0.8967,1
+LEAD_01073,42,Netherlands,Individual,64511.32,16188.58,6,5,31,12.07,24,Healthcare,0,2,8,1,15,Low Risk,0.9437,1
+LEAD_01074,27,Germany,VC Analyst,73242.84,32695.11,4,4,97,11.06,18,Energy,0,5,7,0,37,Low Risk,0.9854,1
+LEAD_01075,52,Spain,Family Office,166727.76,70448.97,3,2,52,7.82,18,Real Estate,2,6,5,1,138,Low Risk,0.9834,1
+LEAD_01076,36,Spain,Family Office,36081.15,17202.25,7,4,94,10.04,36,Real Estate,4,7,3,0,9,Low Risk,0.9957,1
+LEAD_01077,24,United Kingdom,Family Office,126246.2,36185.46,3,2,31,11.16,24,Finance,1,6,7,1,50,Low Risk,0.9543,1
+LEAD_01078,37,Netherlands,Business Angel,109890.06,60404.22,4,3,34,13.03,12,Healthcare,1,4,3,0,163,Low Risk,0.8569,1
+LEAD_01079,58,Italy,Family Office,84822.27,16653.15,7,2,7,15.36,12,Healthcare,0,3,7,0,46,Low Risk,0.6228,1
+LEAD_01080,51,Netherlands,Business Angel,136551.72,47431.68,4,0,89,11.92,24,Healthcare,0,4,4,0,106,Low Risk,0.9276,1
+LEAD_01081,38,Italy,Individual,88023.69,47227.8,6,1,16,6.82,24,Finance,1,4,2,1,81,Low Risk,0.9283,1
+LEAD_01082,38,France,Individual,88620.57,16190.13,5,3,22,4.61,36,Retail,0,12,13,0,47,Low Risk,0.8781,1
+LEAD_01083,38,Italy,Family Office,73140.78,10431.48,11,3,100,28.58,24,Real Estate,2,6,2,0,18,Medium Risk,0.9852,1
+LEAD_01084,64,United Kingdom,Business Angel,117824.91,68774.38,3,7,53,6.22,12,Real Estate,1,4,3,0,113,Low Risk,0.9632,1
+LEAD_01085,46,France,Family Office,113376.42,31231.79,4,3,91,9.89,24,Healthcare,1,4,6,1,153,Low Risk,0.9867,1
+LEAD_01086,46,United Kingdom,VC Analyst,53101.29,24947.3,2,2,17,16.1,48,Energy,0,13,5,0,163,Low Risk,0.5887,1
+LEAD_01087,53,Netherlands,Business Angel,28826.35,2722.61,3,3,4,15.17,12,Technology,2,6,5,1,51,Low Risk,0.844,1
+LEAD_01088,44,Netherlands,Business Angel,67895.68,32136.84,0,5,61,16.13,36,Technology,1,4,6,0,109,Low Risk,0.8868,1
+LEAD_01089,39,Spain,Business Angel,46998.65,12228.0,5,4,99,10.34,24,Healthcare,1,5,3,0,89,Low Risk,0.9827,1
+LEAD_01090,39,United Kingdom,Business Angel,72776.64,8134.41,5,4,86,14.43,36,Healthcare,1,3,7,0,16,Medium Risk,0.9635,1
+LEAD_01091,41,France,VC Analyst,118310.33,50588.7,2,0,52,13.37,12,Real Estate,3,4,3,1,88,Low Risk,0.9819,0
+LEAD_01092,41,United Kingdom,Family Office,58994.44,12817.02,3,4,35,11.13,60,Real Estate,0,6,5,1,12,Low Risk,0.9245,0
+LEAD_01093,50,Germany,Individual,73501.18,22085.64,6,9,44,14.47,24,Energy,0,5,6,0,99,Low Risk,0.9155,1
+LEAD_01094,42,Netherlands,SME,77030.8,9700.57,3,1,15,19.33,48,Real Estate,0,6,9,1,59,Medium Risk,0.7572,1
+LEAD_01095,50,France,SME,104695.08,17157.75,4,2,61,12.87,12,Technology,1,5,6,1,73,Low Risk,0.9735,1
+LEAD_01096,41,Italy,Business Angel,18000.0,4497.25,5,2,44,12.91,36,Technology,3,7,5,1,112,Low Risk,0.9439,1
+LEAD_01097,42,Spain,Business Angel,53765.49,7052.04,2,3,21,19.41,36,Real Estate,2,5,5,0,165,Medium Risk,0.5103,0
+LEAD_01098,21,Italy,Individual,82394.93,49368.65,4,4,77,18.77,18,Technology,1,7,7,1,32,Medium Risk,0.995,1
+LEAD_01099,52,United Kingdom,SME,117002.76,9763.51,4,6,47,22.5,18,Retail,4,5,7,0,22,Medium Risk,0.9478,1
+LEAD_01100,45,Italy,Business Angel,57783.41,20559.36,6,8,75,2.46,36,Technology,0,4,6,0,173,Low Risk,0.9597,1
+LEAD_01101,52,France,VC Analyst,18000.0,2704.52,3,2,49,18.43,12,Technology,0,7,6,0,98,Medium Risk,0.5897,1
+LEAD_01102,21,Germany,SME,96689.9,24692.38,3,6,53,16.61,36,Technology,1,4,5,1,83,Low Risk,0.9817,1
+LEAD_01103,64,Italy,VC Analyst,52762.32,32071.78,5,4,27,7.69,6,Finance,1,4,7,0,12,Low Risk,0.8944,1
+LEAD_01104,40,United Kingdom,Individual,33361.67,5743.74,4,8,31,14.51,12,Healthcare,2,5,10,1,5,Low Risk,0.9801,1
+LEAD_01105,54,Italy,Individual,53147.91,33511.06,5,0,44,19.31,36,Energy,1,1,6,1,26,Medium Risk,0.9314,1
+LEAD_01106,30,Italy,SME,68541.61,13523.45,6,1,32,8.03,12,Finance,1,7,8,1,116,Low Risk,0.8827,1
+LEAD_01107,48,France,Family Office,53833.94,27061.93,5,6,30,15.66,60,Energy,0,1,5,1,91,Low Risk,0.8896,1
+LEAD_01108,30,United Kingdom,SME,18000.0,7048.91,1,2,18,18.23,48,Finance,2,5,6,0,20,High Risk,0.5215,1
+LEAD_01109,35,United Kingdom,VC Analyst,106397.32,62152.3,5,3,63,6.57,24,Finance,1,5,9,0,136,Low Risk,0.9661,1
+LEAD_01110,63,Germany,Family Office,119620.63,47342.99,4,1,16,12.15,36,Energy,0,4,4,1,80,Low Risk,0.8883,1
+LEAD_01111,39,France,VC Analyst,97803.27,37624.8,0,3,35,14.81,48,Healthcare,3,4,7,0,58,Low Risk,0.9224,1
+LEAD_01112,44,Netherlands,VC Analyst,35181.0,6734.03,5,1,62,8.22,12,Real Estate,0,5,6,0,173,Low Risk,0.7443,1
+LEAD_01113,51,France,VC Analyst,67947.8,11873.93,3,2,9,7.73,48,Finance,0,7,4,0,5,Low Risk,0.5354,1
+LEAD_01114,47,Spain,Business Angel,74771.75,45042.41,4,4,62,12.19,12,Healthcare,1,1,2,1,159,Low Risk,0.9669,1
+LEAD_01115,43,Germany,Family Office,95957.8,25608.04,4,6,39,17.81,18,Real Estate,1,8,9,1,23,Low Risk,0.9846,1
+LEAD_01116,46,Germany,Business Angel,98391.92,28738.99,6,2,51,16.86,24,Energy,0,3,4,1,149,Low Risk,0.9148,1
+LEAD_01117,68,United Kingdom,Business Angel,49303.92,25297.82,5,2,10,7.83,36,Finance,2,4,7,1,140,Low Risk,0.8406,0
+LEAD_01118,41,United Kingdom,VC Analyst,77869.84,21268.54,2,2,52,16.91,6,Real Estate,2,4,8,0,4,Low Risk,0.9185,1
+LEAD_01119,44,Germany,Individual,91004.81,56666.47,2,4,12,7.98,18,Healthcare,0,6,2,0,37,Low Risk,0.8064,0
+LEAD_01120,53,France,SME,125953.78,63054.83,4,3,72,3.34,24,Real Estate,2,6,6,1,75,Low Risk,0.9968,1
+LEAD_01121,54,Spain,Individual,99657.73,41909.53,6,6,62,10.8,18,Energy,2,3,8,0,104,Low Risk,0.9736,1
+LEAD_01122,55,United Kingdom,VC Analyst,102616.98,59734.4,5,3,3,19.74,36,Real Estate,2,3,8,1,117,Medium Risk,0.8983,1
+LEAD_01123,49,Spain,SME,77933.93,8438.32,5,2,83,16.94,36,Technology,2,2,7,1,137,Medium Risk,0.9673,1
+LEAD_01124,29,Germany,SME,124366.07,28172.12,6,2,11,12.99,12,Finance,1,3,2,1,26,Low Risk,0.8818,1
+LEAD_01125,59,France,VC Analyst,89341.7,30829.2,4,5,8,10.5,12,Healthcare,1,5,6,0,27,Low Risk,0.8221,0
+LEAD_01126,29,Spain,Business Angel,44861.92,9393.09,3,3,90,10.66,24,Retail,0,6,4,0,178,Medium Risk,0.8771,1
+LEAD_01127,45,Netherlands,SME,124117.95,62558.67,3,7,23,13.65,24,Healthcare,0,6,8,0,89,Low Risk,0.9488,1
+LEAD_01128,33,Italy,SME,99426.61,60048.56,5,2,10,6.59,12,Finance,2,6,3,0,82,Low Risk,0.8995,1
+LEAD_01129,41,Germany,SME,59493.46,19130.06,4,4,18,10.91,18,Finance,1,5,12,0,130,Low Risk,0.7126,1
+LEAD_01130,45,France,SME,58217.75,16010.79,4,2,76,11.71,18,Technology,1,5,3,1,127,Low Risk,0.9589,1
+LEAD_01131,45,Germany,Family Office,85380.14,53625.89,3,2,39,4.89,12,Technology,0,6,4,1,103,Low Risk,0.921,1
+LEAD_01132,46,Germany,Business Angel,91211.47,30425.03,3,2,26,7.97,24,Healthcare,0,6,8,0,154,Low Risk,0.6273,1
+LEAD_01133,59,Spain,Family Office,81905.23,29384.12,1,4,11,15.46,36,Retail,2,5,5,0,93,Low Risk,0.6364,0
+LEAD_01134,46,Spain,Family Office,85895.8,24088.65,2,3,10,13.06,24,Real Estate,0,6,8,0,46,Low Risk,0.6598,1
+LEAD_01135,39,Italy,VC Analyst,134498.51,80489.64,7,6,3,11.15,48,Retail,0,6,5,0,70,Low Risk,0.9436,1
+LEAD_01136,52,United Kingdom,Business Angel,112504.01,45485.89,2,4,62,7.53,12,Finance,0,6,2,1,151,Low Risk,0.9607,1
+LEAD_01137,55,Italy,Individual,81672.25,42015.43,4,2,71,22.46,24,Technology,2,4,5,0,145,Medium Risk,0.8952,1
+LEAD_01138,28,Netherlands,Business Angel,107945.87,58585.44,3,2,61,7.97,24,Technology,1,7,4,1,88,Low Risk,0.9898,1
+LEAD_01139,48,France,Individual,38861.66,10681.28,3,4,4,14.51,36,Technology,0,6,8,1,104,Low Risk,0.672,1
+LEAD_01140,49,France,SME,88927.45,29097.57,7,5,61,10.07,36,Real Estate,1,3,7,1,64,Low Risk,0.9909,1
+LEAD_01141,38,Germany,Individual,138325.72,77964.37,3,1,8,13.22,36,Healthcare,0,7,6,0,157,Low Risk,0.7066,0
+LEAD_01142,57,Spain,Individual,67368.39,19338.47,2,1,13,15.75,36,Retail,2,4,8,0,52,Low Risk,0.696,1
+LEAD_01143,40,Germany,Individual,45332.81,24141.67,1,4,12,4.78,12,Healthcare,1,9,15,0,126,Low Risk,0.7178,1
+LEAD_01144,43,United Kingdom,SME,52176.89,32160.04,4,3,35,12.96,36,Technology,1,5,5,0,94,Low Risk,0.7857,0
+LEAD_01145,40,Germany,SME,36862.84,16043.81,2,3,54,20.14,36,Real Estate,1,5,8,0,128,Medium Risk,0.7723,1
+LEAD_01146,42,Netherlands,Family Office,47533.33,23896.31,4,2,51,23.57,60,Real Estate,2,9,4,1,24,Medium Risk,0.9624,1
+LEAD_01147,29,France,Individual,62032.22,33429.5,7,4,43,12.22,36,Healthcare,3,5,7,0,163,Low Risk,0.9503,1
+LEAD_01148,26,Netherlands,Business Angel,25805.15,14494.05,4,4,100,13.25,36,Finance,1,3,3,0,125,Low Risk,0.9549,1
+LEAD_01149,59,France,VC Analyst,75546.64,23055.35,5,4,66,26.27,24,Technology,2,5,6,0,175,Medium Risk,0.8915,1
+LEAD_01150,32,Netherlands,Family Office,106579.7,11640.65,8,2,15,19.81,48,Real Estate,0,3,10,0,101,Medium Risk,0.469,1
+LEAD_01151,31,Italy,Individual,43228.53,13360.62,4,5,49,9.3,60,Finance,2,5,4,0,51,Low Risk,0.9415,1
+LEAD_01152,21,Netherlands,Family Office,128174.94,59478.43,3,6,34,9.29,36,Energy,2,5,3,1,2,Low Risk,0.9892,1
+LEAD_01153,34,Germany,Individual,92877.72,31271.9,7,1,39,18.74,24,Retail,0,3,6,0,149,Medium Risk,0.6697,0
+LEAD_01154,27,Spain,Individual,111070.32,56302.54,4,4,26,6.93,6,Technology,2,7,7,1,168,Low Risk,0.97,1
+LEAD_01155,60,United Kingdom,Family Office,51975.79,14734.1,5,4,69,19.53,36,Retail,0,3,5,0,105,Medium Risk,0.8311,1
+LEAD_01156,53,United Kingdom,Individual,104908.38,46348.96,8,4,48,15.01,36,Energy,1,6,8,0,69,Low Risk,0.9781,1
+LEAD_01157,34,Netherlands,Individual,36782.31,6851.05,4,6,89,16.11,36,Healthcare,2,8,7,1,35,Low Risk,0.9966,1
+LEAD_01158,66,Spain,VC Analyst,106158.66,53837.36,3,3,51,11.46,12,Healthcare,2,3,5,0,172,Low Risk,0.9221,1
+LEAD_01159,52,United Kingdom,Business Angel,81014.38,31680.41,1,3,98,9.22,36,Retail,1,4,2,0,163,Medium Risk,0.9341,0
+LEAD_01160,38,Netherlands,SME,94363.79,18525.19,1,5,4,21.77,18,Healthcare,0,6,5,1,83,Medium Risk,0.7778,0
+LEAD_01161,21,Netherlands,VC Analyst,33854.19,8341.31,8,2,98,11.52,36,Retail,0,5,6,0,153,Medium Risk,0.9345,1
+LEAD_01162,67,Spain,SME,43672.56,22129.19,5,1,27,10.53,12,Real Estate,1,7,4,0,80,Low Risk,0.8082,0
+LEAD_01163,26,Spain,SME,95902.99,34053.49,3,2,42,12.52,36,Real Estate,1,10,7,0,31,Low Risk,0.9303,1
+LEAD_01164,23,Italy,Business Angel,41807.82,8492.75,5,4,56,14.16,18,Finance,2,6,8,0,180,Low Risk,0.9107,1
+LEAD_01165,53,Netherlands,VC Analyst,91212.22,57586.34,4,3,93,6.82,6,Energy,2,8,3,0,163,Medium Risk,0.9853,1
+LEAD_01166,68,Germany,Individual,27150.18,13239.01,3,1,69,9.61,24,Healthcare,1,3,1,0,151,Low Risk,0.7642,0
+LEAD_01167,57,France,Business Angel,104686.1,65488.15,1,5,18,9.29,12,Healthcare,1,5,4,0,49,Low Risk,0.9078,1
+LEAD_01168,48,France,Individual,31861.68,10305.66,5,1,61,18.07,36,Real Estate,1,2,5,1,144,Medium Risk,0.8842,1
+LEAD_01169,48,Netherlands,Individual,94330.5,33091.82,3,5,4,7.68,60,Real Estate,3,6,4,1,58,Low Risk,0.9572,1
+LEAD_01170,51,Germany,Individual,96897.08,57347.03,4,2,1,2.47,60,Real Estate,2,6,3,1,50,Low Risk,0.9421,0
+LEAD_01171,50,United Kingdom,Individual,50612.99,19196.4,9,1,50,2.0,12,Technology,1,1,5,0,78,Low Risk,0.902,1
+LEAD_01172,45,Spain,VC Analyst,95370.93,46078.37,7,4,84,4.18,36,Energy,4,5,4,0,64,Low Risk,0.9967,1
+LEAD_01173,43,France,SME,84115.48,18819.87,5,2,70,21.17,18,Energy,0,2,9,1,52,Medium Risk,0.9674,1
+LEAD_01174,41,Italy,SME,56140.54,18786.54,4,3,20,13.1,48,Technology,2,4,10,0,40,Low Risk,0.8532,1
+LEAD_01175,33,United Kingdom,VC Analyst,39700.59,5969.64,1,2,20,16.01,36,Healthcare,0,3,3,0,105,Medium Risk,0.2174,0
+LEAD_01176,38,Italy,SME,18000.0,3553.36,7,1,46,16.22,6,Retail,2,7,6,0,54,Medium Risk,0.8888,1
+LEAD_01177,23,France,Business Angel,87237.75,7025.93,2,3,27,13.34,18,Retail,2,4,5,1,114,Low Risk,0.8206,1
+LEAD_01178,40,Germany,Individual,20231.9,2071.36,7,4,26,12.55,18,Finance,2,6,2,1,97,Low Risk,0.8958,1
+LEAD_01179,31,Germany,Individual,78337.05,49904.76,4,2,32,19.27,36,Finance,1,9,6,1,145,Medium Risk,0.9357,1
+LEAD_01180,29,Italy,Individual,65779.31,14349.2,6,3,10,13.88,18,Healthcare,0,4,4,0,132,Low Risk,0.4351,0
+LEAD_01181,43,Netherlands,Family Office,98770.0,45245.26,5,4,82,21.39,36,Finance,2,4,8,0,56,Medium Risk,0.9895,1
+LEAD_01182,57,United Kingdom,Business Angel,64428.41,35969.53,6,6,12,16.72,24,Real Estate,0,4,8,0,30,Low Risk,0.8687,1
+LEAD_01183,52,France,Family Office,63469.33,24999.08,6,2,74,9.29,60,Energy,1,4,6,1,108,Low Risk,0.9738,1
+LEAD_01184,24,Spain,VC Analyst,100615.47,16832.2,2,5,88,10.02,60,Retail,2,5,7,0,162,Low Risk,0.9658,1
+LEAD_01185,31,Germany,Family Office,86727.03,42932.17,5,2,24,8.64,24,Real Estate,1,9,1,1,172,Low Risk,0.9124,1
+LEAD_01186,52,Italy,SME,86065.46,36331.96,5,4,51,20.31,36,Finance,2,3,9,1,126,Medium Risk,0.9708,1
+LEAD_01187,31,France,SME,91424.37,45420.8,7,2,38,10.57,48,Finance,2,6,4,0,104,Low Risk,0.9085,1
+LEAD_01188,39,United Kingdom,Business Angel,21254.98,11026.14,3,1,46,8.21,48,Energy,0,4,7,1,127,Low Risk,0.8093,1
+LEAD_01189,48,Netherlands,Family Office,101487.6,64544.48,2,7,89,14.92,6,Retail,1,6,6,0,87,Low Risk,0.9955,1
+LEAD_01190,31,Spain,Family Office,96436.41,39242.97,5,3,8,12.42,18,Real Estate,0,3,2,1,33,Low Risk,0.8689,1
+LEAD_01191,43,Spain,Individual,39416.09,10829.0,7,6,55,14.77,18,Energy,1,8,6,1,78,Low Risk,0.9896,1
+LEAD_01192,27,Netherlands,Business Angel,66457.18,29880.8,4,6,78,24.34,24,Retail,2,5,8,0,36,Medium Risk,0.9789,1
+LEAD_01193,35,Germany,Individual,73624.24,8762.11,5,7,31,18.48,12,Finance,1,7,7,1,18,Medium Risk,0.9652,1
+LEAD_01194,45,Spain,Business Angel,70292.61,41579.24,4,3,88,13.16,24,Retail,3,4,4,1,119,Low Risk,0.9937,1
+LEAD_01195,24,France,Business Angel,86685.1,12833.48,6,4,16,4.55,36,Energy,1,4,6,0,51,Low Risk,0.7926,1
+LEAD_01196,46,Germany,Family Office,125097.84,33384.91,2,4,20,10.0,24,Energy,0,2,10,1,172,Low Risk,0.8183,1
+LEAD_01197,41,Germany,Individual,112861.84,61506.87,5,1,38,17.27,36,Finance,0,7,8,0,10,Low Risk,0.9345,1
+LEAD_01198,48,Germany,VC Analyst,29072.33,12223.99,3,9,15,5.97,6,Energy,0,5,3,0,39,Low Risk,0.8039,1
+LEAD_01199,44,Netherlands,Individual,96772.45,29454.85,6,2,78,25.85,48,Real Estate,3,6,3,0,49,Medium Risk,0.9714,1
+LEAD_01200,57,France,VC Analyst,121512.67,42512.22,4,1,76,13.09,60,Finance,3,8,3,1,58,Low Risk,0.9954,1
+LEAD_01201,43,Italy,SME,88538.3,50209.36,4,3,34,13.29,24,Energy,0,7,6,0,76,Low Risk,0.9149,0
+LEAD_01202,37,Spain,Business Angel,113184.31,30990.15,7,3,72,9.0,48,Healthcare,1,4,8,0,102,Low Risk,0.9523,1
+LEAD_01203,43,Spain,Individual,145429.47,83723.79,1,3,19,15.98,12,Real Estate,2,4,5,1,151,Low Risk,0.9543,1
+LEAD_01204,47,Italy,Business Angel,110829.83,14434.1,2,2,69,6.05,36,Real Estate,2,3,3,1,135,Low Risk,0.9435,1
+LEAD_01205,42,Germany,Individual,83725.8,43769.76,5,3,91,25.99,12,Real Estate,2,6,9,0,45,Medium Risk,0.9872,1
+LEAD_01206,42,United Kingdom,SME,111578.1,62829.87,2,4,63,20.9,18,Retail,1,9,6,0,110,Medium Risk,0.9571,1
+LEAD_01207,34,France,Individual,80071.07,14703.94,5,1,77,18.91,18,Technology,2,4,3,0,89,Medium Risk,0.9434,1
+LEAD_01208,34,Germany,SME,75836.61,24669.46,4,1,32,4.66,24,Finance,2,8,6,1,55,Low Risk,0.9603,1
+LEAD_01209,26,Germany,Business Angel,62700.5,10930.88,0,3,95,14.23,18,Technology,3,4,4,0,124,Medium Risk,0.9375,1
+LEAD_01210,61,Germany,Family Office,129719.47,62623.94,3,4,37,20.25,24,Energy,0,5,4,1,166,Medium Risk,0.9334,1
+LEAD_01211,28,Spain,VC Analyst,46355.0,17853.55,3,3,66,16.56,18,Finance,1,1,4,0,147,Low Risk,0.8229,1
+LEAD_01212,34,Netherlands,Business Angel,128632.87,56873.0,1,0,7,6.99,48,Retail,1,3,5,1,109,Low Risk,0.7265,1
+LEAD_01213,34,Netherlands,Family Office,92495.24,17758.86,3,6,48,9.1,24,Real Estate,1,5,9,0,150,Low Risk,0.8823,0
+LEAD_01214,51,Netherlands,Business Angel,26024.28,5222.95,5,6,11,10.29,12,Real Estate,3,1,8,1,11,Low Risk,0.9466,1
+LEAD_01215,38,Spain,Business Angel,87867.73,9107.8,6,1,75,9.38,18,Retail,1,6,2,0,131,Low Risk,0.8735,1
+LEAD_01216,55,Netherlands,Individual,18000.0,4744.41,2,3,87,22.17,48,Real Estate,0,5,7,0,147,High Risk,0.6886,0
+LEAD_01217,34,United Kingdom,SME,96892.78,38665.5,3,2,31,2.0,18,Real Estate,4,6,5,1,91,Low Risk,0.9627,1
+LEAD_01218,45,France,SME,105983.1,60306.81,4,3,44,16.94,24,Energy,2,5,7,1,135,Low Risk,0.9795,1
+LEAD_01219,32,Germany,Individual,54267.54,24971.14,4,3,45,5.25,36,Healthcare,1,4,5,0,119,Low Risk,0.8005,1
+LEAD_01220,65,Netherlands,Individual,79324.17,26032.28,4,4,72,7.23,18,Retail,0,4,4,0,34,Low Risk,0.9498,1
+LEAD_01221,28,Spain,Business Angel,143395.51,89375.33,5,3,56,2.0,18,Finance,1,3,5,0,11,Low Risk,0.9856,1
+LEAD_01222,45,Italy,SME,57298.87,28074.71,0,4,32,9.71,24,Healthcare,1,5,8,1,5,Low Risk,0.9449,1
+LEAD_01223,48,Spain,Business Angel,37938.23,23149.69,3,4,21,22.06,12,Retail,2,5,7,0,71,Medium Risk,0.7584,1
+LEAD_01224,46,Germany,Family Office,126858.22,48298.11,5,3,31,14.59,18,Finance,1,3,10,1,164,Low Risk,0.9465,1
+LEAD_01225,39,Germany,Family Office,143690.55,32700.44,6,2,1,5.81,6,Retail,2,5,4,0,5,Low Risk,0.7829,1
+LEAD_01226,40,Spain,Individual,75129.35,8272.58,8,4,77,19.1,18,Real Estate,0,6,5,1,133,High Risk,0.9531,1
+LEAD_01227,42,Italy,SME,110401.21,54523.67,3,3,11,20.39,18,Retail,2,8,4,0,27,Medium Risk,0.8795,1
+LEAD_01228,40,Italy,Family Office,121951.66,18188.2,4,4,93,13.62,60,Technology,1,7,5,1,93,Low Risk,0.9881,1
+LEAD_01229,52,Germany,SME,49013.05,12379.81,3,2,68,25.21,24,Energy,6,4,6,0,155,Medium Risk,0.9327,1
+LEAD_01230,66,Spain,SME,58014.3,22248.97,4,3,36,17.93,36,Finance,2,4,6,1,160,Low Risk,0.9246,1
+LEAD_01231,35,France,VC Analyst,118080.61,47435.04,4,3,79,17.1,6,Real Estate,0,1,5,0,89,Medium Risk,0.9569,1
+LEAD_01232,26,France,Family Office,133975.5,56582.2,5,4,59,8.18,12,Technology,1,4,2,0,114,Low Risk,0.9437,1
+LEAD_01233,41,Germany,Family Office,94700.83,16550.44,3,2,67,16.76,36,Real Estate,0,4,3,1,98,Low Risk,0.9088,1
+LEAD_01234,70,Italy,Business Angel,44206.5,13105.03,2,4,56,14.3,24,Energy,1,7,11,0,15,Low Risk,0.9403,1
+LEAD_01235,33,France,Business Angel,144547.14,62415.56,5,2,51,16.12,12,Technology,4,4,4,0,105,Low Risk,0.97,1
+LEAD_01236,60,Spain,SME,56416.02,35699.87,6,3,29,8.89,18,Retail,1,6,5,0,98,Low Risk,0.8172,1
+LEAD_01237,60,United Kingdom,Individual,63270.18,31302.91,1,4,85,13.77,24,Finance,1,4,5,1,20,Medium Risk,0.9881,1
+LEAD_01238,35,United Kingdom,Business Angel,86981.82,52700.91,6,4,2,8.1,48,Retail,1,5,5,0,162,Low Risk,0.746,1
+LEAD_01239,48,Italy,Business Angel,129395.61,66568.98,6,4,6,2.0,6,Finance,3,3,5,1,127,Low Risk,0.961,1
+LEAD_01240,59,Netherlands,SME,104889.16,43768.01,5,2,31,18.99,24,Retail,0,3,4,0,34,Medium Risk,0.7989,0
+LEAD_01241,37,United Kingdom,Family Office,89520.29,16959.92,3,0,54,3.99,36,Finance,3,4,8,1,115,Low Risk,0.9424,1
+LEAD_01242,39,Spain,Business Angel,91215.1,41959.93,3,3,88,13.64,60,Finance,2,8,4,1,174,Low Risk,0.9927,1
+LEAD_01243,35,Netherlands,Individual,76523.01,33312.48,4,2,40,15.0,36,Technology,1,6,10,1,21,Low Risk,0.9722,1
+LEAD_01244,30,Germany,SME,94534.88,40026.77,3,3,17,14.96,18,Energy,3,5,6,0,167,Low Risk,0.8169,1
+LEAD_01245,34,Germany,Family Office,18000.0,6465.2,3,1,5,11.3,36,Technology,0,7,10,0,40,Low Risk,0.4967,1
+LEAD_01246,28,Spain,VC Analyst,64618.74,24641.34,1,3,2,14.63,36,Finance,1,8,6,1,172,Low Risk,0.7283,1
+LEAD_01247,42,Germany,Individual,83446.27,22583.25,6,3,58,15.83,36,Energy,1,4,6,0,164,Low Risk,0.8884,1
+LEAD_01248,33,Spain,Family Office,34714.51,13052.94,5,2,12,17.41,48,Healthcare,2,7,10,1,55,Low Risk,0.9319,1
+LEAD_01249,44,Spain,SME,88521.32,17049.81,6,0,5,23.4,48,Healthcare,2,4,7,0,50,Medium Risk,0.4978,1
+LEAD_01250,24,United Kingdom,VC Analyst,67843.51,36564.22,4,5,60,14.41,12,Retail,2,6,6,0,74,Low Risk,0.9806,1
+LEAD_01251,45,Netherlands,Individual,136441.65,25363.53,6,4,41,13.38,12,Technology,0,4,9,0,74,Low Risk,0.9113,1
+LEAD_01252,51,United Kingdom,Business Angel,130055.69,16703.15,5,2,20,7.56,36,Finance,1,6,6,0,38,Low Risk,0.7786,1
+LEAD_01253,21,Italy,Business Angel,58696.81,19291.31,3,2,72,15.62,12,Retail,2,3,6,0,24,Low Risk,0.9531,1
+LEAD_01254,46,United Kingdom,Individual,69720.68,31739.31,4,2,1,17.0,6,Healthcare,1,2,7,0,108,Low Risk,0.4448,1
+LEAD_01255,55,Germany,Business Angel,72411.84,23859.6,2,2,56,11.85,18,Healthcare,0,4,2,0,59,Low Risk,0.8357,1
+LEAD_01256,28,Netherlands,SME,59191.92,14072.87,1,5,70,16.27,36,Real Estate,2,7,0,1,173,Low Risk,0.9687,0
+LEAD_01257,60,United Kingdom,Individual,81825.87,32579.59,5,6,56,11.24,12,Real Estate,2,6,5,0,154,Low Risk,0.9583,1
+LEAD_01258,46,Spain,Individual,48460.13,13461.8,3,3,54,17.03,36,Retail,2,10,5,0,83,Low Risk,0.9491,1
+LEAD_01259,34,United Kingdom,Business Angel,35428.46,21672.81,7,3,11,18.48,6,Retail,0,5,4,0,11,Medium Risk,0.6697,1
+LEAD_01260,41,Germany,Individual,96794.89,58648.77,8,1,3,18.39,12,Energy,2,5,8,1,178,Medium Risk,0.9098,1
+LEAD_01261,48,Italy,VC Analyst,97033.54,35548.43,7,2,95,13.71,18,Energy,0,6,7,1,128,Low Risk,0.99,1
+LEAD_01262,42,Netherlands,Individual,46848.95,12503.7,6,4,28,6.76,12,Finance,0,6,10,0,118,Low Risk,0.7236,0
+LEAD_01263,47,France,Business Angel,106337.44,53186.32,0,3,5,9.33,48,Healthcare,0,2,7,0,162,Low Risk,0.4513,0
+LEAD_01264,31,Netherlands,Business Angel,52894.78,5338.48,3,2,90,16.57,48,Technology,0,3,4,0,16,Medium Risk,0.9041,1
+LEAD_01265,43,Spain,Business Angel,83860.78,29403.13,2,3,16,27.69,36,Technology,1,5,4,0,1,Medium Risk,0.5806,1
+LEAD_01266,26,Germany,Business Angel,103712.04,28179.01,6,0,31,10.96,12,Real Estate,3,4,4,0,41,Low Risk,0.8937,1
+LEAD_01267,40,Germany,SME,73823.56,44641.51,6,2,28,15.74,24,Energy,0,10,10,1,156,Low Risk,0.9441,1
+LEAD_01268,32,France,Business Angel,90915.93,7895.3,7,1,7,9.66,12,Finance,2,4,9,1,15,Low Risk,0.8892,1
+LEAD_01269,33,Italy,VC Analyst,56924.96,22491.31,2,3,9,7.16,18,Real Estate,0,6,3,0,80,Low Risk,0.5835,0
+LEAD_01270,55,Spain,Individual,68123.67,34210.22,7,4,39,8.94,24,Real Estate,1,5,3,1,174,Low Risk,0.9539,1
+LEAD_01271,54,Italy,Family Office,67794.92,24166.19,1,5,99,2.0,36,Finance,1,9,6,0,32,Medium Risk,0.9861,1
+LEAD_01272,48,France,Family Office,48869.76,6288.55,3,1,43,21.12,12,Finance,0,5,7,0,39,Medium Risk,0.6797,1
+LEAD_01273,29,Spain,SME,68812.9,43648.23,3,6,27,2.0,18,Retail,1,10,4,0,73,Low Risk,0.9467,1
+LEAD_01274,38,United Kingdom,Family Office,20798.36,7804.92,2,1,76,11.42,60,Healthcare,2,8,4,1,93,Medium Risk,0.9486,1
+LEAD_01275,55,Italy,Business Angel,57809.62,24863.12,2,1,89,5.93,24,Finance,0,6,6,0,89,Low Risk,0.952,1
+LEAD_01276,43,United Kingdom,Family Office,65029.36,13972.7,1,1,93,7.69,60,Finance,1,6,7,0,139,Medium Risk,0.8894,1
+LEAD_01277,67,Spain,VC Analyst,66033.71,23481.19,3,2,95,21.26,60,Real Estate,1,4,3,0,34,Medium Risk,0.9627,1
+LEAD_01278,46,France,Business Angel,66547.59,21602.36,7,5,98,14.21,24,Real Estate,0,5,3,1,50,Low Risk,0.9955,1
+LEAD_01279,44,United Kingdom,Family Office,72838.25,8936.57,7,3,33,7.21,18,Technology,0,2,5,0,172,Low Risk,0.6031,0
+LEAD_01280,38,United Kingdom,Business Angel,91780.45,12896.2,2,3,91,9.46,36,Retail,0,3,6,0,14,Low Risk,0.9467,1
+LEAD_01281,43,Germany,SME,105608.1,58861.66,0,5,56,8.41,12,Technology,0,7,4,1,72,Low Risk,0.9858,1
+LEAD_01282,40,Spain,VC Analyst,52258.22,11324.22,3,4,2,12.74,12,Technology,2,4,6,1,153,Low Risk,0.7508,0
+LEAD_01283,49,Netherlands,Individual,32887.97,6285.75,6,2,14,14.04,36,Finance,1,6,10,0,178,Low Risk,0.5762,1
+LEAD_01284,52,France,Business Angel,38528.45,14170.75,9,1,13,24.37,24,Healthcare,5,4,7,1,95,Medium Risk,0.8899,1
+LEAD_01285,33,Germany,VC Analyst,57947.9,30027.78,2,2,24,2.0,12,Real Estate,4,4,2,1,85,Low Risk,0.9593,1
+LEAD_01286,27,Italy,SME,62682.75,7227.92,2,4,69,12.79,36,Energy,2,4,7,1,160,Low Risk,0.9636,1
+LEAD_01287,21,France,SME,48050.14,19641.96,4,2,34,11.11,36,Healthcare,1,7,6,0,55,Low Risk,0.8558,0
+LEAD_01288,47,Germany,VC Analyst,29635.92,4384.63,4,3,87,18.68,12,Retail,2,5,7,1,78,High Risk,0.9841,1
+LEAD_01289,29,Italy,Family Office,59035.77,5949.79,2,4,19,15.13,18,Energy,0,5,7,1,153,Low Risk,0.7055,1
+LEAD_01290,21,France,VC Analyst,81349.93,8953.7,6,5,30,16.54,12,Retail,0,7,6,1,180,Low Risk,0.8913,1
+LEAD_01291,46,Germany,Family Office,95826.03,53228.82,4,0,49,15.07,18,Finance,2,2,8,0,115,Low Risk,0.8845,1
+LEAD_01292,69,France,Family Office,55490.19,8170.62,2,5,43,7.41,36,Retail,0,6,4,0,124,Low Risk,0.6855,1
+LEAD_01293,41,United Kingdom,VC Analyst,60545.08,6401.81,6,7,16,20.27,36,Energy,2,6,2,0,108,Medium Risk,0.7271,0
+LEAD_01294,51,Germany,SME,42565.56,14029.73,3,3,52,17.79,36,Retail,1,5,5,0,150,Low Risk,0.7893,1
+LEAD_01295,42,United Kingdom,Individual,73899.63,41463.33,3,3,98,18.49,6,Retail,2,5,5,0,47,High Risk,0.984,1
+LEAD_01296,40,Germany,Individual,45305.0,10400.79,3,2,49,20.58,12,Technology,3,4,8,0,51,Medium Risk,0.9059,1
+LEAD_01297,52,United Kingdom,VC Analyst,95059.47,30454.79,5,5,11,15.51,12,Retail,0,4,7,0,70,Low Risk,0.7968,1
+LEAD_01298,38,Spain,Business Angel,18000.0,1849.61,2,2,78,21.89,18,Real Estate,1,6,9,1,119,High Risk,0.9134,1
+LEAD_01299,44,United Kingdom,VC Analyst,62412.96,20969.18,6,5,47,15.27,12,Healthcare,1,5,5,0,87,Low Risk,0.9448,1
+LEAD_01300,45,Spain,Individual,85538.76,35005.84,3,2,79,11.69,18,Technology,1,2,4,1,75,Low Risk,0.9855,1
+LEAD_01301,34,Netherlands,VC Analyst,81434.21,33014.81,3,1,35,12.96,6,Real Estate,0,2,5,0,22,Low Risk,0.7408,1
+LEAD_01302,52,France,SME,169256.18,45611.7,1,3,71,12.86,36,Retail,0,3,3,0,169,Low Risk,0.8727,1
+LEAD_01303,40,Italy,Individual,87243.0,22670.43,4,3,29,9.88,36,Technology,4,4,3,0,77,Low Risk,0.9257,1
+LEAD_01304,33,Italy,Individual,39858.09,5611.04,7,2,54,22.79,24,Healthcare,1,5,10,0,175,Medium Risk,0.7272,0
+LEAD_01305,47,Italy,Individual,71658.75,20714.76,4,5,86,14.78,12,Finance,0,6,5,0,114,Low Risk,0.9472,1
+LEAD_01306,32,Spain,SME,18000.0,2460.82,1,2,23,13.57,48,Energy,0,9,5,0,150,Medium Risk,0.3355,0
+LEAD_01307,42,Italy,Individual,72179.01,37313.64,1,8,24,15.33,60,Finance,1,3,7,0,132,Low Risk,0.821,0
+LEAD_01308,41,Italy,Business Angel,45843.04,28916.71,2,4,99,30.88,12,Retail,0,5,4,1,44,Medium Risk,0.9844,1
+LEAD_01309,53,United Kingdom,Individual,107038.66,67749.31,4,6,10,6.21,36,Retail,1,3,7,1,41,Low Risk,0.9757,1
+LEAD_01310,47,Netherlands,VC Analyst,55766.09,31959.02,8,4,61,7.93,48,Energy,1,4,6,1,166,Low Risk,0.9808,1
+LEAD_01311,41,Italy,Business Angel,70913.19,29957.39,3,1,8,4.72,24,Energy,0,3,6,1,145,Low Risk,0.6128,1
+LEAD_01312,50,Spain,Family Office,52755.48,25295.91,4,6,48,11.6,18,Retail,0,9,9,0,17,Low Risk,0.9566,1
+LEAD_01313,57,United Kingdom,Individual,135859.8,32955.15,3,5,76,14.47,24,Healthcare,0,6,6,0,173,Low Risk,0.9412,1
+LEAD_01314,48,Spain,Family Office,63756.5,28023.48,4,8,93,10.21,24,Healthcare,0,1,5,1,46,Low Risk,0.9953,1
+LEAD_01315,42,Germany,Family Office,139139.5,47268.5,2,2,29,9.76,18,Finance,2,5,7,1,136,Low Risk,0.9306,1
+LEAD_01316,27,Italy,SME,103495.31,36714.95,4,2,87,13.85,60,Real Estate,2,6,6,0,143,Low Risk,0.9716,1
+LEAD_01317,30,Spain,VC Analyst,91872.34,47032.45,3,5,26,9.99,36,Real Estate,0,6,4,0,161,Low Risk,0.7817,0
+LEAD_01318,38,Spain,VC Analyst,87905.66,21158.32,7,4,37,14.86,12,Finance,2,4,7,0,177,Low Risk,0.8812,1
+LEAD_01319,35,United Kingdom,Family Office,88782.91,23197.43,3,4,96,19.69,24,Energy,1,4,7,0,10,Medium Risk,0.979,1
+LEAD_01320,39,Germany,SME,18000.0,10926.82,5,5,52,17.06,36,Healthcare,1,3,3,0,58,Low Risk,0.9155,1
+LEAD_01321,42,Germany,Business Angel,65239.08,7309.9,3,3,38,18.29,12,Finance,2,2,7,1,101,Medium Risk,0.8485,1
+LEAD_01322,47,Italy,Individual,104580.53,37315.54,0,3,6,19.52,18,Real Estate,0,3,6,1,139,Medium Risk,0.58,1
+LEAD_01323,41,Netherlands,Business Angel,73288.6,43994.89,6,6,8,14.7,48,Energy,0,4,9,0,35,Low Risk,0.8808,1
+LEAD_01324,47,France,Individual,25818.36,11047.85,7,2,17,12.05,24,Real Estate,0,5,10,1,96,Low Risk,0.7894,1
+LEAD_01325,42,France,Family Office,73165.84,28640.92,5,3,76,8.37,12,Energy,1,5,3,0,86,Low Risk,0.9697,1
+LEAD_01326,21,United Kingdom,SME,134643.69,29938.59,4,3,62,10.65,12,Real Estate,2,2,5,1,132,Low Risk,0.9677,0
+LEAD_01327,31,Italy,SME,118641.21,32705.47,1,2,86,9.86,24,Retail,0,2,7,0,117,Medium Risk,0.8603,1
+LEAD_01328,40,United Kingdom,VC Analyst,72829.86,41197.49,8,1,78,17.39,24,Technology,0,4,8,1,66,Low Risk,0.9916,1
+LEAD_01329,28,Netherlands,VC Analyst,108300.72,43185.38,4,1,34,15.08,18,Energy,0,5,5,0,161,Low Risk,0.6963,0
+LEAD_01330,48,Italy,Business Angel,62172.25,23215.31,0,2,19,17.18,24,Energy,1,6,16,0,73,Low Risk,0.7834,1
+LEAD_01331,58,Germany,VC Analyst,18000.0,2461.69,3,2,70,6.04,6,Energy,2,6,6,0,163,Medium Risk,0.847,1
+LEAD_01332,55,France,Individual,42643.69,3801.09,3,1,82,21.59,12,Technology,1,6,2,0,38,High Risk,0.8624,0
+LEAD_01333,39,Spain,SME,129701.11,81620.98,3,0,100,10.44,24,Technology,1,4,9,0,95,Low Risk,0.9862,1
+LEAD_01334,58,France,SME,65410.24,19288.31,3,2,37,6.4,6,Real Estate,0,9,6,0,33,Low Risk,0.8274,1
+LEAD_01335,43,Italy,Family Office,66481.56,28176.98,3,8,38,10.36,48,Healthcare,1,2,6,1,172,Low Risk,0.9523,1
+LEAD_01336,38,Netherlands,Family Office,64505.66,8091.43,5,4,15,27.9,12,Retail,1,5,7,1,53,Medium Risk,0.8245,1
+LEAD_01337,35,France,Business Angel,141644.78,66484.54,9,3,40,10.67,36,Real Estate,0,8,5,0,148,Low Risk,0.9439,1
+LEAD_01338,38,Spain,Family Office,131908.56,80670.4,4,4,9,11.05,18,Energy,0,6,4,0,63,Low Risk,0.9057,1
+LEAD_01339,37,Germany,Individual,152657.31,62303.9,1,4,53,11.85,18,Energy,0,3,8,1,179,Low Risk,0.9624,1
+LEAD_01340,43,Germany,VC Analyst,69433.42,10545.95,1,1,70,12.11,36,Retail,1,5,4,0,114,Low Risk,0.7709,1
+LEAD_01341,43,Italy,VC Analyst,85346.86,35127.17,3,6,66,8.31,24,Real Estate,2,5,8,0,142,Low Risk,0.967,1
+LEAD_01342,42,France,Business Angel,21917.51,11327.36,2,2,80,13.86,36,Finance,2,6,5,1,35,Low Risk,0.9861,1
+LEAD_01343,46,Italy,VC Analyst,126692.7,39484.72,3,1,52,19.45,24,Healthcare,2,9,8,1,110,Medium Risk,0.9633,1
+LEAD_01344,55,France,SME,34127.72,19845.53,1,7,1,14.89,24,Technology,1,8,8,0,45,Low Risk,0.7943,1
+LEAD_01345,52,United Kingdom,VC Analyst,82587.14,37143.51,5,3,30,6.33,36,Healthcare,1,1,8,1,161,Low Risk,0.9088,1
+LEAD_01346,25,Italy,Family Office,36594.41,21684.82,4,3,97,10.93,24,Finance,2,7,5,0,61,Low Risk,0.9892,1
+LEAD_01347,21,France,SME,54389.66,23681.15,10,5,1,9.69,24,Real Estate,3,4,9,0,93,Low Risk,0.8578,1
+LEAD_01348,52,United Kingdom,Family Office,45695.81,7075.27,4,2,39,13.32,36,Real Estate,3,3,4,0,72,Low Risk,0.8723,1
+LEAD_01349,26,Italy,Family Office,53724.37,13781.61,3,2,16,20.98,60,Energy,0,5,2,1,115,Medium Risk,0.5559,0
+LEAD_01350,39,Germany,Business Angel,56130.71,10946.79,5,1,17,12.11,18,Retail,0,5,5,1,78,Low Risk,0.8098,1
+LEAD_01351,29,Netherlands,Business Angel,55810.59,33376.47,2,3,82,12.47,24,Real Estate,2,4,6,1,50,Low Risk,0.993,1
+LEAD_01352,22,United Kingdom,SME,104166.69,53482.1,3,2,22,23.67,12,Finance,1,6,8,0,143,Medium Risk,0.6358,1
+LEAD_01353,47,Italy,VC Analyst,36329.8,16913.23,4,8,86,18.26,18,Real Estate,2,9,8,0,42,Medium Risk,0.9931,1
+LEAD_01354,50,Spain,Individual,82718.95,20808.02,2,0,99,16.44,18,Real Estate,2,8,6,0,114,Low Risk,0.9575,1
+LEAD_01355,35,Netherlands,VC Analyst,117628.57,21750.17,1,5,31,24.75,48,Finance,1,3,4,0,20,Medium Risk,0.6767,1
+LEAD_01356,21,Germany,SME,57038.13,29156.59,5,1,40,15.94,24,Technology,1,3,9,0,92,Low Risk,0.7683,0
+LEAD_01357,35,Netherlands,Individual,49872.84,17468.96,6,4,27,2.0,36,Healthcare,1,5,11,0,68,Low Risk,0.8977,1
+LEAD_01358,46,Netherlands,Family Office,66931.64,13968.64,7,2,36,18.0,6,Real Estate,2,8,3,0,135,Low Risk,0.8248,1
+LEAD_01359,25,United Kingdom,Family Office,116290.38,50176.34,2,4,4,3.45,24,Healthcare,1,6,5,0,66,Low Risk,0.8152,1
+LEAD_01360,44,France,Individual,81793.77,8423.96,5,4,69,15.71,48,Healthcare,1,6,7,1,73,Low Risk,0.9863,1
+LEAD_01361,41,Spain,Family Office,56407.5,14999.72,5,3,25,2.72,12,Energy,0,7,3,0,151,Low Risk,0.5866,1
+LEAD_01362,48,France,VC Analyst,91935.68,31908.8,7,2,95,10.2,6,Technology,3,4,8,0,36,Medium Risk,0.9926,1
+LEAD_01363,43,Netherlands,Business Angel,36419.77,5985.09,5,1,78,10.82,24,Healthcare,6,7,9,0,140,Medium Risk,0.9775,1
+LEAD_01364,31,Spain,VC Analyst,98847.58,63386.31,4,2,30,8.38,36,Energy,1,10,8,0,151,Low Risk,0.9068,1
+LEAD_01365,55,Italy,Family Office,89301.26,17787.52,7,1,47,10.91,24,Finance,1,3,3,1,139,Low Risk,0.9002,1
+LEAD_01366,40,Italy,Business Angel,64226.7,9910.26,9,2,12,19.2,24,Finance,1,7,5,0,129,Medium Risk,0.5665,0
+LEAD_01367,41,France,VC Analyst,45649.5,8947.98,3,1,27,8.72,36,Finance,1,3,3,1,39,Low Risk,0.8318,1
+LEAD_01368,31,Netherlands,Family Office,43966.17,22790.52,5,1,45,16.27,12,Retail,2,5,7,1,93,Low Risk,0.9385,0
+LEAD_01369,37,France,VC Analyst,93718.61,30227.83,3,3,88,7.21,36,Retail,0,1,5,0,70,Low Risk,0.9575,1
+LEAD_01370,32,France,Family Office,118014.32,47475.64,1,1,63,11.86,12,Finance,1,6,5,0,159,Low Risk,0.8831,1
+LEAD_01371,40,United Kingdom,SME,52694.23,4846.56,5,3,55,14.94,18,Finance,3,2,9,1,137,Low Risk,0.9607,1
+LEAD_01372,60,Netherlands,Individual,91043.53,9070.29,3,2,30,7.02,36,Energy,2,3,8,1,18,Low Risk,0.9232,1
+LEAD_01373,26,Germany,Family Office,18000.0,6014.17,4,3,82,5.13,48,Technology,1,2,8,0,127,Medium Risk,0.8755,0
+LEAD_01374,24,France,VC Analyst,54538.38,29750.33,6,2,14,15.95,36,Technology,2,5,5,1,59,Low Risk,0.9434,1
+LEAD_01375,58,Italy,Family Office,73912.94,43208.48,3,4,56,19.74,36,Energy,2,3,4,0,67,Medium Risk,0.9552,0
+LEAD_01376,39,Netherlands,Family Office,43161.08,5586.03,4,1,19,12.53,18,Energy,0,5,7,1,109,Low Risk,0.6375,0
+LEAD_01377,34,Netherlands,VC Analyst,42222.28,16334.41,8,3,86,10.26,12,Retail,1,2,8,0,131,Low Risk,0.956,1
+LEAD_01378,53,Netherlands,VC Analyst,51627.72,31004.56,6,3,26,13.93,12,Real Estate,1,4,10,1,30,Low Risk,0.9632,1
+LEAD_01379,35,Italy,Business Angel,85226.75,25665.56,2,4,71,13.33,48,Healthcare,0,6,4,0,91,Low Risk,0.8825,0
+LEAD_01380,62,France,Family Office,68443.48,37839.15,3,4,92,14.46,48,Retail,1,6,4,0,2,Low Risk,0.987,1
+LEAD_01381,49,Netherlands,SME,18000.0,2811.72,6,4,38,2.0,60,Retail,1,5,6,0,20,Low Risk,0.8744,1
+LEAD_01382,36,Netherlands,Individual,18000.0,11037.15,1,3,69,6.59,6,Finance,3,1,7,1,97,Medium Risk,0.9494,1
+LEAD_01383,65,France,Family Office,53759.72,27326.67,2,4,36,7.93,24,Retail,2,5,4,0,29,Low Risk,0.9049,1
+LEAD_01384,35,Italy,VC Analyst,91019.03,56118.75,4,5,18,13.91,36,Retail,1,7,9,0,9,Low Risk,0.9439,1
+LEAD_01385,50,United Kingdom,Business Angel,18000.0,8382.09,0,3,57,14.12,36,Healthcare,1,7,6,0,4,Medium Risk,0.8525,1
+LEAD_01386,45,Netherlands,Family Office,57509.44,16513.27,2,3,78,16.82,36,Real Estate,1,4,6,0,40,Low Risk,0.9499,1
+LEAD_01387,56,Spain,SME,56581.33,34784.12,4,2,23,14.55,36,Technology,2,2,2,0,141,Low Risk,0.6736,1
+LEAD_01388,59,Italy,VC Analyst,123591.82,29300.29,7,3,14,5.2,18,Finance,2,4,9,0,134,Low Risk,0.7896,1
+LEAD_01389,42,Spain,SME,61524.24,16570.84,3,4,96,21.68,12,Retail,2,4,6,1,73,Medium Risk,0.9938,1
+LEAD_01390,33,France,SME,88404.61,42386.54,3,2,69,20.63,12,Retail,2,6,8,0,26,Medium Risk,0.9727,1
+LEAD_01391,47,Germany,Individual,79944.0,41269.51,3,7,22,5.45,6,Technology,1,4,8,0,103,Low Risk,0.8509,1
+LEAD_01392,34,France,Individual,18000.0,10975.68,6,4,28,15.0,18,Energy,0,3,9,0,41,Low Risk,0.8076,0
+LEAD_01393,64,France,Family Office,101887.25,20045.03,5,2,43,9.43,12,Healthcare,0,2,5,0,42,Low Risk,0.8063,1
+LEAD_01394,43,France,Individual,82538.88,44146.65,4,2,76,13.83,18,Technology,0,4,8,1,128,Low Risk,0.9752,1
+LEAD_01395,37,Netherlands,Family Office,92789.4,46484.82,2,1,18,19.32,24,Real Estate,0,8,10,0,61,Medium Risk,0.7599,1
+LEAD_01396,44,Italy,Family Office,212418.32,24717.61,5,2,100,25.78,48,Technology,1,7,7,0,62,Medium Risk,0.9744,1
+LEAD_01397,27,Italy,VC Analyst,18000.0,5412.91,6,3,95,17.51,48,Finance,1,5,8,1,21,Medium Risk,0.9916,1
+LEAD_01398,31,Germany,VC Analyst,135364.38,32646.68,2,6,77,14.77,12,Finance,2,10,9,0,159,Low Risk,0.9826,1
+LEAD_01399,55,Spain,Business Angel,64939.34,16465.99,4,5,84,10.96,12,Healthcare,3,8,6,1,43,Low Risk,0.9972,1
+LEAD_01400,34,Spain,Individual,85056.51,54459.96,2,3,36,14.09,12,Energy,2,6,7,0,149,Low Risk,0.8986,1
+LEAD_01401,30,Spain,Business Angel,73407.07,32767.68,3,2,7,21.16,60,Retail,1,4,6,0,107,Medium Risk,0.4389,0
+LEAD_01402,47,France,SME,60151.73,29418.73,6,4,23,12.73,24,Finance,0,8,6,0,157,Low Risk,0.7632,0
+LEAD_01403,55,Germany,Family Office,55055.85,35052.52,3,2,34,7.68,12,Real Estate,2,2,8,0,58,Low Risk,0.8905,1
+LEAD_01404,49,France,Family Office,86532.81,25527.61,1,3,96,3.28,48,Healthcare,1,6,5,0,152,Medium Risk,0.9392,1
+LEAD_01405,52,Germany,VC Analyst,21898.92,11760.79,3,4,21,16.08,18,Finance,0,2,6,0,45,Low Risk,0.65,1
+LEAD_01406,33,United Kingdom,SME,101270.27,33184.51,7,1,70,14.48,48,Real Estate,1,10,4,0,80,Low Risk,0.9759,1
+LEAD_01407,26,Italy,Family Office,60433.2,34787.42,6,9,80,9.12,18,Retail,0,6,13,0,137,Low Risk,0.9877,1
+LEAD_01408,58,Netherlands,Family Office,35447.57,6486.01,1,4,99,19.16,18,Technology,0,9,9,0,130,High Risk,0.9035,1
+LEAD_01409,38,Netherlands,SME,59249.55,36745.45,3,3,47,10.47,24,Retail,3,3,4,0,165,Low Risk,0.9006,1
+LEAD_01410,39,Netherlands,SME,119000.22,24359.33,7,3,53,12.19,48,Real Estate,2,8,7,0,127,Low Risk,0.9418,1
+LEAD_01411,56,France,Family Office,56263.27,14962.97,4,2,84,12.9,48,Retail,2,5,7,0,165,Low Risk,0.9455,1
+LEAD_01412,48,United Kingdom,SME,87545.88,44738.53,3,2,41,10.89,24,Healthcare,0,9,3,1,46,Low Risk,0.9642,1
+LEAD_01413,47,Spain,Individual,49416.53,15044.39,0,4,75,14.42,12,Finance,0,9,10,0,6,Low Risk,0.9522,1
+LEAD_01414,65,Netherlands,SME,101527.26,43319.7,6,2,32,19.91,18,Energy,0,5,8,0,48,Medium Risk,0.868,1
+LEAD_01415,34,United Kingdom,Business Angel,98992.77,33004.87,4,2,14,6.15,60,Energy,2,5,4,0,127,Low Risk,0.6693,1
+LEAD_01416,52,Netherlands,Business Angel,139701.31,70290.83,6,2,88,15.93,24,Real Estate,2,4,7,0,112,Low Risk,0.9894,1
+LEAD_01417,42,Italy,Family Office,68855.26,14469.85,6,3,95,14.03,36,Real Estate,2,15,9,0,136,Low Risk,0.9895,1
+LEAD_01418,44,Netherlands,Family Office,98402.92,11151.12,2,2,17,13.92,24,Real Estate,0,5,3,0,32,Low Risk,0.5184,1
+LEAD_01419,58,Italy,VC Analyst,78432.36,19683.37,5,3,25,18.23,24,Finance,0,4,6,1,101,Medium Risk,0.7733,1
+LEAD_01420,47,Netherlands,SME,120355.51,42167.27,4,3,64,13.3,24,Energy,1,5,4,0,77,Low Risk,0.9649,1
+LEAD_01421,47,Netherlands,Business Angel,49840.87,8760.6,6,3,73,15.88,36,Energy,1,6,5,0,68,Low Risk,0.9595,1
+LEAD_01422,53,Italy,VC Analyst,101075.19,28526.9,4,3,86,17.3,48,Healthcare,1,6,5,0,28,Low Risk,0.9796,1
+LEAD_01423,37,Netherlands,Family Office,68185.59,21000.5,4,4,48,9.97,24,Healthcare,1,5,5,1,168,Low Risk,0.9402,0
+LEAD_01424,32,United Kingdom,Individual,72753.41,8200.28,2,6,35,14.8,24,Technology,1,5,4,0,144,Low Risk,0.7211,1
+LEAD_01425,30,Spain,SME,78211.34,32261.01,5,2,37,11.5,18,Finance,1,5,5,0,57,Low Risk,0.892,1
+LEAD_01426,21,France,VC Analyst,83828.41,48962.14,5,3,55,12.2,12,Real Estate,0,6,6,1,55,Low Risk,0.9855,1
+LEAD_01427,64,Netherlands,Individual,70931.98,11809.71,3,5,17,11.07,60,Healthcare,1,3,7,1,83,Low Risk,0.9038,1
+LEAD_01428,29,Spain,Family Office,82514.96,34718.22,4,1,28,15.83,18,Technology,0,6,4,1,106,Low Risk,0.8232,1
+LEAD_01429,39,Germany,Business Angel,130234.13,59764.62,5,4,1,13.49,36,Technology,0,3,4,0,86,Low Risk,0.7923,1
+LEAD_01430,38,Germany,VC Analyst,109490.74,34929.82,6,3,53,15.37,36,Energy,2,5,2,1,167,Low Risk,0.9718,1
+LEAD_01431,45,France,VC Analyst,105420.41,50562.33,5,6,73,12.89,36,Finance,1,2,6,1,76,Low Risk,0.9958,1
+LEAD_01432,50,Netherlands,Family Office,59056.12,18550.53,7,3,55,3.38,60,Finance,0,6,6,0,158,Low Risk,0.858,1
+LEAD_01433,51,Netherlands,Family Office,43876.57,16130.92,5,1,61,13.19,24,Retail,2,7,6,0,104,Low Risk,0.8936,1
+LEAD_01434,35,Italy,Business Angel,108435.52,9129.32,2,4,13,13.38,48,Real Estate,0,3,3,1,170,Low Risk,0.5947,0
+LEAD_01435,40,France,Business Angel,105661.64,50113.25,7,3,47,14.46,12,Finance,0,4,7,1,133,Low Risk,0.9644,1
+LEAD_01436,45,United Kingdom,Business Angel,126543.47,57825.98,1,2,64,9.44,24,Retail,1,7,2,0,101,Low Risk,0.9188,1
+LEAD_01437,39,Netherlands,Individual,53860.68,5487.78,5,4,32,5.83,36,Real Estate,1,5,7,1,173,Low Risk,0.8836,0
+LEAD_01438,59,Italy,Individual,66965.8,19413.56,6,6,28,16.75,18,Finance,3,3,8,1,32,Low Risk,0.9838,1
+LEAD_01439,47,France,Family Office,18000.0,11484.87,4,3,53,11.36,36,Energy,1,5,5,1,98,Low Risk,0.925,1
+LEAD_01440,50,France,VC Analyst,61263.51,19593.29,4,6,31,14.03,36,Retail,1,5,9,0,12,Low Risk,0.9157,1
+LEAD_01441,49,United Kingdom,Individual,109879.97,40228.03,4,5,8,11.31,48,Technology,2,4,9,0,107,Low Risk,0.7999,1
+LEAD_01442,54,United Kingdom,Family Office,58672.66,35124.99,0,2,72,12.96,18,Finance,1,2,7,0,66,Low Risk,0.9351,1
+LEAD_01443,43,Spain,Individual,97416.79,47621.15,6,4,98,10.3,36,Finance,1,7,5,0,52,Low Risk,0.9949,1
+LEAD_01444,27,Germany,Business Angel,68332.39,28137.91,3,1,87,7.19,18,Energy,3,6,2,0,32,Low Risk,0.9814,1
+LEAD_01445,46,France,Family Office,86342.0,46171.27,3,4,74,15.84,36,Healthcare,2,3,2,0,163,Low Risk,0.9575,1
+LEAD_01446,34,Spain,Business Angel,34830.8,19947.21,5,1,25,9.38,24,Real Estate,1,1,4,0,134,Low Risk,0.5084,1
+LEAD_01447,36,Italy,SME,77982.33,26547.23,5,2,33,13.98,24,Healthcare,1,4,6,0,22,Low Risk,0.858,1
+LEAD_01448,48,Italy,VC Analyst,18000.0,6314.61,3,5,68,15.46,18,Technology,0,8,5,0,175,Low Risk,0.8741,1
+LEAD_01449,55,Germany,Business Angel,68458.63,20540.95,2,1,7,9.48,12,Healthcare,2,11,5,1,141,Low Risk,0.7955,1
+LEAD_01450,42,Italy,VC Analyst,18000.0,11358.4,3,4,97,5.78,12,Technology,0,3,6,1,23,Low Risk,0.9884,1
+LEAD_01451,45,Germany,Family Office,117209.81,55954.18,3,1,66,27.56,6,Real Estate,0,3,4,0,172,Medium Risk,0.7665,1
+LEAD_01452,60,Italy,SME,102209.26,13025.26,4,3,46,9.83,24,Energy,0,7,3,1,9,Low Risk,0.9435,1
+LEAD_01453,44,Italy,VC Analyst,91333.48,52232.43,1,2,96,16.74,48,Technology,2,7,6,1,106,Medium Risk,0.9919,1
+LEAD_01454,70,France,Individual,128235.22,45384.9,6,4,5,24.64,6,Real Estate,2,3,8,0,59,Medium Risk,0.8005,1
+LEAD_01455,48,United Kingdom,Family Office,41787.92,4980.69,6,3,17,17.74,6,Retail,1,7,10,1,117,Medium Risk,0.816,1
+LEAD_01456,22,France,SME,136157.71,53556.12,5,5,76,11.2,24,Energy,0,2,8,1,101,Low Risk,0.988,1
+LEAD_01457,50,Spain,Individual,107626.7,34202.0,5,6,52,12.6,36,Healthcare,0,6,4,1,30,Low Risk,0.985,1
+LEAD_01458,46,United Kingdom,Individual,66720.56,38719.09,3,4,12,8.0,12,Healthcare,0,6,7,0,84,Low Risk,0.7938,0
+LEAD_01459,56,France,SME,114746.71,22522.13,1,5,62,18.29,18,Technology,3,11,7,1,44,Medium Risk,0.9928,1
+LEAD_01460,49,United Kingdom,Business Angel,36279.73,19993.21,0,7,35,16.4,12,Finance,3,2,8,0,177,Low Risk,0.8635,1
+LEAD_01461,40,United Kingdom,SME,46142.0,18359.1,3,2,62,9.91,18,Retail,1,3,4,1,16,Low Risk,0.964,1
+LEAD_01462,28,United Kingdom,SME,53699.36,5967.5,1,4,21,6.75,12,Finance,3,6,8,1,121,Medium Risk,0.8525,1
+LEAD_01463,39,Italy,SME,56485.78,35809.26,4,6,85,5.07,18,Retail,0,5,12,0,74,Low Risk,0.9888,1
+LEAD_01464,32,United Kingdom,VC Analyst,38020.48,14150.87,1,3,66,18.92,36,Energy,2,2,10,0,84,Medium Risk,0.923,1
+LEAD_01465,35,Italy,Business Angel,117807.91,28957.16,4,7,53,13.72,24,Healthcare,1,4,8,0,130,Low Risk,0.9333,1
+LEAD_01466,48,Netherlands,Family Office,65940.1,22918.27,5,6,21,14.29,12,Real Estate,2,5,6,1,67,Low Risk,0.9717,1
+LEAD_01467,60,United Kingdom,Individual,87337.67,49693.29,7,3,15,8.06,24,Retail,1,7,9,1,42,Low Risk,0.9748,1
+LEAD_01468,46,Italy,VC Analyst,55037.7,13968.28,7,1,75,4.22,24,Energy,1,1,4,0,136,Low Risk,0.8669,1
+LEAD_01469,28,United Kingdom,Business Angel,18000.0,3416.86,4,2,74,18.78,60,Technology,0,3,4,1,73,Medium Risk,0.9456,1
+LEAD_01470,46,Spain,SME,84452.01,12969.35,3,4,82,13.25,18,Retail,2,6,6,0,92,Low Risk,0.9528,1
+LEAD_01471,55,France,VC Analyst,18000.0,4496.04,3,4,23,18.44,36,Technology,0,1,9,0,149,Medium Risk,0.384,0
+LEAD_01472,35,Netherlands,VC Analyst,72597.81,38086.8,5,5,31,10.68,36,Energy,0,4,3,0,115,Low Risk,0.7785,1
+LEAD_01473,40,United Kingdom,Individual,27108.97,9456.34,7,4,54,11.58,12,Real Estate,1,6,4,0,97,Low Risk,0.8772,1
+LEAD_01474,42,Spain,Family Office,144554.66,30307.98,2,4,55,17.28,48,Healthcare,2,7,2,0,34,Low Risk,0.9549,1
+LEAD_01475,33,France,Business Angel,106897.7,18677.75,5,2,26,17.39,24,Healthcare,2,2,7,1,132,Low Risk,0.8695,1
+LEAD_01476,49,Germany,Business Angel,78701.38,21222.28,7,6,53,17.79,36,Real Estate,0,5,6,0,117,Low Risk,0.9051,1
+LEAD_01477,40,Netherlands,Business Angel,119229.73,73416.53,4,1,66,11.23,12,Healthcare,2,1,2,0,62,Low Risk,0.9767,1
+LEAD_01478,46,Netherlands,SME,45378.94,12503.04,2,1,39,16.69,12,Retail,3,5,8,1,96,Low Risk,0.9087,1
+LEAD_01479,32,United Kingdom,SME,94021.78,60477.7,5,7,7,19.65,24,Finance,0,5,9,1,76,Low Risk,0.9738,1
+LEAD_01480,37,Germany,VC Analyst,81993.37,29237.31,5,3,88,12.37,18,Finance,1,4,8,1,2,Low Risk,0.9944,1
+LEAD_01481,49,France,Family Office,84240.7,15342.21,3,3,39,9.92,24,Real Estate,2,3,4,0,127,Low Risk,0.7386,1
+LEAD_01482,37,France,Individual,119532.37,70279.04,8,1,32,21.06,18,Finance,2,2,8,1,178,Medium Risk,0.967,1
+LEAD_01483,60,United Kingdom,Individual,100637.22,34458.44,2,2,26,9.07,36,Retail,0,4,5,0,112,Low Risk,0.5477,1
+LEAD_01484,37,Spain,Family Office,85105.33,41234.61,4,1,87,16.78,24,Energy,3,3,8,0,117,Low Risk,0.9753,1
+LEAD_01485,44,United Kingdom,Business Angel,18000.0,11532.88,4,1,78,12.65,6,Healthcare,0,6,11,0,26,Medium Risk,0.9247,1
+LEAD_01486,52,Spain,Family Office,41398.38,4495.86,6,2,29,2.0,36,Retail,2,6,5,0,85,Low Risk,0.8439,1
+LEAD_01487,26,United Kingdom,Individual,70705.19,9553.4,4,3,25,19.77,24,Energy,1,3,6,1,108,Medium Risk,0.7547,1
+LEAD_01488,22,Spain,SME,78268.03,38403.02,1,2,56,2.0,18,Real Estate,2,8,8,1,165,Low Risk,0.9704,1
+LEAD_01489,25,Italy,Family Office,35442.87,8528.98,2,7,31,2.0,12,Retail,1,6,10,0,55,Low Risk,0.8983,1
+LEAD_01490,55,Spain,VC Analyst,159408.68,29498.86,6,4,66,16.16,12,Retail,1,6,7,0,100,Low Risk,0.9487,1
+LEAD_01491,35,Spain,SME,128073.79,13119.4,5,4,2,16.16,12,Finance,0,6,2,1,18,Low Risk,0.8097,1
+LEAD_01492,70,France,VC Analyst,96074.14,8882.31,8,3,87,9.17,60,Energy,1,4,5,0,24,Medium Risk,0.9703,1
+LEAD_01493,35,Germany,VC Analyst,77521.29,40424.0,4,4,47,13.89,24,Energy,1,5,4,0,30,Low Risk,0.9456,1
+LEAD_01494,44,United Kingdom,Family Office,67572.69,10583.71,4,4,75,2.0,6,Technology,4,4,1,1,17,Low Risk,0.9934,1
+LEAD_01495,58,France,VC Analyst,41682.85,14447.31,4,7,29,17.24,12,Energy,0,9,3,0,42,Low Risk,0.8845,1
+LEAD_01496,64,Germany,Business Angel,77711.82,33055.59,3,4,99,14.5,6,Finance,2,2,7,0,81,Medium Risk,0.9876,1
+LEAD_01497,64,France,Family Office,84021.34,27236.4,3,4,49,12.73,24,Healthcare,0,6,4,1,108,Low Risk,0.9246,1
+LEAD_01498,55,Netherlands,Individual,31538.38,3010.36,7,1,73,13.13,12,Healthcare,3,10,9,1,140,Low Risk,0.9866,1
+LEAD_01499,53,France,Business Angel,86696.17,45653.84,3,1,32,15.96,24,Healthcare,1,6,3,1,27,Low Risk,0.9494,1
+LEAD_01500,48,United Kingdom,SME,69565.93,5982.15,3,1,30,12.83,18,Finance,2,4,4,0,4,Low Risk,0.7329,0

@@ -1,0 +1,7 @@
+sector_interest,total_leads,invested_leads,avg_available_capital,total_potential_capital,avg_risk_tolerance_score,avg_expected_return,avg_engagement_score,conversion_rate
+Technology,247,220,28839.45,7123343.64,49.97,13.56,17.89,0.8907
+Finance,255,223,26980.07,6879918.21,49.95,13.41,17.87,0.8745
+Real Estate,262,229,27148.04,7112786.38,50.18,13.69,18.55,0.874
+Retail,263,229,27417.56,7210818.5,50.22,13.39,18.27,0.8707
+Energy,244,205,27117.62,6616699.8,45.62,12.41,17.74,0.8402
+Healthcare,229,191,27720.27,6347942.33,47.71,12.9,18.21,0.8341

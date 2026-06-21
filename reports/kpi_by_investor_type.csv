@@ -1,0 +1,6 @@
+investor_type,total_leads,invested_leads,avg_available_capital,total_potential_capital,avg_previous_investments,avg_engagement_score,conversion_rate
+Family Office,319,278,27807.79,8870686.01,3.11,17.37,0.8715
+SME,290,249,28195.98,8176834.83,2.94,18.2,0.8586
+VC Analyst,297,259,27400.76,8138024.73,3.06,18.32,0.8721
+Business Angel,302,265,26694.05,8061603.2,3.05,18.03,0.8775
+Individual,292,246,27549.18,8044360.09,3.12,18.62,0.8425

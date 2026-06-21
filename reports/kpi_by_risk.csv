@@ -1,0 +1,4 @@
+risk_level,total_leads,invested_leads,avg_available_capital,avg_investment_experience,avg_previous_investments,avg_expected_return,avg_engagement_score,conversion_rate
+Low Risk,1097,957,29032.47,4.05,3.16,11.37,18.07,0.8724
+Medium Risk,372,317,24155.36,3.76,2.83,18.25,18.18,0.8522
+High Risk,31,23,14744.97,2.81,2.19,19.44,17.81,0.7419

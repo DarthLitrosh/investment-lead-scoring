@@ -1,0 +1,196 @@
+INSTRUCCIONES DE USO - INVESTMENT LEAD SCORING
+===================================================
+
+Proyecto: investment-lead-scoring
+
+Este documento indica cómo ejecutar el proyecto desde cero en terminal.
+
+
+1. ABRIR EL PROYECTO
+--------------------
+
+Abre la terminal y entra en la carpeta del proyecto:
+
+cd ~/Desktop/investment-lead-scoring
+
+Si usas VS Code, puedes abrir la carpeta con:
+
+code .
+
+
+2. ACTIVAR EL ENTORNO VIRTUAL
+------------------------------
+
+Activa el entorno virtual:
+
+source .venv/bin/activate
+
+Si se ha activado correctamente, verás algo parecido a esto:
+
+(.venv) carlospereznunez@MacBook-Air investment-lead-scoring %
+
+
+3. INSTALAR DEPENDENCIAS
+-------------------------
+
+Si es la primera vez que ejecutas el proyecto, instala las librerías necesarias:
+
+pip install -r requirements.txt
+
+Si todavía no tienes requirements.txt completo, puedes instalar manualmente:
+
+pip install pandas numpy matplotlib scikit-learn jupyter streamlit plotly
+
+Después, guarda las dependencias:
+
+pip freeze > requirements.txt
+
+
+4. GENERAR DATOS FICTICIOS
+---------------------------
+
+Este comando genera el dataset ficticio de potenciales inversores:
+
+python src/generate_data.py
+
+Salida esperada:
+
+data/raw/investment_leads.csv
+
+Este archivo contiene leads ficticios con información como capital disponible, experiencia inversora, tolerancia al riesgo, reuniones, emails abiertos, visitas web, sector de interés, probabilidad simulada de inversión y si finalmente invirtieron o no.
+
+
+5. LIMPIAR Y PREPARAR DATOS
+----------------------------
+
+Ejecuta:
+
+python src/clean_data.py
+
+Salida esperada:
+
+data/processed/investment_leads_clean.csv
+
+Este script limpia el dataset y crea variables adicionales como:
+
+- engagement_score
+- lead_temperature
+- capital_band
+- experience_band
+- expected_return_band
+- contact_recency
+
+
+6. ENTRENAR Y COMPARAR MODELOS
+-------------------------------
+
+Ejecuta:
+
+python src/train_models.py
+
+Este script entrena y compara varios modelos:
+
+- Euclidean Classifier
+- Gaussian Bayes Classifier
+- Logistic Regression
+- KNN
+- Random Forest
+
+Salida esperada:
+
+reports/model_results.csv
+
+También genera matrices de confusión en la carpeta reports/, por ejemplo:
+
+reports/euclidean_classifier_confusion_matrix.png
+reports/gaussian_bayes_classifier_confusion_matrix.png
+reports/logistic_regression_confusion_matrix.png
+reports/knn_confusion_matrix.png
+reports/random_forest_confusion_matrix.png
+
+
+7. CALCULAR KPIS DE NEGOCIO
+----------------------------
+
+Ejecuta:
+
+python src/kpi_calculation.py
+
+Este script genera reportes de negocio para análisis BI.
+
+Salidas esperadas:
+
+reports/business_kpis.csv
+reports/kpi_by_sector.csv
+reports/kpi_by_risk.csv
+reports/kpi_by_investor_type.csv
+reports/kpi_by_country.csv
+
+
+8. EJECUTAR DASHBOARD STREAMLIT
+--------------------------------
+
+Para abrir el dashboard interactivo:
+
+streamlit run dashboard/app.py
+
+Normalmente se abrirá en el navegador en:
+
+http://localhost:8501
+
+Si no se abre automáticamente, copia esa dirección en el navegador.
+
+
+9. ORDEN COMPLETO DE EJECUCIÓN
+-------------------------------
+
+Cuando quieras regenerar todo el proyecto desde cero, ejecuta:
+
+source .venv/bin/activate
+python src/generate_data.py
+python src/clean_data.py
+python src/train_models.py
+python src/kpi_calculation.py
+streamlit run dashboard/app.py
+
+
+10. COMPROBAR ARCHIVOS GENERADOS
+---------------------------------
+
+Puedes comprobar los datos raw:
+
+ls data/raw
+
+Deberías ver:
+
+investment_leads.csv
+
+Puedes comprobar los datos procesados:
+
+ls data/processed
+
+Deberías ver:
+
+investment_leads_clean.csv
+
+Puedes comprobar los reportes:
+
+ls reports
+
+Deberías ver archivos como:
+
+business_kpis.csv
+model_results.csv
+kpi_by_sector.csv
+kpi_by_risk.csv
+kpi_by_investor_type.csv
+kpi_by_country.csv
+
+
+11. Edición de dashboard
+
+---------------------------------
+
+Cualquier cambio se realiza en dashboard/app.py
+
+Este proyecto utiliza datos sintéticos/ficticios. No contiene datos reales, confidenciales ni información financiera sensible. No representa asesoramiento financiero real.

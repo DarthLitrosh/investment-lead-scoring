@@ -1,0 +1,357 @@
+EXPLICACIÓN DEL PROYECTO - INVESTMENT LEAD SCORING
+===================================================
+
+Proyecto: investment-lead-scoring
+
+Este proyecto es una simulación ficticia de Data Science aplicada a negocio. El objetivo es analizar potenciales inversores o leads, estimar la probabilidad de que inviertan en una oportunidad y clasificar su perfil de riesgo.
+
+No se utilizan datos reales. Todo el dataset se genera de forma sintética mediante Python.
+
+
+1. OBJETIVO DEL PROYECTO
+-------------------------
+
+El proyecto simula una situación de negocio en la que una empresa quiere priorizar leads de inversión.
+
+La pregunta principal es:
+
+¿Qué leads tienen más probabilidad de invertir y qué nivel de riesgo presentan?
+
+Para responder a esto, el proyecto combina:
+
+- Generación de datos ficticios.
+- Limpieza y transformación de datos.
+- Creación de variables de negocio.
+- Implementación de clasificadores propios.
+- Comparación con modelos estándar de machine learning.
+- Cálculo de KPIs de negocio.
+- Visualización en un dashboard BI.
+
+
+2. VARIABLE OBJETIVO
+---------------------
+
+La variable principal a predecir es:
+
+invested
+
+Valores posibles:
+
+0 = el lead no invirtió
+1 = el lead sí invirtió
+
+El objetivo de los clasificadores es predecir esta variable a partir de las características del lead.
+
+
+3. DATOS GENERADOS
+-------------------
+
+El script src/generate_data.py crea un dataset ficticio con potenciales inversores.
+
+Archivo generado:
+
+data/raw/investment_leads.csv
+
+Cada fila representa un lead o potencial inversor.
+
+Variables principales:
+
+- lead_id: identificador del lead.
+- age: edad.
+- country: país.
+- investor_type: tipo de inversor.
+- annual_income: ingresos anuales estimados.
+- available_capital: capital disponible para invertir.
+- investment_experience_years: años de experiencia inversora.
+- previous_investments: número de inversiones previas.
+- risk_tolerance_score: tolerancia al riesgo de 1 a 100.
+- expected_return: retorno esperado.
+- investment_horizon_months: horizonte temporal de inversión.
+- sector_interest: sector de interés.
+- meetings_attended: reuniones asistidas.
+- emails_opened: emails abiertos.
+- website_visits: visitas a la web.
+- pitch_deck_downloaded: si descargó el pitch deck.
+- days_since_first_contact: días desde el primer contacto.
+- risk_level: nivel de riesgo simulado.
+- investment_probability: probabilidad ficticia de inversión.
+- invested: variable objetivo, indica si invirtió o no.
+
+
+4. GENERACIÓN DE LA PROBABILIDAD DE INVERSIÓN
+----------------------------------------------
+
+La probabilidad de inversión se genera mediante una regla ficticia de negocio.
+
+Factores que aumentan la probabilidad de inversión:
+
+- Mayor capital disponible.
+- Más experiencia inversora.
+- Más inversiones previas.
+- Mayor tolerancia al riesgo.
+- Más reuniones asistidas.
+- Más emails abiertos.
+- Más visitas web.
+- Haber descargado el pitch deck.
+
+Factores que reducen la probabilidad:
+
+- Mucho tiempo desde el primer contacto.
+- Retornos esperados demasiado altos.
+- Nivel de riesgo alto.
+
+Esta probabilidad sirve para generar de forma sintética la variable invested.
+
+
+5. LIMPIEZA Y FEATURE ENGINEERING
+----------------------------------
+
+El script src/clean_data.py lee el dataset raw y genera un dataset limpio.
+
+Entrada:
+
+data/raw/investment_leads.csv
+
+Salida:
+
+data/processed/investment_leads_clean.csv
+
+Este script realiza:
+
+- Eliminación de duplicados.
+- Limpieza de columnas de texto.
+- Conversión de tipos numéricos.
+- Relleno de posibles valores nulos.
+- Creación de nuevas variables de negocio.
+
+Variables creadas:
+
+engagement_score:
+Mide el nivel de interacción del lead según reuniones, emails, visitas web y descarga del pitch deck.
+
+lead_temperature:
+Clasifica el lead como Cold, Warm o Hot según su engagement_score.
+
+capital_band:
+Clasifica el capital disponible en bandas.
+
+experience_band:
+Clasifica la experiencia inversora en niveles.
+
+expected_return_band:
+Agrupa el retorno esperado.
+
+contact_recency:
+Clasifica si el contacto es reciente, medio o antiguo.
+
+
+6. CLASIFICADORES PROPIOS
+--------------------------
+
+El proyecto implementa dos clasificadores desde cero.
+
+
+6.1. Euclidean Classifier
+-------------------------
+
+Archivo:
+
+src/models/euclidean_classifier.py
+
+Este clasificador se basa en distancia euclídea.
+
+Funcionamiento:
+
+1. Calcula el centroide medio de la clase 0, leads que no invirtieron.
+2. Calcula el centroide medio de la clase 1, leads que sí invirtieron.
+3. Para cada nuevo lead, calcula la distancia a ambos centroides.
+4. Clasifica el lead en la clase cuyo centroide esté más cerca.
+
+Ventaja:
+
+Es sencillo, interpretable y demuestra fundamentos matemáticos de clasificación.
+
+
+6.2. Gaussian Bayes Classifier
+-------------------------------
+
+Archivo:
+
+src/models/gaussian_bayes_classifier.py
+
+Este clasificador bayesiano gaussiano regularizado asume que las variables siguen una distribución gaussiana dentro de cada clase.
+
+Funcionamiento:
+
+1. Calcula la media de cada variable para cada clase.
+2. Calcula la varianza de cada variable para cada clase.
+3. Calcula la probabilidad a priori de cada clase.
+4. Para un nuevo lead, estima qué clase es más probable.
+5. Usa regularización para evitar problemas con varianzas muy pequeñas.
+
+Ventaja:
+
+Permite mostrar una aproximación estadística a la clasificación.
+
+
+7. ENTRENAMIENTO Y COMPARACIÓN DE MODELOS
+------------------------------------------
+
+El script src/train_models.py entrena los clasificadores y compara resultados.
+
+Modelos incluidos:
+
+- Euclidean Classifier
+- Gaussian Bayes Classifier
+- Logistic Regression
+- KNN
+- Random Forest
+
+Variables predictoras utilizadas:
+
+- age
+- annual_income
+- available_capital
+- investment_experience_years
+- previous_investments
+- risk_tolerance_score
+- expected_return
+- investment_horizon_months
+- meetings_attended
+- emails_opened
+- website_visits
+- pitch_deck_downloaded
+- days_since_first_contact
+- engagement_score
+
+Métricas utilizadas:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
+
+Archivo de salida:
+
+reports/model_results.csv
+
+También se generan matrices de confusión para cada modelo en la carpeta reports/.
+
+
+8. KPIS DE NEGOCIO
+-------------------
+
+El script src/kpi_calculation.py calcula KPIs orientados a negocio y BI.
+
+Archivo de entrada:
+
+data/processed/investment_leads_clean.csv
+
+Archivos generados:
+
+reports/business_kpis.csv
+reports/kpi_by_sector.csv
+reports/kpi_by_risk.csv
+reports/kpi_by_investor_type.csv
+reports/kpi_by_country.csv
+
+KPIs principales:
+
+- Total de leads.
+- Leads que invirtieron.
+- Tasa de conversión.
+- Capital potencial total.
+- Capital disponible medio.
+- Tolerancia al riesgo media.
+- Retorno esperado medio.
+- Engagement medio.
+- Leads de alto riesgo.
+- Porcentaje de leads de alto riesgo.
+- Leads calientes.
+- Tasa de descarga del pitch deck.
+
+
+9. DASHBOARD BI
+----------------
+
+El archivo dashboard/app.py crea un dashboard interactivo con Streamlit.
+
+El dashboard permite visualizar:
+
+- Total de leads.
+- Conversion rate.
+- Capital potencial.
+- Capital medio.
+- Leads de alto riesgo.
+- Conversión por sector.
+- Distribución por nivel de riesgo.
+- Capital potencial por tipo de inversor.
+- Conversión por temperatura del lead.
+- Comparación de modelos por F1-score.
+- Tabla de leads prioritarios.
+
+El dashboard puede ejecutarse con:
+
+streamlit run dashboard/app.py
+
+
+10. ESTRUCTURA DEL PROYECTO
+----------------------------
+
+investment-lead-scoring/
+|
+├── README.md
+├── requirements.txt
+├── .gitignore
+|
+├── data/
+│   ├── raw/
+│   │   └── investment_leads.csv
+│   └── processed/
+│       └── investment_leads_clean.csv
+|
+├── src/
+│   ├── generate_data.py
+│   ├── clean_data.py
+│   ├── train_models.py
+│   ├── kpi_calculation.py
+│   └── models/
+│       ├── euclidean_classifier.py
+│       └── gaussian_bayes_classifier.py
+|
+├── reports/
+│   ├── business_kpis.csv
+│   ├── model_results.csv
+│   ├── kpi_by_sector.csv
+│   ├── kpi_by_risk.csv
+│   ├── kpi_by_investor_type.csv
+│   ├── kpi_by_country.csv
+│   └── confusion matrices
+|
+└── dashboard/
+    └── app.py
+
+
+11. VALOR DEL PROYECTO 
+-----------------------------------
+
+Este proyecto demuestra habilidades relevantes para un perfil junior de Data Science, BI y Analytics:
+
+- Python aplicado a datos.
+- pandas y NumPy.
+- Generación de datos sintéticos.
+- Limpieza y transformación de datos.
+- Feature engineering.
+- Clasificación supervisada.
+- Implementación de modelos propios desde cero.
+- Comparación con modelos de scikit-learn.
+- Evaluación con métricas de clasificación.
+- Cálculo de KPIs de negocio.
+- Visualización con Streamlit.
+- Organización profesional de un repositorio GitHub.
+
+
+12. NOTA FINAL
+---------------
+
+El proyecto es completamente ficticio. Su finalidad es educativa y demostrativa. No representa asesoramiento financiero real ni utiliza datos confidenciales.
